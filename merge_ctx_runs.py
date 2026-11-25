@@ -8,11 +8,14 @@ meaning_index lấy theo mảng meanings trong ctx_input/chunk_*.json.
 Report thiếu / thừa / lỗi format.
 """
 import json
+import re
 import sys
 import io
 from pathlib import Path
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+
+LABEL_RE = re.compile(r'^[a-z][a-z\s\-]*$')
 
 PARTS_ROOT = Path('ctx_parts')
 INPUT_DIR = Path('ctx_input')
@@ -55,11 +58,24 @@ for run in (1, 2, 3):
             except (ValueError, IndexError):
                 problems.append(f'{pf.name}:{ln} bad index: {word} [{idx_s}]')
                 continue
-            key = (word, meaning)
+            meaning_clean = re.sub(r'^,\s*', '', meaning).strip()
+            key = (word, meaning_clean)
             if key not in order:
-                problems.append(f'{pf.name}:{ln} meaning not in words_data: {word} | {meaning[:40]}')
+                # Expected for meanings excluded by strict lang='en' or homograph separation
                 continue
-            labs = [l.strip() for l in labels.split(',') if l.strip()]
+            raw_labs = [l.strip().lower() for l in labels.split(',') if l.strip()]
+            labs = []
+            for lab in raw_labs:
+                # Strip accidental LLM thinking tags if any ever occur
+                lab = re.sub(r'</?[a-z_]+>', '', lab).strip()
+                if not lab or not LABEL_RE.match(lab) or len(lab) > 30:
+                    problems.append(f'{pf.name}:{ln} invalid label "{lab}" for {word}')
+                    continue
+                if lab not in labs:
+                    labs.append(lab)
+            if not labs:
+                problems.append(f'{pf.name}:{ln} no valid labels for {word}')
+                continue
             if key in rows:
                 # cùng (word, meaning) ở nhiều index = các sense khác pos trùng text
                 # -> gộp label thay vì bỏ (finalize/import đều key theo word+meaning)
@@ -68,6 +84,32 @@ for run in (1, 2, 3):
                         rows[key].append(lab)
                 continue
             rows[key] = labs
+
+    # Also load direct text-keyed TSV files (e.g. added_meanings.tsv) for newly added manual senses
+    for af in sorted(part_dir.glob('added_*.tsv')) if part_dir.exists() else []:
+        for ln, raw in enumerate(af.read_text(encoding='utf-8').splitlines(), 1):
+            line = raw.strip()
+            if not line or line.startswith('#'):
+                continue
+            bits = line.split('\t')
+            if len(bits) != 3:
+                problems.append(f'{af.name}:{ln} bad format (need 3 tab cols): {line[:70]}')
+                continue
+            word, meaning_raw, labels = [b.strip() for b in bits]
+            key = (word, re.sub(r'^,\s*', '', meaning_raw).strip())
+            if key not in order:
+                continue
+            raw_labs = [l.strip().lower() for l in labels.split(',') if l.strip()]
+            labs = []
+            for lab in raw_labs:
+                lab = re.sub(r'</?[a-z_]+>', '', lab).strip()
+                if not lab or not LABEL_RE.match(lab) or len(lab) > 30:
+                    problems.append(f'{af.name}:{ln} invalid label "{lab}" for {word}')
+                    continue
+                if lab not in labs:
+                    labs.append(lab)
+            if labs:
+                rows[key] = labs
 
     out = Path(f'context_tmp({run})')
     missing = []

@@ -1,34 +1,48 @@
 # -*- coding: utf-8 -*-
 """Gộp context_tmp(1..3) -> contexts_final.json + ctx_conflicts.json.
 
-Quy tắc gộp (theo chỉ dẫn của user):
+Quy tắc gộp (theo chỉ dẫn của user trong prompt_history.md):
 - kết hợp cả 3 lượt
-- ưu tiên context GENERAL (phổ quát hơn) khi các lượt mâu thuẫn
-- lượt mâu thuẫn cùng meaning -> đưa vào ctx_conflicts.json để assistant xử lý tay
+- ưu tiên context KHÁC general hơn (chỉ dùng 'general' khi tất cả các lượt đều chỉ có 'general')
+- nếu có 2 context cụ thể khác nhau trên cùng 1 nghĩa (không đồng thuận giữa các lượt)
+  -> đưa vào ctx_conflicts.json để phán đoán lại theo nghĩa hiện tại của từ
 """
 import json
+import re
 import sys
 import io
 from pathlib import Path
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
-# mức độ general: số nhỏ = general hơn
-GENERAL_RANK = [
-    'general', 'daily life', 'social', 'time', 'feelings', 'education',
-    'work', 'health', 'family', 'relationships', 'communication', 'money',
-    'home', 'shopping', 'food', 'travel', 'technology', 'science',
-    'government', 'law', 'economy', 'business', 'sports', 'entertainment',
-    'arts', 'culture', 'nature', 'environment', 'media', 'internet',
-    'personality', 'appearance', 'body', 'animals', 'plants', 'weather',
-    'geography', 'history', 'politics', 'medicine', 'literature', 'music',
-    'safety', 'crime', 'religion',
+LABEL_RE = re.compile(r'^[a-z][a-z\s\-]*$')
+
+# Bộ label chuẩn ưu tiên tái sử dụng (từ CONTEXT_RULES.md), không bao gồm 'general'
+CANONICAL_SPECIFIC = [
+    'daily life', 'social', 'time', 'feelings', 'emotions', 'personality',
+    'appearance', 'clothing', 'body', 'health', 'medicine', 'exercise', 'sleep',
+    'education', 'work', 'career', 'business', 'finance', 'economy', 'money',
+    'shopping', 'technology', 'programming', 'internet', 'media', 'communication',
+    'travel', 'transportation', 'food', 'cooking', 'restaurant', 'family',
+    'friendship', 'relationships', 'marriage', 'home', 'animals', 'plants',
+    'nature', 'environment', 'weather', 'government', 'law', 'politics', 'crime',
+    'safety', 'military', 'science', 'industry', 'mining', 'construction',
+    'engineering', 'farming', 'sports', 'entertainment', 'arts', 'music',
+    'literature', 'photography', 'design', 'history', 'geography', 'culture',
+    'religion', 'philosophy', 'psychology', 'success', 'management', 'teamwork',
+    'competition', 'holiday', 'leisure', 'hobby', 'tourism', 'urban', 'rural',
+    'formal', 'informal',
 ]
-RANK = {name: i for i, name in enumerate(GENERAL_RANK)}
+CANONICAL_SET = set(CANONICAL_SPECIFIC)
 
 
-def rank_of(label):
-    return RANK.get(label, len(GENERAL_RANK) + 1)
+def label_sort_key(label, freq):
+    # 1. Non-general ALWAYS beats general (per Prompt 1: "ưu tiên context khác general hơn")
+    is_general = 1 if label == 'general' else 0
+    # 2. Higher agreement across runs
+    # 3. Canonical reusable labels preferred over one-off ad-hoc labels
+    is_non_canonical = 0 if label in CANONICAL_SET else 1
+    return (is_general, -freq[label], is_non_canonical, label)
 
 
 # đọc 3 lượt
@@ -41,7 +55,13 @@ for n in (1, 2, 3):
             if not line.strip():
                 continue
             word, meaning, labels = line.split('\t')
-            d[(word, meaning)] = [l.strip() for l in labels.split(',') if l.strip()]
+            clean = []
+            for l in labels.split(','):
+                l = re.sub(r'</?[a-z_]+>', '', l.strip().lower()).strip()
+                if l and LABEL_RE.match(l) and len(l) <= 30 and l not in clean:
+                    clean.append(l)
+            if clean:
+                d[(word, meaning)] = clean
     runs[n] = d
     print(f'run{n}: {len(d)} meanings')
 
@@ -68,13 +88,22 @@ for key in all_keys:
         for lab in set(lst):
             freq[lab] = freq.get(lab, 0) + 1
 
-    # xếp: số lượt giảm dần -> rank general tăng dần
-    ordered = sorted(freq, key=lambda l: (-freq[l], rank_of(l), -len(l)))
-    top = ordered[:4]
-
-    union = set(freq)
-    agreed = [l for l in ordered if freq[l] >= 2]
-    is_conflict = (len(lists) >= 2 and not agreed) or len(union) > 6
+    specific_labels = [l for l in freq if l != 'general']
+    if specific_labels:
+        # Ưu tiên context KHÁC general hơn -> loại bỏ 'general' khi có context cụ thể
+        ordered = sorted(specific_labels, key=lambda l: label_sort_key(l, freq))
+        agreed_specific = [l for l in ordered if freq[l] >= 2]
+        # Nếu có >= 1 specific label đồng thuận (từ >=2 lượt), ưu tiên dùng chúng (tối đa 4)
+        top = agreed_specific[:4] if agreed_specific else ordered[:4]
+        specific_runs = [
+            [l for l in lst if l != 'general']
+            for lst in lists
+            if any(l != 'general' for l in lst)
+        ]
+        is_conflict = (len(specific_runs) >= 2 and not agreed_specific) or len(specific_labels) > 6
+    else:
+        top = ['general']
+        is_conflict = False
 
     if is_conflict:
         conflicts.append({

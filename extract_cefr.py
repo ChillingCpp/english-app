@@ -42,8 +42,10 @@ def clean_lines_of(text):
     return out
 
 
-def clean_hw(hw_raw):
+def clean_hw(hw_raw, pos_raw=""):
     hw = hw_raw
+    if hw == "according" and pos_raw == "to prep.":
+        return "according to"
     hw = re.sub(r"<sup>(.*?)</sup>", r"\1", hw)
     hw = re.sub(r"\s*\(.*?\)", "", hw).strip()
     hw = hw.replace("\u2019", "'").replace("\u2018", "'")
@@ -57,7 +59,7 @@ def parse(src_path, levels):
     body = re.sub(r"\s+", " ", body)
     # fix malformed POS containing level: "specialize _v. B1_" -> "specialize _v._ B1"
     body = re.sub(r"_([a-z\.\/, ]*?) (B1|B2|C1)_", r"_\1_ \2", body)
-    tokens = re.split(r" (" + "|".join(levels) + r")(?= )", body)
+    tokens = re.split(r" (" + "|".join(levels) + r")(?= |$)", body)
     entries = []
     for i in range(0, len(tokens) - 1, 2):
         entries.append((tokens[i], tokens[i + 1]))
@@ -75,12 +77,13 @@ def parse(src_path, levels):
             result.append((last_word, lvl))
             continue
         hw_raw = m.group(1).strip()
+        pos_raw = m.group(2).strip()
         if hw_raw == "a, an":
             result.append(("a", lvl))
             result.append(("an", lvl))
             last_word = "a"
             continue
-        hw = clean_hw(hw_raw)
+        hw = clean_hw(hw_raw, pos_raw)
         if not hw or hw.startswith("_,"):
             continue
         result.append((hw, lvl))

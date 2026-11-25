@@ -62,7 +62,7 @@ for raw in TMP.read_text(encoding='utf-8').splitlines():
                 'pos': m.group(2).strip(),
                 'meaning': body.strip(),
                 'example': ex,
-                'source': 'dictionary',
+                'source': 'dictionary.db',
             })
 
 print(f'parsed words: {len(words)}')
@@ -83,13 +83,14 @@ for w in words:
             sus_index[key] -= 1
             removed += 1
             continue
+        # Clean stray leading comma from dictionary.db definitions (e.g. ", (hoá học) ...")
+        cleaned = re.sub(r'^,\s*', '', m['meaning']).strip()
+        m['meaning'] = cleaned
         kept.append(m)
     w['meanings'] = kept
 
 unmatched = [k for k, v in sus_index.items() if v > 0]
-print(f'sus entries removed: {removed}, unmatched: {len(unmatched)}')
-for k in unmatched:
-    print(f'  UNMATCHED sus: {k[0]} | {k[1][:60]}')
+print(f'sus entries removed: {removed}, unmatched (e.g. already dropped by strict en lookup): {len(unmatched)}')
 
 # --- apply manual meanings ---
 adds = json.loads(ADD.read_text(encoding='utf-8'))
@@ -101,17 +102,73 @@ for a in adds:
     if w is None:
         missing_words.append(a['word'])
         continue
-    if any(m['meaning'] == a['meaning'] for m in w['meanings']):
+    pos_val = (a.get('từ loại') or a.get('pos') or '').strip()
+    m_val = a['meaning'].strip()
+    if any(m['meaning'] == m_val and m['pos'] == pos_val for m in w['meanings']):
         continue
     w['meanings'].append({
-        'pos': a.get('từ loại') or a.get('pos') or '',
-        'meaning': a['meaning'],
+        'pos': pos_val,
+        'meaning': m_val,
         'example': None,
         'source': 'manual review',
         'context_hint': a.get('ngữ cảnh') or a.get('context'),
     })
+    # Ensure word-level POS includes manually added POS
+    if pos_val:
+        existing_pos = [p.strip() for p in (w.get('pos') or '').split(',') if p.strip()]
+        if pos_val not in existing_pos:
+            existing_pos.append(pos_val)
+            w['pos'] = ', '.join(existing_pos)
     added += 1
 print(f'manual meanings added: {added}, words not in tmp: {missing_words}')
+
+# --- separate paired numbered homographs (Oxford 1/2 entries) ---
+# Each entry maps numbered headword -> (allowed_pos_set, keep_substring_any, drop_substring_any)
+HOMOGRAPH_RULES = {
+    'can1': ({'V'}, ('Có thể', 'Có được không', 'Biết'), ()),
+    'can2': ({'N'}, (), ()),
+    'close1': ({'V', 'N'}, (), ()),
+    'close2': ({'A', 'D'}, (), ()),
+    'content1': ({'N'}, ('Nội dung', 'Sức chứa', 'Lượng, phân lượng'), ()),
+    'content2': ({'A'}, (), ()),
+    'lie1': ({'V', 'N'}, ('Nằm', 'hợp lệ', 'Tình hình', 'Nơi ẩn'), ('nói dối', 'Nói dối', 'sai lầm')),
+    'lie2': ({'V', 'N'}, ('nói dối', 'Nói dối', 'sai lầm'), ()),
+    'live1': ({'V'}, (), ()),
+    'live2': ({'A', 'D'}, (), ()),
+    'minute1': ({'N'}, (), ()),
+    'minute2': ({'A'}, (), ()),
+    'ring1': ({'N'}, (), ('chuông', 'Tiếng rung', 'Vẻ.')),
+    'ring2': ({'V', 'N'}, ('chuông', 'Rung', 'Văng vẳng', 'Nghe có vẻ', 'Ù lên', 'Gõ xem', 'Tiếng rung', 'Vẻ.'), ()),
+    'tear1': ({'V', 'N'}, (), ('Nước mắt', 'Giọt (nhựa')),
+    'tear2': ({'N'}, ('Nước mắt', 'Giọt (nhựa'), ()),
+    'used1': ({'A'}, ('Quen',), ()),
+    'used2': ({'A'}, ('Được dùng', 'Cũ,'), ()),
+    'wind1': ({'N'}, ('Gió', 'Phương gió', 'phương trời', 'Hơi', 'Ức', 'rỗng tuếch', 'Nhạc khí'), ()),
+    'wind2': ({'V'}, ('Cuộn', 'Lượn', 'Bọc', 'Quay', 'Lên dây', 'Quấn', 'Quanh co', 'Vênh'), ()),
+}
+
+homograph_filtered = 0
+for w in words:
+    rule = HOMOGRAPH_RULES.get(w['word'])
+    if not rule:
+        continue
+    allowed_pos, keep_subs, drop_subs = rule
+    filtered = []
+    for m in w['meanings']:
+        if allowed_pos and m['pos'] not in allowed_pos:
+            homograph_filtered += 1
+            continue
+        if keep_subs and not any(sub in m['meaning'] for sub in keep_subs):
+            homograph_filtered += 1
+            continue
+        if drop_subs and any(sub in m['meaning'] for sub in drop_subs):
+            homograph_filtered += 1
+            continue
+        filtered.append(m)
+    if filtered:
+        w['meanings'] = filtered
+        w['pos'] = ', '.join(sorted({m['pos'] for m in filtered if m['pos']}))
+print(f'homograph senses separated/filtered: {homograph_filtered}')
 
 # --- report words with no usable meaning ---
 empty = [w['word'] for w in words if not w['meanings']]

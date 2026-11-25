@@ -1,879 +1,818 @@
 college	1	education
-college	2	education
-college	3	education
-college	4	education
-college	5	general
-college	6	general
-color	1	general
-colored	1	general
-column	1	general
-column	2	transportation
-column	3	general
+college	2	education, work
+college	3	education, daily life
+college	4	education, career
+college	5	business, social
+college	6	crime, law, informal
+color	1	appearance, arts, design
+column	1	construction, design
+column	2	military
+column	3	media, literature
 combination	1	general
-combination	2	general
-combination	3	general
-combination	4	general
-combination	5	general
-combination	6	general
-combination	7	general
+combination	2	science
+combination	3	science
+combination	4	science
+combination	5	safety, daily life
+combination	6	clothing
+combination	7	business, work
 combination	8	transportation
-combine	1	family
-combine	2	general
+combine	1	business, economy, industry
+combine	2	farming, industry
 combine	3	general
-combine	4	general
-combine	5	general
-combine	6	transportation
-come	1	general
-come	2	general
-come	3	general
-come	4	general
+combine	4	science
+combine	5	science
+combine	6	transportation, travel
+come	1	daily life, travel
+come	2	time
+come	3	time, daily life
+come	4	daily life
 come	5	general
-come	6	family, food
-come	7	general
-come	8	work
-comedy	1	general
-comedy	2	general
-comfort	1	general
-comfort	2	general
-comfort	3	general
-comfort	4	general
-comfort	5	work
-comfortable	1	general
-comfortable	2	family
-comfortable	3	general
-comfortable	4	general
-comfortable	5	work
-comfortable	6	general
-command	1	general
-command	2	general
-command	3	work
-command	4	general
-command	5	general
-command	6	general
-command	7	general
-command	8	general
-command	9	general
-command	10	general
-command	11	general
-command	12	animals
-command	13	general
-comment	1	general
-comment	2	general
-comment	3	general
-comment	4	general
-comment	5	general
-comment	6	general
-comment	7	general
-comment	8	general
-comment	9	general
-commercial	1	economy, finance
-commercial	2	general
-commercial	3	family, animals, entertainment
-commission	1	general
-commission	2	general
-commission	3	work
-commission	4	general
-commission	5	economy, finance
-commission	6	general
-commission	7	animals
-commission	8	general
-commission	9	general
-commission	10	transportation
-commission	11	work, family
-commit	1	general
-commit	2	general
-commit	3	general
-commit	4	general
-commit	5	work
-commit	6	general
-commitment	1	general
-commitment	2	general
-commitment	3	general
-commitment	4	general
-commitment	5	general
-committee	1	general
-common	1	general
-common	2	general
-common	3	general
-common	4	general
-common	5	general
-common	6	general
-common	7	general
-common	8	general
-commonly	1	general
-commonly	2	general
-commonly	3	general
-commonly	4	general
-commonly	5	general
-commonly	6	general
-commonly	7	general
-commonly	8	general
-communicate	1	general
-communicate	2	general
-communicate	3	general
-communicate	4	general
-communicate	5	general
-communicate	6	general
-communicate	7	family
-communication	1	general
-communication	2	general
-communication	3	general
-communication	4	general
-communication	5	general
-communication	6	general
-community	1	general
-community	2	general
-community	3	general
-community	4	general
-community	5	general
-community	6	general
-community	7	work, transportation
-community	8	general
-company	1	general
-company	2	general
-company	3	general
-company	4	general
-company	5	general
-company	6	transportation
-company	7	general
-company	8	general
-company	9	work
-compare	1	general
-compare	2	general
-compare	3	general
+come	6	cooking, food
+come	7	communication, informal
+come	8	social, daily life
+comedy	1	entertainment, arts
+comedy	2	entertainment, arts, literature
+comfort	1	emotions, relationships
+comfort	2	daily life, home
+comfort	3	home, daily life
+comfort	4	home, sleep
+comfort	5	emotions, relationships, communication
+comfortable	1	home, daily life
+comfortable	2	feelings, daily life
+comfortable	3	finance, daily life
+comfortable	4	emotions, feelings
+comfortable	5	emotions, communication
+comfortable	6	home, sleep
+command	1	military, management, work
+command	2	military, management
+command	3	management, success
+command	4	emotions, psychology
+command	5	education, work, communication
+command	6	military
+command	7	military
+command	8	military, management, communication
+command	9	military, management
+command	10	emotions, psychology
+command	11	work, daily life
+command	12	social, formal
+command	13	geography, military
+comment	1	communication, media
+comment	2	literature, education
+comment	3	communication, social
+comment	4	communication, social
+comment	5	programming, technology
+comment	6	communication, media, internet
+comment	7	literature, education
+comment	8	communication, social
+comment	9	programming, technology
+commercial	1	business, economy
+commercial	2	business, work
+commercial	3	media, business
+commission	1	formal, government, military
+commission	2	work, management
+commission	3	business, work, formal
+commission	4	government, politics
+commission	5	business, finance, money
+commission	6	crime, law
+commission	7	military
+commission	8	military
+commission	9	business, work, management
+commission	10	military
+commission	11	arts, business
+commit	1	work, formal
+commit	2	law, crime
+commit	3	politics, government, law
+commit	4	relationships, work, communication
+commit	5	social, crime
+commit	6	military
+commitment	1	work, relationships
+commitment	2	law, business, relationships
+commitment	3	law, crime
+commitment	4	crime, law
+commitment	5	military
+committee	1	government, management, politics
+common	1	social, daily life
+common	2	daily life
+common	3	social, personality
+common	4	geography, rural, law
+common	5	law, rural
+common	6	social, law
+common	7	social, history
+common	8	social, communication
+communicate	1	communication
+communicate	2	religion
+communicate	3	communication, relationships
+communicate	4	communication, social
+communicate	5	communication, social
+communicate	6	construction, home
+communicate	7	religion
+communication	1	communication, media
+communication	2	communication, social
+communication	3	communication, formal
+communication	4	communication, social
+communication	5	transportation, communication
+communication	6	military, transportation
+community	8	social, culture
+company	1	social, friendship
+company	2	social, home
+company	3	friendship, social
+company	4	business, work
+company	5	social, arts
+company	6	transportation, military
+company	7	military
+company	8	social, daily life
+company	9	friendship, social
+compare	1	education, work
+compare	2	education, communication
+compare	3	education, literature
 compare	4	general
 compare	5	general
-comparison	1	general
-compete	1	family, transportation
-competition	1	family
-competition	2	family
-competition	3	general
-competitive	1	family
-competitor	1	family
-complain	1	general
-complain	2	general
-complain	3	general
-complaint	1	general
+comparison	1	education, communication
+compete	1	competition, sports, business
+competition	1	competition, business, economy
+competition	2	competition, work, politics
+competition	3	competition, sports
+competitive	1	competition, business, sports
+competitor	1	competition, sports, business
+complain	1	communication, emotions, daily life
+complain	2	law, communication
+complain	3	emotions, health
+complaint	1	communication, daily life
 complaint	2	health, medicine
-complaint	3	general
-complaint	4	general
+complaint	3	law
+complaint	4	law
 complete	1	general
-complete	2	general
-complete	3	general
-complete	4	work
-complete	5	work
-completely	1	general
-completely	2	general
-completely	3	general
-completely	4	work
-completely	5	work
+complete	2	work, time
+complete	3	personality, work
+complete	4	work, daily life
+complete	5	work, education
 complex	1	general
-complex	2	general
-complex	3	general
-complex	4	general
+complex	2	psychology, science
+complex	3	industry, construction
+complex	4	science
 complicated	1	general
 complicated	2	general
-component	1	general
-component	2	general
-computer	1	general
-concentrate	1	general
-concentrate	2	general
-concentration	1	general
-concentration	2	general
-concept	1	general
-concern	1	general
-concern	2	general
-concern	3	work
-concern	4	general
-concern	5	work, family
-concern	6	animals
-concern	7	general
-concern	8	general
-concerned	1	general
-concerned	2	general
-concert	1	general
-concert	2	entertainment
-concert	3	general
-conclude	1	work
-conclude	2	general
-conclude	3	general
-conclude	4	general
-conclusion	1	general
-conclusion	2	general
-conclusion	3	general
-conclusion	4	general
-condition	1	general
-condition	2	general
-condition	3	general
-condition	4	general
+component	1	engineering, science
+component	2	engineering, technology, science
+computer	1	technology, work, education
+concentrate	1	education, work, psychology
+concentrate	2	science, cooking
+concentration	1	psychology, education, work
+concentration	2	science, cooking
+concept	1	philosophy, education, science
+concern	1	communication, work
+concern	2	business, finance
+concern	3	daily life, work
+concern	4	emotions, feelings
+concern	5	business, economy
+concern	6	informal, daily life
+concern	7	work, social
+concern	8	emotions, feelings
+concerned	1	work, social
+concerned	2	emotions, feelings
+concert	1	teamwork, social
+concert	2	music, entertainment
+concert	3	work, teamwork, management
+conclude	1	work, time, formal
+conclude	2	communication, education, science
+conclude	3	business, law, communication
+conclude	4	business, law, politics
+conclusion	1	time, literature, communication
+conclusion	2	communication, education, formal
+conclusion	3	business, law, management
+conclusion	4	politics, law, government
+condition	1	law, business, daily life
+condition	2	daily life, social
+condition	3	social, history
+condition	4	daily life, health, science
 condition	5	health, medicine
-condition	6	general
-condition	7	general
-condition	8	general
-condition	9	general
-condition	10	general
-condition	11	general
-condition	12	work
-condition	13	general
-condition	14	education
-conduct	1	animals
-conduct	2	general
-conduct	3	general
-conduct	4	general
-conduct	5	general
-conduct	6	family
-conduct	7	general
-conference	1	general
-conference	2	general
-confidence	1	general
-confidence	2	general
-confidence	3	general
-confidence	4	general
-confidence	5	general
-confident	1	general
-confident	2	general
-confident	3	general
-confident	4	general
-confident	5	general
-confident	6	general
-confirm	1	general
-confirm	2	general
-confirm	3	work
-confirm	4	work
-confirm	5	work
-conflict	1	family
-conflict	2	general
-conflict	3	general
-conflict	4	general
-conflict	5	general
-confuse	1	work
-confuse	2	work
-confuse	3	general
-confuse	4	work
-confused	1	family
-confused	2	general
-confused	3	general
-confused	4	general
-confusing	1	general
-confusing	2	family
-congress	1	general
-congress	2	general
-congress	3	work, food, government
-congress	4	animals
-connect	1	general
-connect	2	general
-connect	3	work
-connect	4	general
-connect	5	general
-connected	1	family
-connected	2	general
-connected	3	general
-connected	4	general
-connection	1	general
-connection	2	general
-connection	3	general
+condition	6	grammar, education
+condition	7	education
+condition	8	law, business, formal
+condition	9	science, formal
+condition	10	business, law, formal
+condition	11	business, industry
+condition	12	health, exercise, sports
+condition	13	education
+condition	14	psychology, social
+conduct	1	social, education, personality
+conduct	2	management, work, business
+conduct	3	work, management, education
+conduct	4	work, science, business
+conduct	5	management, music, work
+conduct	6	social, formal
+conduct	7	science, engineering
+conference	1	business, work, politics
+conference	2	work, communication, business
+confidence	1	relationships, friendship, communication
+confidence	2	relationships, friendship, communication
+confidence	3	relationships, social, business
+confidence	4	feelings, communication
+confidence	5	personality, feelings
+confident	1	feelings, communication
+confident	2	personality, emotions, success
+confident	3	relationships, feelings
+confident	4	personality, social
+confident	5	personality, social
+confident	6	friendship, relationships
+confirm	1	communication, business, law
+confirm	2	law, government, formal
+confirm	3	communication, formal
+confirm	4	psychology, social
+confirm	5	religion
+conflict	1	social, relationships, politics
+conflict	2	politics, military, history
+conflict	3	communication, philosophy, social
+conflict	4	social, politics, work
+conflict	5	communication, law, science
+confuse	1	daily life, communication
+confuse	2	communication, education
+confuse	3	daily life, psychology, communication
+confuse	4	emotions, social
+confused	1	grammar
+confused	2	daily life, communication
+confused	3	communication, psychology
+confused	4	emotions, social
+confusing	1	communication, education
+confusing	2	grammar
+congress	1	social, politics, formal
+congress	2	politics, science, business
+congress	3	government, politics, law
+congress	4	politics, business, social
+connect	1	technology, engineering, transportation
+connect	2	psychology, communication
+connect	3	communication, literature
+connect	4	family, social, relationships
+connect	5	transportation, technology
+connected	1	grammar
+connected	2	communication, education, literature
+connected	3	family, relationships, social
+connected	4	technology, internet, transportation
+connection	1	communication, internet, relationships
+connection	2	communication, literature
+connection	3	social, business, relationships
 connection	4	family
-connection	5	general
-connection	6	general
-connection	7	transportation
-connection	8	general
-conscious	1	general
-consequence	1	general
-consequence	2	general
-consequence	3	general
-conservative	1	general
-conservative	2	general
-conservative	3	general
-conservative	4	general
-conservative	5	general
-conservative	6	family
-consider	1	family, transportation
-consider	2	general
-consider	3	family, transportation
-consider	4	general
-consideration	1	general
-consideration	2	general
-consideration	3	general
-consideration	4	economy, finance
-consideration	5	general
-consideration	6	general
-consist	1	general
-consist	2	general
-consist	3	general
-consistent	1	general
-consistent	2	general
-consistent	3	general
-constant	1	general
-constant	2	general
-constant	3	general
-constant	4	general
-constant	5	general
-constant	6	animals
-constantly	1	general
-constantly	2	general
-constantly	3	general
-constantly	4	general
-constantly	5	general
-constantly	6	animals
-construct	1	family, transportation
-construct	2	work
-construct	3	general
-construct	4	general
-construction	1	general
-construction	2	general
-construction	3	animals
-construction	4	general
-construction	5	general
-construction	6	general
-consume	1	general
-consume	2	general
-consume	3	general
-consume	4	work
-consume	5	general
-consume	6	general
-consumer	1	food
-contact	1	general
-contact	2	general
-contact	3	family, animals
-contact	4	general
-contact	5	work
-contact	6	general
+connection	5	religion
+connection	6	business, shopping
+connection	7	transportation, travel
+connection	8	engineering, construction
+conscious	1	psychology, health, medicine
+consequence	1	daily life, law, science
+consequence	2	science, philosophy, formal
+consequence	3	formal, social, business
+conservative	1	environment, culture, formal
+conservative	2	politics, personality, social
+conservative	3	finance, personality, clothing
+conservative	4	politics, social
+conservative	5	politics, philosophy
+conservative	6	politics, government
+consider	1	daily life, work, management
+consider	2	social, relationships, work
+consider	3	communication, formal
+consider	4	communication, formal
+consideration	1	work, management, daily life
+consideration	2	social, relationships
+consideration	3	social, formal
+consideration	4	law, finance, business
+consideration	5	communication, formal
+consideration	6	formal, business
+consist	1	science, education, formal
+consist	2	philosophy, formal
+consist	3	formal, law
+consistent	1	science, cooking
+consistent	2	science, communication, law
+consistent	3	personality, work
+constant	1	personality, success
+constant	2	relationships, personality
+constant	3	time, daily life
+constant	4	science, time
+constant	5	mathematics, science, programming
+constant	6	science, mathematics, programming
+construct	1	psychology, philosophy, science
+construct	2	construction, engineering
+construct	3	grammar, education, communication
+construct	4	mathematics, arts
+construction	1	construction, engineering
+construction	2	construction, urban
+construction	3	grammar, education
+construction	4	law, literature, formal
+construction	5	mathematics, design
+construction	6	construction, industry
+consume	1	nature, safety
+consume	2	food, economy, daily life
+consume	3	economy, environment, daily life
+consume	4	emotions, health
+consume	5	nature, safety
+consume	6	health, emotions
+consumer	1	business, economy, shopping
+contact	1	daily life, science
+contact	2	engineering, technology
+contact	3	engineering, technology
+contact	4	communication, social, business
+contact	5	social, business
+contact	6	work, business, communication
 contact	7	health, medicine
-contact	8	general
-contain	1	general
-contain	2	general
-contain	3	general
-contain	4	general
-container	1	family, animals
-container	2	general
-container	3	general
-contemporary	1	religion
-contemporary	2	religion
-contemporary	3	religion
-contemporary	4	general
-content1	1	general
-content1	2	general
-content1	3	general
-content1	4	general
-content1	5	family
-content1	6	general
-content1	7	general
-content1	8	general
-content1	9	family
-content1	10	work
-contest	1	family
-contest	2	family
-contest	3	family
-contest	4	family
-contest	5	general
-contest	6	family
-contest	7	family
-context	1	general
-context	2	general
-continent	1	general
-continent	2	general
-continent	3	general
-continue	1	work
-continue	2	general
-continue	3	general
-continue	4	general
-continue	5	general
-continuous	1	general
-continuous	2	general
-continuous	3	general
-contract	1	general
-contract	2	work
-contract	3	general
-contract	4	general
-contract	5	work
-contract	6	general
-contract	7	work
-contract	8	general
-contract	9	general
-contrast	1	general
-contrast	2	animals
-contrast	3	work
-contribute	1	general
-contribution	1	general
-contribution	2	general
-contribution	3	general
-contribution	4	general
-control	1	general
-control	2	general
-control	3	general
-control	4	general
-control	5	animals
-control	6	transportation
-control	7	transportation
-control	8	transportation
-control	9	general
-control	10	work
-control	11	general
-control	12	general
-control	13	general
-convenient	1	general
-conversation	1	general
-conversation	2	general
-convert	1	general
-convert	2	general
-convert	3	work, religion
-convert	4	general
-convert	5	general
-convert	6	general
-convince	1	work
-convince	2	work
-convinced	1	family
-convinced	2	general
-cook	1	family
-cook	2	food
-cook	3	general
-cook	4	work
-cook	5	food
-cook	6	food
-cookie	1	food
-cookie	2	food
-cooking	1	food
-cooking	2	animals, food
-cooking	3	general
-cooking	4	food
-cool	1	general
-cool	2	general
-cool	3	general
-cool	4	religion
-cool	5	general
-cool	6	economy, finance
-cool	7	general
-cool	8	general
-cool	9	work
-cool	10	work
-copy	1	general
-copy	2	general
-copy	3	general
-copy	4	general
-copy	5	general
-copy	6	general
-copy	7	general
-copy	8	general
-core	1	general
-core	2	general
-core	3	general
-core	4	general
-core	5	general
-core	6	general
-corn	1	family
-corn	2	general
-corn	3	general
-corn	4	general
-corn	5	general
-corn	6	general
-corn	7	general
-corn	8	general
-corner	1	general
-corner	2	general
-corner	3	general
-corner	4	education
-corner	5	general
-corner	6	work
-corner	7	general
-corner	8	general
-corner	9	education
-corner	10	general
-corporate	1	general
-correct	1	general
-correct	2	general
-correct	3	health, medicine
-correct	4	general
-correct	5	work, animals
-correctly	1	general
-correctly	2	general
-correctly	3	health, medicine
-correctly	4	general
-correctly	5	work, animals
-cost	1	general
-cost	2	general
-cost	3	general
-cost	4	general
-cost	5	general
-cost	6	general
-cost	7	general
-cost	8	work
-cost	9	general
-costume	1	general
-costume	2	general
-costume	3	animals
-costume	4	general
-cotton	1	general
-cotton	2	general
-cotton	3	general
-cotton	4	general
-cotton	5	general
-cotton	6	general
-cotton	7	general
-cotton	8	work
-could	1	general
-could	2	general
-could	3	general
-council	1	general
-count	1	family, transportation
-count	2	general
-count	3	general
-count	4	general
-count	5	family
-count	6	general
-count	7	general
-count	8	general
-count	9	general
-count	10	general
-country	1	food
-country	2	food
-country	3	food
-country	4	general
-country	5	general
-countryside	1	general
-countryside	2	general
-county	1	family, transportation
-county	2	general
-county	3	general
-county	4	general
-county	5	family
-county	6	general
-county	7	general
-county	8	general
-county	9	general
-county	10	general
-county	11	general
-couple	1	general
-couple	2	general
-couple	3	animals
-couple	4	animals
-couple	5	general
-couple	6	general
-couple	7	general
-couple	8	general
-couple	9	general
-couple	10	general
-couple	11	general
-couple	12	general
-couple	13	general
-courage	1	general
-course	1	general
-course	2	education
-course	3	transportation
-course	4	family, animals, transportation
-course	5	food
+contact	8	communication, engineering
+contain	1	daily life, science
+contain	2	emotions, feelings
+contain	3	military, safety, health
+contain	4	mathematics, education
+container	1	daily life, food, home
+container	2	business, industry, transportation
+container	3	transportation, business, industry
+contemporary	1	arts, culture, history
+contemporary	2	history, media, time
+contemporary	3	history, social
+contemporary	4	media, work
+content1	1	communication, media, literature
+content1	2	science, mathematics, engineering
+content1	3	science, food
+contest	1	communication, politics, law
+contest	2	sports, competition, entertainment
+contest	3	military, politics, history
+contest	4	communication, law
+contest	5	law, politics
+contest	6	competition, sports, politics
+contest	7	politics, government
+context	1	literature, communication, education
+context	2	history, social, communication
+continent	1	philosophy, religion, formal
+continent	2	religion, relationships, formal
+continent	3	geography, nature
+continue	1	time, work, daily life
+continue	2	work, management
+continue	3	time, daily life
+continue	4	work, daily life
+continue	5	law
+continuous	1	time, science, engineering
+continuous	2	work, time
+continuous	3	work, management
+contract	1	law, business, work
+contract	2	business, law, construction
+contract	3	marriage, relationships
+contract	4	health, medicine
+contract	5	business, law, work
+contract	6	science, body
+contract	7	emotions, feelings
+contract	8	grammar, communication
+contract	9	business, law, construction
+contrast	1	arts, photography, communication
+contrast	2	arts, design, communication
+contrast	3	arts, design, communication
+contribute	1	work, teamwork, social
+contribution	1	work, teamwork, finance
+contribution	2	social, business, finance
+contribution	3	media, literature, communication
+contribution	4	military, government, finance
+control	1	management, government, work
+control	2	transportation, technology, engineering
+control	3	emotions, psychology
+control	4	science, management, work
+control	5	science
+control	6	transportation, safety, travel
+control	7	transportation, safety
+control	8	engineering, transportation, technology
+control	9	religion, culture
+control	10	management, technology, work
+control	11	emotions, psychology
+control	12	management, science, work
+control	13	economy, government, business
+convenient	1	daily life, shopping, travel
+conversation	1	communication, social, daily life
+conversation	2	relationships, body
+convert	1	religion
+convert	2	politics, social
+convert	3	religion, politics
+convert	4	science, technology, finance
+convert	5	crime, law, finance
+convert	6	sports
+convince	1	communication, social
+convince	2	communication, psychology, law
+convinced	1	communication, psychology
+convinced	2	feelings, psychology
+cook	1	cooking, restaurant, career
+cook	2	cooking, food, home
+cook	3	finance, crime, business
+cook	4	sports, health, informal
+cook	5	cooking, home, restaurant
+cook	6	cooking, food
+cookie	1	food, cooking
+cookie	2	food, cooking
+cooking	1	cooking, food, home
+cooking	2	cooking, food, home
+cooking	3	finance, crime, business
+cooking	4	cooking, food
+cool	1	weather, daily life, food
+cool	2	appearance, informal, social
+cool	3	personality, emotions
+cool	4	emotions, relationships, personality
+cool	5	personality, social
+cool	6	money, informal
+cool	7	weather, nature
+cool	8	nature, weather
+cool	9	weather, cooking, daily life
+cool	10	emotions, relationships
+copy	1	work, education, technology
+copy	2	education, arts, work
+copy	3	literature, media
+copy	4	media, literature, work
+copy	5	media, communication
+copy	6	arts, design
+copy	7	work, education, arts
+copy	8	education
+core	1	food, plants
+core	2	work, management, science
+core	3	engineering, industry
+core	4	engineering, science, technology
+core	5	emotions, psychology
+core	6	cooking, food
+corn	1	health, body, medicine
+corn	2	farming, food, plants
+corn	3	farming, plants
+corn	4	food, farming, plants
+corn	5	food, informal
+corn	6	cooking, food
+corn	7	industry, cooking
+corn	8	farming, animals
+corner	1	home, urban, construction
+corner	2	daily life, home
+corner	3	geography, travel
+corner	4	finance, business, economy
+corner	5	sports
+corner	6	construction, design
+corner	7	daily life, home
+corner	8	competition, social, crime
+corner	9	finance, business, economy
+corner	10	business, finance, economy
+corporate	1	business, management, law
+correct	1	education, work, communication
+correct	2	social, formal
+correct	3	education, work, engineering
+correct	4	law, family, education
+correct	5	medicine, science, health
+cost	1	shopping, money, business
+cost	2	finance, business, money
+cost	3	time, work, daily life
+cost	4	law, money
+cost	5	money, shopping, finance
+cost	6	shopping, money, business
+cost	7	work, time, finance
+cost	8	business, finance, daily life
+cost	9	finance, business, management
+costume	1	clothing, culture, arts
+costume	2	clothing, entertainment, holiday
+costume	3	clothing, appearance, culture
+costume	4	clothing, entertainment, arts
+cotton	1	plants, farming, industry
+cotton	2	plants, farming
+cotton	3	clothing, industry
+cotton	4	clothing, industry
+cotton	5	clothing
+cotton	6	relationships, friendship
+cotton	7	relationships, feelings
+cotton	8	clothing
+could	1	communication
+could	2	communication, social, formal
+could	3	communication
+council	1	government, politics, management
+count	1	history, government, culture
+count	2	education, finance, daily life
+count	3	finance, science, sports
+count	4	law, crime
+count	5	politics, government
+count	6	education, money, daily life
+count	7	finance, management, daily life
+count	8	communication, psychology
+count	9	education, daily life, money
+count	10	social, work, competition
+country	1	geography, government, politics
+country	2	geography, culture, politics
+country	3	government, social, politics
+country	4	geography, work
+country	5	rural, geography, nature
+countryside	1	rural, geography, nature
+countryside	2	rural, social
+county	11	geography, government
+couple	1	daily life, shopping
+couple	2	relationships, marriage, social
+couple	3	animals, hobby
+couple	4	animals, hobby
+couple	5	science, engineering
+couple	6	daily life, relationships
+couple	7	daily life, work, animals
+couple	8	engineering, transportation, work
+couple	9	marriage, relationships
+couple	10	communication, psychology
+couple	11	engineering, transportation
+couple	12	marriage, relationships
+couple	13	animals, science
+courage	1	personality, emotions, military
+course	1	time
+course	2	sports, leisure
+course	3	travel, transportation, geography
+course	4	management, work, social
+course	5	food, restaurant, cooking
 course	6	education
-course	7	general
-course	8	general
-course	9	animals
-course	10	general
-course	11	general
-course	12	general
-course	13	general
-course	14	general
-course	15	family
-court	1	general
-court	2	general
-court	3	general
-court	4	general
-court	5	general
-court	6	general
-court	7	family, animals
-court	8	general
-court	9	general
-court	10	general
+course	7	medicine, education, time
+course	8	construction
+course	9	personality, philosophy, social
+course	10	health, body, medicine
+course	11	animals, hobby, sports
+course	12	sports, animals
+course	13	sports, exercise, animals
+course	14	nature, body
+course	15	animals, military, history
+court	1	home, construction
+court	2	law, government, crime
+court	3	history, government, politics
+court	4	sports
+court	5	urban, geography
+court	6	relationships, social
+court	7	politics, social, business
+court	8	relationships, social
+court	9	relationships, feelings
+court	10	daily life, social
 cousin	1	family
-cousin	2	animals
-cover	1	animals
-cover	2	general
-cover	3	general
-cover	4	general
-cover	5	general
-cover	6	general
-cover	7	economy, finance
-cover	8	entertainment
-cover	9	general
-cover	10	general
-cover	11	general
-cover	12	general
-cover	13	general
-cover	14	general
-cover	15	general
-cover	16	general
-cover	17	general
-cover	18	general
-cover	19	animals
-cover	20	general
-cover	21	general
+cousin	2	history, government, formal
+cover	1	daily life, literature, communication
+cover	2	cooking, home, daily life
+cover	3	nature, plants
+cover	4	safety, military, nature
+cover	5	daily life, social
+cover	6	restaurant, food, home
+cover	7	finance, business, law
+cover	8	music, entertainment
+cover	9	daily life, home
+cover	10	clothing, daily life
+cover	11	military, safety
+cover	12	social, communication
+cover	13	communication, work, education
+cover	14	daily life, nature
+cover	15	travel, transportation
+cover	16	money, finance
+cover	17	military, crime, safety
+cover	18	animals, farming, nature
+cover	19	animals, farming
+cover	20	media, communication, work
+cover	21	finance, business, safety
 covered	1	general
-covered	2	general
-covered	3	general
-covered	4	general
-covered	5	general
-cow	1	animals
-cow	2	animals
-cow	3	work
-crash	1	work
-crash	2	general
-crash	3	transportation
-crash	4	general
-crash	5	general
-crash	6	general
-crash	7	general
-crash	8	general
-crash	9	general
-crash	10	general
-crash	11	general
-crazy	1	general
-crazy	2	general
-crazy	3	transportation
-crazy	4	general
-crazy	5	work
-cream	1	family
-cream	2	family
-cream	3	family
-cream	4	family
-cream	5	general
-cream	6	family
-cream	7	family
-cream	8	family
-cream	9	work, family
-cream	10	family
-cream	11	animals
-cream	12	family
-create	1	general
-create	2	work
-create	3	general
-create	4	general
-create	5	work
-creation	1	general
-creation	2	general
-creation	3	general
-creation	4	general
-creative	1	general
-creature	1	general
-creature	2	general
-creature	3	general
-creature	4	general
-credit	1	family
-credit	2	economy, finance, family
-credit	3	economy, finance
-credit	4	economy, finance
-credit	5	economy, finance
-credit	6	general
-credit	7	family
-credit	8	general
-credit	9	general
-credit	10	general
-credit	11	general
-credit	12	general
-credit	13	general
-credit	14	general
-crew	1	work, transportation
-crew	2	general
-crew	3	general
-crew	4	work, transportation
-crew	5	general
-crime	1	general
-crime	2	general
-criminal	1	general
-criminal	2	general
-crisis	1	general
+covered	2	construction, home, daily life
+covered	3	daily life, home
+covered	4	military
+covered	5	clothing, appearance
+cow	1	animals, farming
+cow	2	animals, nature
+cow	3	social, emotions, communication
+crash	1	home, daily life, industry
+crash	2	daily life, weather
+crash	3	transportation, safety
+crash	4	finance, economy, business
+crash	5	technology, work
+crash	6	daily life, safety
+crash	7	transportation, safety
+crash	8	finance, business, economy
+crash	9	technology, programming
+crash	10	daily life, crime
+crash	11	social, entertainment
+crazy	1	feelings, emotions, hobby
+crazy	2	health, psychology, emotions
+crazy	3	home, construction, daily life
+crazy	4	health, body
+crazy	5	design, home, construction
+cream	1	food, cooking
+cream	2	food, daily life
+cream	3	appearance, health, daily life
+cream	4	clothing, daily life
+cream	5	social, success, work
+cream	6	design, appearance, clothing
+cream	7	cooking, food
+cream	8	food, cooking, restaurant
+cream	9	cooking, food
+cream	10	appearance, daily life
+cream	11	sports, competition
+cream	12	food, cooking
+create	1	arts, work, design
+create	2	social, daily life
+create	3	government, history, formal
+create	4	arts, entertainment
+create	5	social, emotions, informal
+creation	1	arts, religion, philosophy
+creation	2	arts, design, literature
+creation	3	government, history, formal
+creation	4	arts, entertainment
+creative	1	arts, work, design
+creature	1	animals, nature, science
+creature	2	social, daily life
+creature	3	politics, work, social
+creature	4	food, social, informal
+credit	1	finance, business, shopping
+credit	2	finance, money, business
+credit	3	finance, money
+credit	4	finance, money, business
+credit	5	finance, money, government
+credit	6	relationships, social, communication
+credit	7	social, career, success
+credit	8	success, family, social
+credit	9	politics, social, business
+credit	10	work, success, teamwork
+credit	11	finance, business
+credit	12	communication, social
+credit	13	work, communication, success
+credit	14	finance, business
+crew	1	transportation, work, travel
+crew	2	work, teamwork
+crew	3	social, informal
+crew	4	transportation, work, career
+crew	5	animals
+crime	1	crime, law
+crime	2	crime, law, social
+criminal	1	crime, law
+criminal	2	crime, law
+crisis	1	economy, politics, daily life
 crisis	2	health, medicine
-criterion	1	general
-critic	1	general
-critic	2	general
-critical	1	general
-critical	2	general
-critical	3	general
-critical	4	general
-critical	5	general
-criticism	1	general
-criticism	2	general
-criticize	1	general
-crop	1	general
-crop	2	general
-crop	3	general
-crop	4	general
-crop	5	general
-crop	6	general
-crop	7	general
-crop	8	general
-crop	9	animals
-crop	10	general
-crop	11	general
-crop	12	general
-crop	13	general
-crop	14	general
-cross	1	work
-cross	2	general
-cross	3	general
-cross	4	animals, transportation
-cross	5	general
-cross	6	general
-cross	7	general
-cross	8	general
-cross	9	general
-cross	10	transportation
-cross	11	animals
-cross	12	general
-cross	13	general
-cross	14	work
-cross	15	animals, transportation
-cross	16	transportation
-cross	17	general
-cross	18	transportation
-cross	19	general
-cross	20	general
-cross	21	general
-cross	22	general
-cross	23	general
-cross	24	transportation
-crowd	1	general
-crowd	2	general
-crowd	3	animals
-crowd	4	general
-crowd	5	general
-crowd	6	general
-crowd	7	general
-crowd	8	general
-crowd	9	work
-crowd	10	general
-crowd	11	general
-crowd	12	work
+criterion	1	work, education, science
+critic	1	arts, literature, media
+critic	2	social, communication
+critical	1	literature, arts, education
+critical	2	personality, social, communication
+critical	3	health, medicine, safety
+critical	4	work, management, daily life
+critical	5	science, engineering
+criticism	1	arts, literature, communication
+criticism	2	communication, social, arts
+criticize	1	communication, social, arts
+crop	1	farming, food, nature
+crop	2	farming, plants
+crop	3	daily life, work
+crop	4	animals, body
+crop	5	animals, sports, farming
+crop	6	appearance, daily life
+crop	7	industry, farming
+crop	8	farming, industry
+crop	9	food, cooking, animals
+crop	10	animals, nature
+crop	11	farming, food
+crop	12	farming, plants
+crop	13	daily life, photography, appearance
+crop	14	farming, food
+cross	1	religion, culture
+cross	2	religion
+cross	3	design, daily life
+cross	4	education, communication
+cross	5	emotions, feelings, religion
+cross	6	military, history, government
+cross	7	science, animals, plants
+cross	8	science, design
+cross	9	crime, sports
+cross	10	design, transportation
+cross	11	emotions, feelings, personality
+cross	12	communication, daily life
+cross	13	science, animals, plants
+cross	14	crime, sports
+cross	15	travel, transportation, daily life
+cross	16	education, work, communication
+cross	17	daily life, body
+cross	18	daily life, social
+cross	19	sports, animals, transportation
+cross	20	education, communication, work
+cross	21	social, competition
+cross	22	animals, farming, science
+cross	23	travel, transportation
+cross	24	transportation, urban
+crowd	1	social, urban, daily life
+crowd	2	social, politics
+crowd	3	social, friendship, informal
+crowd	4	daily life, informal
+crowd	5	transportation, travel
+crowd	6	social, urban
+crowd	7	daily life, urban, transportation
+crowd	8	transportation, travel
+crowd	9	daily life, home
+crowd	10	social, urban
+crowd	11	social, communication
+crowd	12	sports, competition
 crowded	1	general
-crowded	2	general
-crowded	3	general
-crowded	4	general
-crucial	1	general
-crucial	2	general
-cruel	1	general
-cruel	2	general
-cry	1	general
-cry	2	general
-cry	3	general
-cry	4	general
-cry	5	general
+crowded	2	urban, social, transportation
+crowded	3	daily life, home
+crowded	4	daily life, urban, transportation
+crucial	1	work, management, success
+crucial	2	design, science
+cruel	1	personality, social, crime
+cruel	2	emotions, daily life, history
+cry	1	emotions, communication
+cry	2	shopping, urban, daily life
+cry	3	politics, communication, social
+cry	4	emotions, feelings
+cry	5	politics, social, media
 cry	6	animals
-cry	7	general
-cry	8	general
-cry	9	general
-cultural	1	general
-cultural	2	general
-culture	1	general
-culture	2	general
-culture	3	general
-culture	4	general
-culture	5	animals
-culture	6	general
-culture	7	general
-culture	8	general
-culture	9	general
-culture	10	general
-culture	11	general
-cup	1	general
-cup	2	general
-cup	3	general
-cup	4	general
-cup	5	general
-cup	6	general
-cup	7	general
-cup	8	general
-cup	9	general
-cup	10	general
-cupboard	1	general
-cure	1	work, animals, health, medicine
-cure	2	health, medicine
-cure	3	general
-cure	4	general
-cure	5	health, medicine
-cure	6	health, medicine
-cure	7	animals
-cure	8	general
-curly	1	family, animals
-curly	2	entertainment
-curly	3	general
-currency	1	economy, finance, religion
-currency	2	economy, finance
-currency	3	general
-current	1	education, food
-current	2	general
-current	3	general
-current	4	general
-current	5	religion
-currently	1	general
-currently	2	general
-currently	3	religion
-curtain	1	general
-curtain	2	entertainment
-curtain	3	general
-curtain	4	general
-curtain	5	animals
-curtain	6	general
-curve	1	family, transportation
-curve	2	work, family
+cry	7	communication, emotions
+cry	8	emotions, feelings
+cry	9	shopping, communication, urban
+cultural	1	culture, history, arts
+cultural	2	farming, plants
+culture	1	education, culture
+culture	2	education, culture
+culture	3	culture, history, social
+culture	4	farming, plants
+culture	5	farming, animals
+culture	6	science, medicine
+culture	7	farming, plants
+culture	8	farming, animals
+culture	9	science, medicine
+culture	10	education, philosophy, personality
+culture	11	education, culture, social
+cup	1	food, daily life, home
+cup	2	sports, competition
+cup	3	plants, science
+cup	4	medicine, health
+cup	5	food, social
+cup	6	daily life, design
+cup	7	emotions, literature, philosophy
+cup	8	social, informal
+cup	9	body, daily life
+cup	10	medicine, health
+cupboard	1	home, daily life, cooking
+cure	1	medicine, health
+cure	2	medicine, health
+cure	3	industry, engineering
+cure	4	religion
+cure	5	medicine, health
+cure	6	personality, psychology, social
+cure	7	cooking, food
+cure	8	industry, engineering
+curly	3	appearance, body
+currency	1	finance, economy
+currency	2	finance, money, economy
+currency	3	social, communication
+current	1	nature, science, engineering
+current	2	social, media, politics
+current	3	time, finance, law
+current	4	social, communication
+current	5	time, daily life
+curtain	1	home, daily life
+curtain	2	entertainment, arts
+curtain	3	weather, nature, military
+curtain	4	military, history, construction
+curtain	5	home, safety, engineering
+curtain	6	home, daily life
+curve	1	transportation, design, science
+curve	2	design, engineering, daily life
 curved	1	general
-curved	2	family
-custom	1	general
-custom	2	work
-custom	3	general
-custom	4	general
-custom	5	general
-custom	6	general
-customer	1	general
-customer	2	family
-cut	1	entertainment
-cut	2	general
-cut	3	general
-cut	4	general
-cut	5	general
-cut	6	transportation
-cut	7	general
-cut	8	work
-cut	9	general
-cut	10	general
-cut	11	general
-cut	12	general
-cut	13	general
-cut	14	general
-cut	15	work
-cut	16	work
-cut	17	general
-cut	18	work
-cut	19	general
-cut	20	general
-cut	21	work
-cut	22	general
-cut	23	general
-cut	24	general
-cut	25	general
-cut	26	general
-cycle	1	general
-cycle	2	general
-cycle	3	entertainment
-cycle	4	transportation
-cycle	5	general
-cycle	6	transportation
-dad	1	family
-daily	1	work
-daily	2	general
-daily	3	work
-daily	4	general
-daily	5	general
-daily	6	general
-daily	7	general
-daily	8	general
-damage	1	general
-damage	2	general
-damage	3	economy, finance
-damage	4	economy, finance
-damage	5	work
-damage	6	work, family
-dance	1	general
-dance	2	entertainment
-dance	3	general
-dance	4	general
-dance	5	general
-dance	6	general
-dance	7	work
-dance	8	general
-dancer	1	general
+curved	2	appearance, design
+custom	1	culture, social, history
+custom	2	law, business, shopping
+custom	3	government, finance, travel
+custom	4	shopping, business
+custom	5	business, design, industry
+custom	6	design, technology, shopping
+customer	1	shopping, business
+customer	2	informal, social
+cut	1	daily life, cooking, medicine
+cut	2	business, finance, economy
+cut	3	literature, media, arts
+cut	4	clothing, design
+cut	5	sports
+cut	6	transportation, engineering
+cut	7	arts, design
+cut	8	emotions, relationships, communication
+cut	9	social, relationships
+cut	10	entertainment, arts
+cut	11	daily life, cooking, work
+cut	12	relationships, daily life
+cut	13	science, transportation
+cut	14	business, finance, work
+cut	15	emotions, feelings, relationships
+cut	16	weather, feelings
+cut	17	clothing, design
+cut	18	work, daily life
+cut	19	sports
+cut	20	leisure, entertainment
+cut	21	social, relationships
+cut	22	education, work, informal
+cut	23	body, health
+cut	24	daily life, cooking
+cut	25	travel, transportation
+cut	26	informal, daily life
+cycle	1	science, time, nature
+cycle	2	time, science
+cycle	3	literature, music, arts
+cycle	4	transportation, sports, daily life
+cycle	5	science, time
+cycle	6	transportation, sports, exercise
+dad	1	family, informal
+daily	8	time, daily life
+damage	1	safety, daily life
+damage	2	business, safety, law
+damage	3	law, finance, money
+damage	4	money, shopping, informal
+damage	5	safety, daily life, business
+damage	6	relationships, social, emotions
+dance	1	arts, entertainment, leisure
+dance	2	music, arts, entertainment
+dance	3	social, entertainment, leisure
+dance	4	arts, entertainment, leisure
+dance	5	emotions, nature, daily life
+dance	6	arts, entertainment, exercise
+dance	7	entertainment, family, arts
+dance	8	daily life, family
+dancer	1	arts, entertainment, career

@@ -1,849 +1,817 @@
-fairly	1	general
-fairly	2	law, crime, personality
-fairly	3	general
-fairly	4	appearance
-fairly	5	general
-fairly	6	general
-fairly	7	body, appearance
-fairly	8	general
-fairly	9	crime, personality
-fairly	10	general
-fairly	11	personality
-fairly	12	general
-fairly	13	weather, appearance
-fairly	14	general
-fairly	15	industry, transportation
-faith	1	general
-faith	2	general
-faith	3	general
-faith	4	communication
-faith	5	personality
-fall	1	plants
-fall	2	politics
-fall	3	money
-fall	4	sports
-fall	5	relationships
-fall	6	weather
-fall	7	industry, plants
-fall	8	general
-fall	9	nature
-fall	10	animals
-fall	11	technology
-fall	12	clothing
-fall	13	plants, weather, time
-fall	14	general
-fall	15	plants, body
-fall	16	general
-fall	17	politics
-fall	18	general
-fall	19	relationships
-fall	20	military
-fall	21	general
-fall	22	communication
-fall	23	animals
-fall	24	general
-fall	25	general
-fall	26	general
-fall	27	general
-fall	28	general
-fall	29	military
-fall	30	industry, plants
-false	1	general
-false	2	general
-false	3	crime, personality
-false	4	crime
-familiar	1	family
-familiar	2	friendship
-familiar	3	general
-familiar	4	personality, informal
-familiar	5	relationships
-familiar	6	friendship
-familiar	7	religion, work, home
-family	1	family
-family	2	family
-family	3	family
-family	4	culture
-family	5	education, communication
-famous	1	general
-famous	2	general
-fan	1	sports, emotions, feelings
-fan	2	technology
-fan	3	farming, technology
-fan	4	technology, animals
-fan	5	technology, transportation
-fan	6	weather
-fan	7	farming, technology
-fan	8	general
-fan	9	general
-fan	10	technology
-fan	11	weather
-fan	12	general
-fancy	1	general
-fancy	2	general
-fancy	3	personality
-fancy	4	general
-fancy	5	hobby, emotions, feelings
-fancy	6	design
-fancy	7	plants
-fancy	8	general
-fancy	9	personality
-fancy	10	general
-fancy	11	hobby, design
-fancy	12	general
-fancy	13	emotions, feelings
-fancy	14	animals, plants, hobby
-fantastic	1	personality
-fantastic	2	general
-fantastic	3	general
-fantastic	4	personality
-far	1	general
-far	2	general
-far	3	general
-far	4	general
-far	5	general
-farm	1	farming
-farm	2	farming
-farm	3	food, animals
-farm	4	home
-farm	5	home
-farm	6	farming
-farm	7	money, work
-farm	8	family, home
-farm	9	money
-farm	10	farming
-farmer	1	work, farming
-farmer	2	work, farming
-farming	1	education
-farming	2	work, farming
-fascinating	1	emotions, feelings
-fascinating	2	education
-fashion	1	appearance, design, personality
-fashion	2	appearance, clothing, design
-fashion	3	entertainment, informal
-fashion	4	general
-fashion	5	arts
-fashionable	1	appearance, clothing, design, personality
-fashionable	2	appearance, clothing, design, personality
-fast	1	general
-fast	2	general
-fast	3	general
-fast	4	general
-fast	5	general
-fast	6	general
-fast	7	general
-fast	8	general
-fast	9	literature
-fast	10	religion, food
-fast	11	religion, time
-fast	12	health
-fast	13	religion, health
-fast	14	health
-fasten	1	general
-fasten	2	general
-fasten	3	body, psychology
-fasten	4	general
-fasten	5	general
-fasten	6	general
-fat	1	food, health
-fat	2	health
-fat	3	health
-fat	4	health
-fat	5	industry
-fat	6	general
-fat	7	farming
-fat	8	finance
-fat	9	general
-fat	10	general
-father	1	family
-father	2	family
-father	3	family
-father	4	family
+faith	1	relationships, social, feelings
+faith	2	religion, philosophy, feelings
+faith	3	law, business, finance
+faith	4	relationships, formal, law
+faith	5	relationships, personality, social
+fall	1	daily life, nature
+fall	2	history, politics, career
+fall	3	finance, economy, business
+fall	4	sports, competition
+fall	5	social, relationships, history
+fall	6	weather, nature, geography
+fall	7	industry, forestry, nature
+fall	8	geography, construction, nature
+fall	9	nature, geography, tourism
+fall	10	farming, animals
+fall	11	engineering, industry, transportation
+fall	12	clothing, appearance
+fall	13	time, nature, weather
+fall	14	daily life, nature
+fall	15	appearance, nature, daily life
+fall	16	emotions, weather, daily life
+fall	17	construction, history, politics
+fall	18	politics, career, social
+fall	19	social, relationships, history
+fall	20	military, history, competition
+fall	21	military, history, health
+fall	22	communication, social
+fall	23	farming, animals
+fall	24	management
+fall	25	daily life, feelings, health
+fall	26	geography, nature, construction
+fall	27	geography, nature
+fall	28	time, daily life
+fall	29	military, competition
+fall	30	forestry, farming, industry
+false	1	education, communication, daily life
+false	2	appearance, shopping, daily life
+false	3	personality, relationships, crime
+false	4	communication, relationships, social
+familiar	1	family, home
+familiar	2	relationships, daily life, education
+familiar	3	daily life
+familiar	4	social, communication, informal
+familiar	5	relationships, social
+familiar	6	friendship, relationships, social
+familiar	7	religion, history
+famous	1	social, media, culture
+famous	2	informal, daily life, social
+fan	1	sports, entertainment, music
+fan	2	home, daily life, weather
+fan	3	farming, industry
+fan	4	animals, nature
+fan	5	engineering, transportation
+fan	6	engineering, farming
+fan	7	farming
+fan	8	emotions, politics, communication
+fan	9	design, nature
+fan	10	daily life, home
+fan	11	weather, nature
+fan	12	nature, design, appearance
+fancy	1	psychology, arts, literature
+fancy	2	psychology, communication
+fancy	3	personality, psychology
+fancy	4	feelings, daily life
+fancy	5	hobby, leisure, personality
+fancy	6	design, appearance, clothing
+fancy	7	plants, nature, appearance
+fancy	8	communication, informal, psychology
+fancy	9	personality, psychology
+fancy	10	psychology, arts, literature
+fancy	11	design, home, arts
+fancy	12	communication, psychology, daily life
+fancy	13	feelings, relationships, informal
+fancy	14	hobby, animals, plants
+fantastic	1	appearance, personality, literature
+fantastic	2	informal, daily life
+fantastic	3	literature, philosophy, psychology
+fantastic	4	personality, social
+far	1	travel, geography, daily life
+far	2	travel, geography, daily life
+far	3	daily life
+far	4	geography, travel
+far	5	daily life
+farm	1	farming, rural, business
+farm	2	farming, rural, industry
+farm	3	farming, food, industry
+farm	4	family, social, history
+farm	5	farming, home, rural
+farm	6	farming, rural, plants
+farm	7	work, business, history
+farm	8	family, work, social
+farm	9	business, finance, history
+farm	10	farming, rural, work
+farmer	1	farming, rural, work
+farmer	2	farming, business, rural
+farming	1	grammar, education
+farming	2	farming, rural, industry
+fascinating	1	feelings, entertainment, relationships
+fascinating	2	grammar, education
+fashion	1	design, appearance
+fashion	2	clothing, appearance, culture
+fashion	3	social, culture, history
+fashion	4	engineering, arts, industry
+fashion	5	arts, design, industry
+fashionable	1	clothing, appearance, social
+fashionable	2	clothing, social, appearance
+fast	1	construction, daily life
+fast	2	friendship, relationships
+fast	3	clothing, industry
+fast	4	time, transportation, sports
+fast	5	personality, social, leisure
+fast	6	daily life, construction
+fast	7	time, transportation, daily life
+fast	8	social, personality, leisure
+fast	9	literature, daily life
+fast	10	religion, food, health
+fast	11	religion, time, culture
+fast	12	health, medicine, religion
+fast	13	religion, food, culture
+fast	14	health, medicine, food
+fasten	1	daily life, safety, transportation
+fasten	2	home, daily life, safety
+fasten	3	psychology, body, daily life
+fasten	4	communication, law, social
+fasten	5	daily life, safety
+fasten	6	clothing, home, daily life
+fat	1	farming, animals, food
+fat	2	appearance, body, health
+fat	3	design, media, printing
+fat	4	food, cooking, health
+fat	5	mining, industry, science
+fat	6	farming, science, nature
+fat	7	farming, nature
+fat	8	business, finance, money
+fat	9	daily life, informal
+fat	10	personality, informal
+father	1	family, relationships
+father	2	history, science, culture
+father	3	family, history
+father	4	family, education, social
 father	5	religion
 father	6	religion
-father	7	general
-fault	1	general
-fault	2	general
-fault	3	law
-fault	4	animals
-fault	5	general
-fault	6	general
-fault	7	general
-fault	8	clothing, sports
-fault	9	general
-fault	10	general
-favor	1	emotions, feelings
-favor	2	general
-favor	3	general
-favor	4	social, safety
-favor	5	general
-favor	6	military
-favor	7	communication
-favor	8	general
-favor	9	appearance
-favor	10	general
-favor	11	general
-favor	12	social
-favor	13	appearance
-favor	14	media, communication, clothing, emotions
-favorite	1	emotions, feelings
-favorite	2	hobby, emotions, feelings
-favorite	3	emotions, feelings
+father	7	social, family, politics
+fault	1	personality, work, daily life
+fault	2	daily life, work, law
+fault	3	law, relationships, social
+fault	4	animals, leisure, hunting
+fault	5	science, geography, geology
+fault	6	engineering, technology
+fault	7	engineering, technology, daily life
+fault	8	sports, competition
+fault	9	communication, social
+fault	10	science, geography, geology
+favor	1	social, relationships, feelings
+favor	2	communication, business, politics
+favor	3	politics, work, social
+favor	4	social, relationships, politics
+favor	5	social, holiday, relationships
+favor	6	clothing, politics, social
+favor	7	business, communication, formal
+favor	8	communication, formal, social
+favor	9	appearance, literature
+favor	10	work, business, social
+favor	11	work, politics, social
+favor	12	politics, social, business
+favor	13	appearance, family, informal
+favor	14	clothing, media, appearance
+favorite	1	feelings, daily life, social
+favorite	2	hobby, leisure, feelings
+favorite	3	social, relationships, daily life
 favorite	4	sports, competition
-favorite	5	politics
-fear	1	emotions, feelings
-fear	2	emotions, feelings
-fear	3	emotions, feelings
-fear	4	emotions, feelings
-fear	5	emotions, feelings
-fear	6	religion, emotions, feelings
-feather	1	animals, body
-feather	2	body
-feather	3	animals, sports, hobby
-feather	4	body
-feather	5	body, clothing
-feather	6	body
-feather	7	body
-feather	8	general
-feather	9	sports
-feather	10	body, design
-feather	11	body
-feather	12	sports
-feather	13	body
-feather	14	body
-feather	15	sports
-feather	16	animals
+favorite	5	history, politics, government
+fear	1	emotions, feelings, psychology
+fear	2	emotions, feelings, safety
+fear	3	emotions, feelings, daily life
+fear	4	emotions, feelings, psychology
+fear	5	emotions, feelings, communication
+fear	6	religion, emotions, social
+feather	1	animals, nature
+feather	2	animals, nature, appearance
+feather	3	animals, hunting, nature
+feather	4	sports, hunting, history
+feather	5	clothing, appearance, military
+feather	6	appearance, body
+feather	7	daily life, science
+feather	8	design, shopping
+feather	9	sports, transportation, leisure
+feather	10	clothing, design, arts
+feather	11	hunting, animals
+feather	12	sports, transportation, leisure
+feather	13	animals, nature
+feather	14	nature, weather
+feather	15	sports, transportation, leisure
+feather	16	animals, hunting
 feature	1	general
-feature	2	appearance
-feature	3	media, communication, arts
-feature	4	general
+feature	2	appearance, body
+feature	3	media, arts, communication
+feature	4	entertainment, media, arts
 feature	5	general
-feature	6	general
+feature	6	technology, design, business
 feature	7	general
-feature	8	general
-feature	9	general
-feature	10	general
-feature	11	general
-feature	12	informal
-February	1	time
-federal	1	government, politics
-fee	1	money, work
-fee	2	money, education
-fee	3	money
-fee	4	politics
-fee	5	money, work
-fee	6	money
-fee	7	money, work
-feed	1	food, animals
-feed	2	animals
-feed	3	general
-feed	4	emotions, feelings
-feed	5	farming
-feed	6	technology
-feed	7	entertainment
+feature	8	arts, media, communication
+feature	9	media, business, communication
+feature	10	entertainment, media
+feature	11	entertainment, media, arts
+feature	12	informal, communication, psychology
+February	1	time, daily life
+federal	1	government, politics, law
+fee	1	money, work, finance
+fee	2	education, money, finance
+fee	3	law, family, money
+fee	4	history, law, government
+fee	5	money, work, business
+fee	6	money, finance, social
+fee	7	work, home, money
+feed	1	food, animals, daily life
+feed	2	farming, animals
+feed	3	family, food, animals
+feed	4	emotions, feelings, psychology
+feed	5	farming, animals
+feed	6	industry, engineering, technology
+feed	7	arts, entertainment, communication
 feed	8	sports, teamwork
-feed	9	food
-feed	10	animals
-feed	11	food
-feed	12	farming
-feed	13	farming, food, animals
-feed	14	food
-feed	15	technology
-feed	16	military
-feed	17	technology, internet
-feed	18	education
-feedback	1	technology
-feedback	2	general
-feel	1	body
-feel	2	general
-feel	3	body, psychology
-feel	4	psychology
-feel	5	body
-feel	6	psychology
-feel	7	general
-feel	8	general
-feel	9	general
-feel	10	general
-feel	11	body
-feel	12	general
-feel	13	psychology
-feel	14	general
-feel	15	emotions, feelings
+feed	9	food, daily life
+feed	10	animals, farming, nature
+feed	11	food, animals, daily life
+feed	12	farming, animals, nature
+feed	13	farming, animals
+feed	14	food, daily life, informal
+feed	15	industry, engineering, technology
+feed	16	military, engineering
+feed	17	technology, internet, media
+feed	18	general
+feedback	1	engineering, science, technology
+feedback	2	communication, work, education
+feel	1	body, daily life
+feel	2	body, science, health
+feel	3	body, feelings
+feel	4	feelings, daily life, psychology
+feel	5	body, daily life
+feel	6	feelings, emotions, psychology
+feel	7	feelings, emotions, daily life
+feel	8	feelings, psychology, social
+feel	9	communication, military, business
+feel	10	body, daily life
+feel	11	body, daily life
+feel	12	feelings, emotions
+feel	13	feelings, communication
+feel	14	communication, psychology, feelings
+feel	15	emotions, feelings, relationships
 feeling	1	body, medicine, health
-feeling	2	psychology
+feeling	2	feelings, emotions, psychology
 feeling	3	emotions, feelings
-feeling	4	general
-feeling	5	general
-feeling	6	general
-feeling	7	psychology
-feeling	8	general
-feeling	9	general
-feeling	10	psychology
-feeling	11	psychology
+feeling	4	emotions, relationships, social
+feeling	5	emotions, relationships, friendship
+feeling	6	communication, psychology, social
+feeling	7	emotions, arts, feelings
+feeling	8	emotions, personality, psychology
+feeling	9	emotions, personality, psychology
+feeling	10	feelings, body
+feeling	11	emotions, relationships, personality
 feeling	12	emotions, feelings
-feeling	13	general
-feeling	14	body
-fellow	1	friendship
-fellow	2	friendship, informal
-fellow	3	education
-fellow	4	work, education
-fellow	5	work
-fellow	6	relationships, informal
-female	1	general
-female	2	family
-female	3	general
-female	4	engineering
-female	5	family, animals
-female	6	plants
-female	7	general
-female	8	informal
-fence	1	construction
-fence	2	communication, sports
-fence	3	military
-fence	4	crime
-fence	5	military
-fence	6	animals, sports
-fence	7	sports
-fence	8	general
-fence	9	crime, business, money
-fence	10	construction
-fence	11	construction
-fence	12	safety
-fence	13	military
-festival	1	holiday, entertainment, time
-festival	2	holiday, entertainment, time
-festival	3	music
-fever	1	medicine, health
-fever	2	medicine, health
-fever	3	animals, emotions, feelings
-fever	4	medicine, health
-fever	5	animals, emotions, feelings
+feeling	13	personality, emotions, psychology
+feeling	14	emotions, communication, personality
+fellow	1	friendship, work, social
+fellow	2	informal, social, daily life
+fellow	3	education, science, career
+fellow	4	education, management
+fellow	5	science, education, formal
+fellow	6	informal, relationships, marriage
+female	1	animals, science, nature
+female	2	social, science, daily life
+female	3	appearance, design
+female	4	engineering, technology, construction
+female	5	animals, nature, science
+female	6	plants, nature, science
+female	7	social, daily life, formal
+female	8	informal, social
+fence	1	home, construction, farming
+fence	2	sports, communication
+fence	3	engineering, safety, construction
+fence	4	crime, law
+fence	5	history, military, construction
+fence	6	sports, animals
+fence	7	sports, competition
+fence	8	communication, social
+fence	9	crime, law
+fence	10	home, construction, farming
+fence	11	military, construction, history
+fence	12	safety, daily life
+fence	13	safety, sports, military
+festival	1	culture, holiday, social
+festival	2	culture, holiday, entertainment
+festival	3	music, entertainment, culture
+fever	1	health, medicine, body
+fever	2	health, medicine
+fever	3	emotions, feelings, psychology
+fever	4	health, medicine
+fever	5	emotions, feelings, psychology
 few	1	general
 few	2	general
 few	3	general
-fiction	1	literature
-fiction	2	literature
-field	1	farming, nature
-field	2	education
-field	3	mining, nature
-field	4	military
+fiction	1	literature, communication, arts
+fiction	2	literature, arts, entertainment
+field	1	farming, nature, rural
+field	2	science
+field	3	mining, industry
+field	4	military, history
 field	5	sports
-field	6	animals, sports
-field	7	nature, weather
-field	8	general
-field	9	general
+field	6	sports, competition
+field	7	nature, geography, weather
+field	8	arts, design
+field	9	work, science, education
 field	10	sports
-field	11	sports, teamwork
+field	11	sports, teamwork, competition
 field	12	sports
 fifteen	1	general
-fifth	1	time
+fifth	1	general
 fifth	2	general
 fifth	3	time
-fifth	4	general
-fifth	5	general
+fifth	4	industry, business
+fifth	5	food, shopping, daily life
 fifth	6	music
-fifty	1	general
-fifty	2	general
-fifty	3	general
-fifty	4	teamwork
-fifty	5	time
-fight	1	military
-fight	2	social
-fight	3	military, personality
-fight	4	military
-fight	5	military, law, communication
-fight	6	military, law, transportation
-fight	7	animals, sports
-fighting	1	military
-fighting	2	military
-fighting	3	military
-figure	1	appearance, design
-figure	2	general
-figure	3	design
-figure	4	literature
-figure	5	design
-figure	6	general
-figure	7	general
-figure	8	education, science
-figure	9	money
-figure	10	education, literature
-figure	11	science
+fight	1	military, history, competition
+fight	2	relationships, social, emotions
+fight	3	personality, sports, military
+fight	4	military, sports, social
+fight	5	law, politics, communication
+fight	6	military, management
+fight	7	sports, competition, animals
+fighting	1	military, crime, sports
+fighting	2	military, history, politics
+fighting	3	military, sports, politics
+figure	1	appearance, body
+figure	2	science, design, arts
+figure	3	education, literature, design
+figure	4	history, politics, literature
+figure	5	science, education, engineering
+figure	6	religion, culture
+figure	7	finance, science, education
+figure	8	education, science, finance
+figure	9	money, finance, business
+figure	10	literature, communication, education
+figure	11	science, education, philosophy
 figure	12	music
-figure	13	sports, arts
-figure	14	design
-figure	15	general
-figure	16	design
-figure	17	money
-figure	18	education, science
-figure	19	success
-figure	20	education
-file	1	work
-file	2	business, communication, daily life
-file	3	technology
-fill	1	general
-fill	2	food
-fill	3	construction, transportation
-fill	4	construction
-fill	5	general
-fill	6	general
-fill	7	general
-fill	8	general
-fill	9	work, career
+figure	13	arts, sports, entertainment
+figure	14	arts, design, psychology
+figure	15	arts, literature, psychology
+figure	16	arts, design
+figure	17	business, shopping, finance
+figure	18	finance, science, education
+figure	19	social, career, politics
+figure	20	education, finance, science
+file	1	engineering, construction, work
+file	2	work, business, management
+file	3	technology, programming, work
+fill	1	daily life, construction, food
+fill	2	food, daily life
+fill	3	engineering, construction, transportation
+fill	4	daily life, food, work
+fill	5	cooking, daily life
+fill	6	construction, medicine, daily life
+fill	7	work, management
+fill	8	daily life
+fill	9	work, career, management
 fill	10	emotions, feelings
-fill	11	general
-fill	12	general
-fill	13	transportation
-fill	14	general
-fill	15	general
-film	1	photography, entertainment, media
-film	2	photography, entertainment, media
-film	3	entertainment, media
-film	4	animals, body
-film	5	weather
-film	6	animals
-film	7	general
-film	8	general
-film	9	general
-film	10	general
-final	1	general
-final	2	general
-final	3	education, communication
+fill	11	work, business
+fill	12	work, business
+fill	13	transportation, weather
+fill	14	daily life
+fill	15	daily life, nature
+film	1	photography, science
+film	2	entertainment, media
+film	3	entertainment, leisure
+film	4	medicine, health, body
+film	5	weather, nature
+film	6	nature, animals
+film	7	science, daily life
+film	8	body, daily life
+film	9	entertainment, media, arts
+film	10	body, daily life
+final	1	time
+final	2	law, communication, formal
+final	3	linguistics, education
 final	4	sports, competition
 final	5	education
-final	6	media, communication, time
+final	6	media, communication
 final	7	music
-finally	1	general
-finally	2	general
-finally	3	education, communication
-finally	4	sports, competition
-finally	5	education
-finally	6	media, communication, time
-finally	7	music
-finance	1	finance, management
-finance	2	finance, money
-finance	3	finance, money
-finance	4	finance
-financial	1	finance
-find	1	mining, animals
-find	2	general
-find	3	general
-find	4	general
-find	5	general
-find	6	time
-find	7	general
-find	8	general
-find	9	law, communication
-finding	1	health
-finding	2	health
-finding	3	law
-finding	4	work, career
-fine	1	general
-fine	2	general
-fine	3	general
-fine	4	general
-fine	5	appearance
-fine	6	appearance
-fine	7	appearance
-fine	8	personality
-fine	9	general
-fine	10	general
-fine	11	personality
-fine	12	health
-fine	13	general
-fine	14	weather
-fine	15	general
-fine	16	general
-fine	17	general
-fine	18	general
-fine	19	general
-fine	20	general
-fine	21	law, money
-fine	22	money, marriage, relationships
-fine	23	law, money
-fine	24	money, marriage, relationships
-fine	25	general
+finance	1	finance, government, business
+finance	2	finance, money, economy
+finance	3	finance, business, money
+finance	4	finance, career, business
+financial	1	finance, economy, business
+find	1	mining, nature
+find	2	daily life
+find	3	daily life
+find	4	daily life, social
+find	5	psychology, communication
+find	6	daily life, emotions
+find	7	sports, daily life
+find	8	daily life, work
+find	9	law, crime
+finding	1	science, education
+finding	2	science, law
+finding	3	law, government
+finding	4	work, industry
+fine	1	mining, industry, money
+fine	2	appearance, design
+fine	3	daily life, work
+fine	4	appearance
+fine	5	appearance, clothing
+fine	6	appearance, weather
+fine	7	appearance, clothing
+fine	8	literature, communication
+fine	9	communication, social
+fine	10	science, communication
+fine	11	personality, philosophy
+fine	12	health, body
+fine	13	daily life, work
+fine	14	weather, nature
+fine	15	food, industry
+fine	16	industry, design
+fine	17	design, appearance
+fine	18	nature, science
+fine	19	appearance, science
+fine	20	appearance, design
+fine	21	law, money, crime
+fine	22	home, money, law
+fine	23	law, crime, money
+fine	24	home, money, law
+fine	25	formal, communication, literature
 finger	1	body
-finger	2	body, clothing
-finger	3	technology, food, body
-finger	4	travel, transportation
-finger	5	body
-finger	6	crime, money
-finger	7	body
-finger	8	body, music
-finger	9	general
-finish	1	general
-finish	2	general
-finish	3	general
-finish	4	general
-finish	5	general
-finish	6	general
+finger	2	clothing
+finger	3	engineering, food
+finger	4	transportation, travel
+finger	5	body, daily life
+finger	6	crime, informal, money
+finger	7	music
+finger	8	music, education
+finger	9	crime, communication, informal
+finish	1	time, daily life
+finish	2	design, construction, arts
+finish	3	arts, design, work
+finish	4	work, daily life
+finish	5	food, daily life
+finish	6	construction, arts, work
 finish	7	education
-finish	8	general
-finish	9	health
-finish	10	money, informal
-fire	1	general
-fire	2	safety
-fire	3	general
-fire	4	military
-fire	5	home
-fire	6	military
-fire	7	medicine, health
-fire	8	emotions, feelings
-fire	9	emotions, feelings, psychology
-fire	10	general
-fire	11	military
-fire	12	general
-fire	13	industry
+finish	8	crime, military
+finish	9	health, body, exercise
+finish	10	informal, daily life
+fire	1	nature, daily life
+fire	2	safety, home
+fire	3	appearance, nature
+fire	4	military, crime
+fire	5	home, daily life
+fire	6	history, crime, religion
+fire	7	health, medicine, body
+fire	8	emotions, personality
+fire	9	emotions, arts, psychology
+fire	10	home, daily life, industry
+fire	11	military, crime
+fire	12	industry, appearance
+fire	13	industry, arts, construction
 fire	14	farming, industry
-fire	15	science, medicine, health
-fire	16	work
-fire	17	emotions, feelings, psychology
-fire	18	emotions, feelings
-fire	19	general
-fire	20	general
-fire	21	general
-fire	22	military
-fire	23	technology
-firm	1	business
-firm	2	animals
-firm	3	general
-firm	4	general
-firm	5	general
-firm	6	personality
-firm	7	personality
-firm	8	personality
-firm	9	personality
-firm	10	general
-firm	11	plants
-firm	12	animals
+fire	15	medicine, science
+fire	16	work, management, career
+fire	17	psychology, arts, emotions
+fire	18	emotions, communication, teamwork
+fire	19	safety, nature
+fire	20	science, daily life
+fire	21	appearance, nature
+fire	22	military, crime
+fire	23	engineering, transportation
+firm	1	business, work
+firm	2	daily life, science
+firm	3	construction, daily life
+firm	4	business, communication
+firm	5	communication, body
+firm	6	personality, emotions
+firm	7	relationships, personality
+firm	8	daily life
+firm	9	daily life, construction
+firm	10	nature, construction
+firm	11	farming, plants
+firm	12	daily life, business
 first	1	general
-first	2	general
-first	3	general
-first	4	general
+first	2	time, communication
+first	3	time
+first	4	time
 first	5	general
-first	6	general
-first	7	general
+first	6	communication, emotions
+first	7	competition, time
 first	8	time
 first	9	time
-first	10	general
-first	11	technology
-fish	1	animals
-fish	2	food, animals
-fish	3	science, animals
-fish	4	general
-fish	5	personality, informal
-fish	6	animals, leisure, hobby
-fish	7	general
-fish	8	general
-fish	9	animals, leisure, hobby
-fish	10	general
-fish	11	animals
-fish	12	industry, transportation
-fish	13	general
-fish	14	industry
-fish	15	transportation
-fish	16	money
-fishing	1	education
-fishing	2	animals, leisure, hobby
-fishing	3	work, career, animals
+first	10	shopping, food, business
+first	11	transportation, engineering
+fish	1	animals, nature
+fish	2	food, cooking, restaurant
+fish	3	science, astronomy
+fish	4	informal, social, crime
+fish	5	informal, personality, social
+fish	6	leisure, nature, food
+fish	7	daily life, nature
+fish	8	communication, social
+fish	9	nature, leisure, work
+fish	10	daily life
+fish	11	work, nature, food
+fish	12	engineering, transportation, construction
+fish	13	transportation, engineering, construction
+fish	14	construction, engineering
+fish	15	transportation, engineering, construction
+fish	16	entertainment, leisure
+fishing	1	linguistics, education
+fishing	2	hobby, leisure, nature
+fishing	3	industry, work, food
 fit	1	literature
-fit	2	health
-fit	3	health
-fit	4	general
-fit	5	general
-fit	6	general
-fit	7	clothing
-fit	8	general
-fit	9	emotions, feelings
-fit	10	general
-fit	11	general
-fit	12	health
-fit	13	health, psychology
-fit	14	general
-fit	15	general
-fit	16	general
-fit	17	engineering
-fit	18	general
-fit	19	emotions, feelings
-fitness	1	emotions, feelings
-fitness	2	general
-fitness	3	health
+fit	2	health, medicine
+fit	3	health, medicine
+fit	4	emotions, time
+fit	5	emotions, psychology
+fit	6	clothing, engineering
+fit	7	clothing, appearance, design
+fit	8	clothing, daily life
+fit	9	formal, work, social
+fit	10	social, formal
+fit	11	informal, daily life
+fit	12	health, exercise, sports
+fit	13	emotions, health, informal
+fit	14	informal, communication
+fit	15	clothing, daily life
+fit	16	clothing, engineering, daily life
+fit	17	engineering, construction
+fit	18	clothing, daily life
+fit	19	work, relationships, daily life
+fitness	1	work, formal, social
+fitness	2	social, philosophy, formal
+fitness	3	health, exercise, sports
 five	1	general
-five	2	general
-five	3	general
-five	4	general
-five	5	money
-five	6	clothing
+five	2	education
+five	3	daily life, sports
+five	4	entertainment, leisure
+five	5	money, finance
+five	6	clothing, shopping
 five	7	sports, teamwork
-five	8	finance
-fix	1	engineering
-fix	2	emotions, feelings, psychology
-fix	3	general
-fix	4	general
-fix	5	general
-fix	6	formal
-fix	7	education, communication
-fix	8	work, health
-fix	9	management
-fix	10	crime
-fix	11	law
-fix	12	crime
-fix	13	general
-fix	14	general
-fix	15	general
-fix	16	general
-fix	17	work, health
-fix	18	general
-fix	19	general
+five	8	finance, business
+fix	1	construction, daily life
+fix	2	psychology, daily life
+fix	3	science, cooking
+fix	4	photography, arts
+fix	5	social, communication
+fix	6	work, management
+fix	7	communication, culture
+fix	8	work, daily life
+fix	9	management, daily life
+fix	10	crime, informal
+fix	11	social, informal
+fix	12	social, relationships
+fix	13	science, construction
+fix	14	science, cooking
+fix	15	work, daily life
+fix	16	daily life, work
+fix	17	work, daily life
+fix	18	daily life, informal
+fix	19	transportation, geography
 fix	20	crime, informal
-fixed	1	education
-fixed	2	general
-fixed	3	management
-flag	1	plants
-flag	2	general
-flag	3	general
-flag	4	general
-flag	5	body
-flag	6	general
+fixed	1	general
+fixed	2	science, daily life
+fixed	3	management, time
+flag	1	plants, nature
+flag	2	construction, urban
+flag	3	construction, urban
+flag	4	construction, urban
+flag	5	animals, nature
+flag	6	government, politics, culture
 flag	7	military, transportation
-flag	8	animals
-flag	9	design
-flag	10	communication
-flag	11	general
-flag	12	plants
-flag	13	general
-flag	14	general
-flame	1	general
-flame	2	general
-flame	3	general
-flame	4	relationships, emotions, feelings
-flame	5	general
-flame	6	general
-flame	7	general
-flame	8	general
-flame	9	general
-flash	1	general
-flash	2	time
-flash	3	general
-flash	4	psychology
-flash	5	military
-flash	6	general
-flash	7	crime, informal
+flag	8	animals, nature
+flag	9	holiday, culture
+flag	10	communication, transportation
+flag	11	work, daily life
+flag	12	health, plants
+flag	13	health, body
+flag	14	social, communication
+flame	1	nature, daily life
+flame	2	appearance, nature
+flame	3	emotions, feelings
+flame	4	relationships, informal
+flame	5	nature, safety
+flame	6	emotions, social
+flame	7	emotions, appearance
+flame	8	communication, safety
+flame	9	cooking, daily life
+flash	1	nature, science
+flash	2	time, daily life
+flash	3	social, appearance
+flash	4	entertainment, literature
+flash	5	military, clothing
+flash	6	engineering, transportation
+flash	7	crime, communication
 flash	8	media, communication
-flash	9	general
-flash	10	general
-flash	11	general
-flash	12	general
-flash	13	general
-flash	14	general
-flash	15	informal
-flash	16	appearance
-flash	17	general
-flash	18	informal
-flash	19	crime
-flat	1	home
-flat	2	home
-flat	3	general
-flat	4	general
-flat	5	general
-flat	6	general
-flat	7	nature, body
-flat	8	nature
-flat	9	transportation
-flat	10	general
-flat	11	general
-flat	12	arts
-flat	13	music
-flat	14	clothing
-flat	15	crime
-flat	16	transportation
-flat	17	general
-flat	18	general
-flat	19	general
-flat	20	general
-flat	21	general
-flat	22	general
-flat	23	food
-flat	24	money
-flat	25	money
-flat	26	transportation
-flat	27	emotions, feelings
-flat	28	general
-flat	29	music
-flat	30	general
-flat	31	general
-flat	32	general
-flat	33	general
-flexible	1	general
-flexible	2	general
-flexible	3	general
-flight	1	general
-flight	2	travel
-flight	3	general
-flight	4	animals
-flight	5	military
-flight	6	military, animals
-flight	7	time
-flight	8	psychology
-flight	9	construction
-flight	10	military
-flight	11	food
-flight	12	military, teamwork
-flight	13	sports
-flight	14	animals, sports
-flight	15	sports
-flight	16	animals
-float	1	safety
-float	2	industry
-float	3	animals
-float	4	animals, transportation
-float	5	holiday, entertainment, transportation
-float	6	arts
-float	7	technology
-float	8	general
-float	9	work
-float	10	general
-float	11	general
-float	12	general
-float	13	general
-float	14	construction
-float	15	finance, time
-float	16	general
-float	17	general
-float	18	general
-float	19	media, communication
-float	20	construction
-float	21	politics, media
-flood	1	weather, safety
-flood	2	general
-flood	3	weather
-flood	4	nature
-flood	5	informal
-flood	6	weather, safety
-flood	7	general
-flood	8	general
+flash	9	photography, technology
+flash	10	entertainment, competition
+flash	11	nature, technology
+flash	12	psychology, time
+flash	13	technology, daily life
+flash	14	media, communication
+flash	15	social, informal
+flash	16	appearance, clothing
+flash	17	crime, informal
+flash	18	communication, informal
+flash	19	crime, informal
+flat	1	home, urban
+flat	2	home, urban
+flat	3	home, construction
+flat	4	construction, home
+flat	5	science, design
+flat	6	geography, nature
+flat	7	geography, body
+flat	8	geography, nature
+flat	9	transportation, industry
+flat	10	daily life, shopping
+flat	11	transportation, industry
+flat	12	entertainment, arts
+flat	13	music, arts
+flat	14	clothing, shopping
+flat	15	crime, social
+flat	16	transportation, daily life
+flat	17	appearance, design
+flat	18	body, appearance
+flat	19	appearance, design
+flat	20	arts, design
+flat	21	daily life, design
+flat	22	communication, social
+flat	23	food, social
+flat	24	business, shopping
+flat	25	finance, economy
+flat	26	transportation, daily life
+flat	27	emotions, health
+flat	28	money, informal
+flat	29	music, arts
+flat	30	appearance, design
+flat	31	body, appearance
+flat	32	daily life, work
+flat	33	communication, social
+flexible	1	science, design
+flexible	2	personality, social
+flexible	3	work, management
+flight	1	military, safety
+flight	2	travel, transportation
+flight	3	crime, safety
+flight	4	animals, nature
+flight	5	military, science
+flight	6	animals, military
+flight	7	time, literature
+flight	8	psychology, arts
+flight	9	construction, home
+flight	10	military, history
+flight	11	farming, food
+flight	12	military, transportation
+flight	13	sports, competition
+flight	14	hobby, animals
+flight	15	sports, competition
+flight	16	animals, nature
+float	1	safety, sports
+float	2	transportation, nature
+float	3	animals, science
+float	4	transportation, farming
+float	5	holiday, culture
+float	6	entertainment, arts
+float	7	engineering, farming
+float	8	construction, work
+float	9	engineering, work
+float	10	science, nature
+float	11	nature, science
+float	12	nature, science
+float	13	science, nature
+float	14	business, work
+float	15	finance, business
+float	16	psychology, feelings
+float	17	nature, transportation
+float	18	farming, nature
+float	19	communication, social
+float	20	business, management
+float	21	business, communication
+flood	1	weather, nature
+flood	2	nature, daily life
+flood	3	nature, geography
+flood	4	nature, geography
+flood	5	entertainment, technology
+flood	6	weather, nature
+flood	7	daily life, nature
+flood	8	social, daily life
 flood	9	medicine, health
-floor	1	general
-floor	2	general
-floor	3	general
-floor	4	government
-floor	5	communication
-floor	6	money
-floor	7	construction
-floor	8	sports
-floor	9	general
-floor	10	education
-floor	11	competition, success
-flour	1	food
+floor	1	construction, home
+floor	2	home, construction
+floor	3	nature, geography
+floor	4	politics, government
+floor	5	politics, formal
+floor	6	finance, economy
+floor	7	construction, home
+floor	8	sports, competition
+floor	9	psychology, communication
+floor	10	education, communication
+floor	11	success, competition
+flour	1	food, cooking
 flour	2	cooking, food
-flour	3	general
-flow	1	general
-flow	2	general
-flow	3	general
-flow	4	weather
-flow	5	business
-flow	6	clothing
-flow	7	general
-flow	8	general
-flow	9	general
-flow	10	weather
-flow	11	general
-flow	12	medicine, health
+flour	3	cooking, farming
+flow	1	nature, science
+flow	2	science, engineering
+flow	3	nature, geography
+flow	4	nature, geography
+flow	5	economy, business
+flow	6	clothing, appearance
+flow	7	nature, science
+flow	8	nature, science
+flow	9	clothing, appearance
+flow	10	nature, geography
+flow	11	nature, daily life
+flow	12	health, body
 flow	13	general
-flow	14	food
-flow	15	general
-flow	16	general
-flow	17	body, clothing
-flow	18	general
-flower	1	plants
-flower	2	plants
-flower	3	plants
-flower	4	plants
-flower	5	plants, time
-flower	6	general
-flower	7	plants
-flower	8	food
-flower	9	plants
-flower	10	plants, design
-flower	11	plants
-flower	12	time
-flu	1	medicine, health
-fly	1	animals, travel
-flying	1	general
-flying	2	travel
-flying	3	education
-flying	4	general
-flying	5	general
-focus	1	photography
-focus	2	general
+flow	14	food, social
+flow	15	daily life, social
+flow	16	literature, communication
+flow	17	appearance, clothing
+flow	18	feelings, daily life
+flower	1	plants, nature
+flower	2	plants, nature
+flower	3	literature, communication
+flower	4	culture, literature, formal
+flower	5	plants, nature, time
+flower	6	time, daily life
+flower	7	science
+flower	8	cooking, food, science
+flower	9	plants, farming
+flower	10	design, arts, home
+flower	11	plants, nature
+flower	12	success, arts, time
+flu	1	health, medicine
+fly	1	animals, transportation, nature
+flying	1	transportation, nature
+flying	2	travel, transportation
+flying	3	general
+flying	4	transportation, nature
+flying	5	time, daily life
+focus	1	science, photography
+focus	2	work, management, daily life
 focus	3	medicine, health
-focus	4	general
-focus	5	photography
-focus	6	general
-focus	7	psychology
-focus	8	photography, psychology
-fold	1	general
-fold	2	nature
-fold	3	animals
-fold	4	general
-fold	5	animals
+focus	4	science, photography
+focus	5	science, photography, medicine
+focus	6	communication, arts, work
+focus	7	work, education, psychology
+focus	8	science, photography, work
+fold	1	clothing, design, daily life
+fold	2	geography, nature
+fold	3	animals, nature
+fold	4	geography, science
+fold	5	farming, animals
 fold	6	religion
-fold	7	teamwork
-fold	8	general
-fold	9	body
-fold	10	general
-fold	11	general
-fold	12	money, animals
-fold	13	animals
-fold	14	general
-folding	1	general
-folding	2	general
-folding	3	education
-folding	4	general
-folk	1	general
-folk	2	friendship, informal
-folk	3	culture
-follow	1	sports
-follow	2	food, restaurant
-follow	3	general
-follow	4	work, career
-follow	5	general
-follow	6	general
-follow	7	general
-follow	8	general
-follow	9	general
-follow	10	general
-follow	11	general
-follow	12	general
-following	1	general
-following	2	social
-following	3	general
-following	4	education
-following	5	general
-food	1	food
-food	2	food
-foot	1	body
-foot	2	body
-foot	3	military
-foot	4	home, nature, body
-foot	5	general
-foot	6	literature
-foot	7	plants
-foot	8	general
-foot	9	general
-foot	10	general
-foot	11	body
-foot	12	body
-foot	13	money
-foot	14	general
-foot	15	general
-foot	16	general
+fold	7	social, politics, management
+fold	8	daily life, clothing, home
+fold	9	body, appearance
+fold	10	daily life, home
+fold	11	family, relationships, feelings
+fold	12	farming, animals
+fold	13	farming, animals
+fold	14	daily life, home
+folding	1	science, geography
+folding	2	daily life, design
+folding	3	general
+folding	4	design, home, daily life
+folk	1	social, daily life
+folk	2	family, social, informal
+folk	3	culture, history, music
+follow	1	sports, leisure
+follow	2	restaurant, food
+follow	3	daily life, travel
+follow	4	career, work
+follow	5	travel, transportation
+follow	6	work, history, social
+follow	7	career, education, hobby
+follow	8	communication, education
+follow	9	time, daily life
+follow	10	media, work, daily life
+follow	11	daily life, travel
+follow	12	time, daily life
+following	1	social, relationships
+following	2	social, politics, media
+following	3	communication, formal, daily life
+following	4	general
+following	5	time, communication
+food	1	food, cooking, daily life
+food	2	health, food
+foot	1	body, animals
+foot	2	body, daily life
+foot	3	military, history
+foot	4	home, geography, construction
+foot	5	science, construction, daily life
+foot	6	literature, arts
+foot	7	plants, science
+foot	8	industry, cooking
+foot	9	food, industry
+foot	10	entertainment, arts
+foot	11	travel, daily life
+foot	12	clothing, home
+foot	13	money, finance, shopping
+foot	14	finance, science
+foot	15	travel, exercise, daily life
+foot	16	arts, entertainment
 football	1	sports
 football	2	sports
 for	1	general
-for	2	social
+for	2	politics, social, communication
 for	3	general
 for	4	general
-for	5	general
+for	5	travel, transportation
 for	6	general
 for	7	general
 for	8	general
@@ -851,431 +819,407 @@ for	9	general
 for	10	general
 for	11	time
 for	12	general
-force	1	general
-force	2	military
-force	3	military
-force	4	general
-force	5	psychology
-force	6	general
-force	7	nature
-force	8	general
-force	9	science
-force	10	military, law
-force	11	general
-force	12	general
-force	13	general
-force	14	plants, time
-force	15	general
-force	16	law
-foreign	1	politics, travel
-foreign	2	general
-foreign	3	general
-foreign	4	general
-forest	1	plants, nature
-forest	2	plants, nature, sports, hobby
-forest	3	plants, nature
+force	1	science, daily life
+force	2	law, politics, military
+force	3	military, government
+force	4	communication, social
+force	5	literature, arts, communication
+force	6	law, government, formal
+force	7	nature, geography
+force	8	communication, literature
+force	9	science, engineering
+force	10	crime, law, social
+force	11	crime, daily life
+force	12	leisure, hobby, competition
+force	13	emotions, communication
+force	14	farming, plants
+force	15	work, management, daily life
+force	16	crime, military
+foreign	1	travel, government, geography
+foreign	2	social, culture
+foreign	3	medicine, science
+foreign	4	government, law, geography
+forest	1	nature, environment, geography
+forest	2	nature, history, leisure
+forest	3	environment, farming, plants
 forever	1	time
-forget	1	emotions, feelings
-forget	2	general
-forget	3	emotions, feelings
-forgive	1	emotions, feelings
-forgive	2	finance
-forgive	3	emotions, feelings
-fork	1	food
-fork	2	general
-fork	3	plants
-fork	4	nature, transportation
-fork	5	general
-fork	6	general
-fork	7	general
-form	1	appearance, design
-form	2	general
-form	3	general
-form	4	general
+forget	1	psychology, daily life
+forget	2	social, relationships
+forget	3	psychology, daily life
+forgive	1	relationships, emotions, religion
+forgive	2	finance, money, law
+forgive	3	relationships, emotions
+fork	1	food, cooking, restaurant
+fork	2	farming
+fork	3	plants, nature
+fork	4	transportation, geography
+fork	5	music, science
+fork	6	farming
+fork	7	transportation, nature
+form	1	appearance, design, science
+form	2	arts, philosophy, science
+form	3	literature, education
+form	4	science, philosophy
 form	5	education
-form	6	formal
-form	7	general
-form	8	general
-form	9	emotions, feelings
-form	10	home
-form	11	general
-form	12	animals
-form	13	technology
-form	14	transportation
-form	15	general
-form	16	arts
-form	17	education
-form	18	business, management
-form	19	education
-form	20	general
-form	21	general
-form	22	general
-form	23	general
-form	24	transportation
-form	25	general
-form	26	general
-formal	1	general
-formal	2	formal
-formal	3	law, formal
-formal	4	general
-formal	5	design, personality
-formal	6	formal
-formal	7	general
-formal	8	general
-former	1	time
-former	2	general
-fortunately	1	emotions, feelings
-fortunately	2	general
-fortune	1	emotions, feelings
-fortune	2	religion
-fortune	3	finance, success
-fortune	4	literature
-fortune	5	general
-forty	1	military
-forty	2	military
+form	6	formal, social, government
+form	7	work, government, business
+form	8	health, sports
+form	9	emotions, sports
+form	10	home, education
+form	11	industry, cooking, construction
+form	12	animals, nature
+form	13	engineering, technology
+form	14	transportation, engineering
+form	15	work, business, government
+form	16	arts, design, industry
+form	17	education, sports, work
+form	18	management, business, government
+form	19	communication, education
+form	20	psychology, communication
+form	21	daily life, psychology
+form	22	education, communication
+form	23	military, sports, daily life
+form	24	transportation, engineering
+form	25	science, daily life
+form	26	military, daily life
+formal	1	formal, social
+formal	2	formal, social, culture
+formal	3	formal, law, design
+formal	4	formal, work, social
+formal	5	personality, social
+formal	6	formal, government, business
+formal	7	education, military, formal
+formal	8	philosophy, science
+former	1	time, history
+former	2	communication, time
+fortune	1	daily life, success
+fortune	2	religion, culture
+fortune	3	money, finance, business
+fortune	4	literature, daily life
+fortune	5	time, daily life
 forty	3	general
 forward	1	general
-forward	2	general
-forward	3	farming, plants, time
-forward	4	general
-forward	5	emotions, feelings
-forward	6	personality
+forward	2	science, technology, politics
+forward	3	farming, plants, personality
+forward	4	business, shopping, finance
+forward	5	personality, work, feelings
+forward	6	personality, social, communication
 forward	7	time
 forward	8	general
-forward	9	transportation
+forward	9	transportation, travel
 forward	10	sports
-forward	11	management
-forward	12	business, transportation
-forward	13	communication, transportation
-found	1	business
+forward	11	work, business, management
+forward	12	business, transportation, shopping
+forward	13	communication, internet, work
+found	1	business, history
 four	1	general
 four	2	general
-four	3	general
-four	4	sports, teamwork, transportation
-four	5	general
-four	6	finance
-four	7	money, food
+four	3	social
+four	4	sports, transportation
+four	5	leisure, entertainment
+four	6	finance, money, business
+four	7	food, money, daily life
 fourteen	1	general
 fourteen	2	general
 fourth	1	time
-fourth	2	general
-fourth	3	government, time
+fourth	2	science
+fourth	3	time, holiday, history
 fourth	4	music
-fourth	5	business
-frame	1	general
-frame	2	general
-frame	3	transportation
-frame	4	body
-frame	5	media, entertainment
-frame	6	plants
-frame	7	mining
-frame	8	general
-frame	9	management, design
-frame	10	general
-frame	11	engineering
-frame	12	literature
-frame	13	general
-frame	14	education
-frame	15	construction
-frame	16	general
-free	1	politics
-free	2	money
-free	3	general
-free	4	general
-free	5	general
-free	6	personality, informal
-free	7	general
-free	8	personality
-free	9	general
-free	10	general
-free	11	politics, urban
-free	12	politics
-free	13	money
-free	14	weather
-free	15	politics
-free	16	general
-freedom	1	politics
-freedom	2	politics
-freedom	3	politics
-freedom	4	general
-freedom	5	personality, informal
-freedom	6	politics, management, urban
-freedom	7	general
-freeze	1	weather
-freeze	2	weather
-freeze	3	money
-freeze	4	weather
-freeze	5	general
-freeze	6	weather
+fourth	5	business, shopping, industry
+frame	1	engineering, science, management
+frame	2	emotions, psychology, feelings
+frame	3	construction, engineering, home
+frame	4	body, appearance
+frame	5	media, technology, photography
+frame	6	farming, plants
+frame	7	mining, industry
+frame	8	construction, design, home
+frame	9	work, management, arts
+frame	10	work, engineering
+frame	11	construction, engineering
+frame	12	literature, crime, communication
+frame	13	science, education, communication
+frame	14	communication, education
+frame	15	arts, photography, construction
+frame	16	work, success
+free	1	politics, law, social
+free	2	shopping, money, business
+free	3	daily life, law, health
+free	4	time, daily life, travel
+free	5	engineering, clothing, daily life
+free	6	communication, social, informal
+free	7	arts, appearance, communication
+free	8	personality, social
+free	9	transportation, daily life
+free	10	social, law, work
+free	11	government, law, urban
+free	12	politics, social, daily life
+free	13	shopping, money
+free	14	transportation, weather
+free	15	law, crime, politics
+free	16	daily life, transportation, safety
+freedom	1	politics, law, government
+freedom	2	law, social, home
+freedom	3	politics, law, government
+freedom	4	law, formal
+freedom	5	communication, social, informal
+freedom	6	government, law, formal
+freedom	7	engineering, science, body
+freeze	1	weather, nature, science
+freeze	2	weather, nature, time
+freeze	3	economy, finance, government
+freeze	4	weather, nature, science
+freeze	5	weather, science, cooking
+freeze	6	weather, feelings, body
 freeze	7	emotions, feelings
-freeze	8	weather
-freeze	9	general
-freeze	10	food, cooking
-freeze	11	general
-freeze	12	psychology
-freeze	13	general
-freeze	14	general
-freeze	15	money
+freeze	8	science, cooking, weather
+freeze	9	cooking, science, industry
+freeze	10	cooking, food, home
+freeze	11	emotions, feelings
+freeze	12	emotions, relationships
+freeze	13	psychology, body, emotions
+freeze	14	business, government, law
+freeze	15	economy, finance, government
 frequency	1	time
-frequency	2	science
-frequency	3	science
-frequently	1	time
-frequently	2	health
-frequently	3	general
-fresh	1	food, animals, plants
-fresh	2	general
-fresh	3	general
-fresh	4	weather
-fresh	5	general
-fresh	6	general
-fresh	7	general
-fresh	8	general
-fresh	9	personality, informal
-fresh	10	health, informal
-fresh	11	food, animals
-fresh	12	general
-fresh	13	general
-fresh	14	general
-Friday	1	time
-friend	1	friendship
-friend	2	friendship
-friend	3	social
-friend	4	general
-friend	5	family, friendship
+frequency	2	science, technology, engineering
+frequency	3	science, education
+fresh	1	food, cooking, shopping
+fresh	2	appearance, plants, nature
+fresh	3	psychology, time
+fresh	4	nature, weather, environment
+fresh	5	time
+fresh	6	work, education, personality
+fresh	7	food, nature
+fresh	8	health, feelings, sleep
+fresh	9	informal, communication, social
+fresh	10	informal, food, social
+fresh	11	farming, animals
+fresh	12	time
+fresh	13	weather, time, nature
+fresh	14	nature, geography
+Friday	1	time, daily life
+friend	1	friendship, social, relationships
+friend	2	social, communication
+friend	3	social, politics, work
+friend	4	daily life, work
+friend	5	family, relationships
 friend	6	religion
-friend	7	social
-friendly	1	friendship
-friendly	2	friendship
-friendly	3	social
-friendly	4	general
-friendly	5	family, friendship
-friendly	6	religion
-friendly	7	social
-friendly	8	friendship
-friendship	1	friendship
+friend	7	social, friendship
+friendly	8	personality, social, friendship
+friendship	1	friendship, relationships, social
 frighten	1	emotions, feelings
-frightened	1	education
+frightened	1	emotions, feelings
 frightened	2	emotions, feelings
 frightening	1	emotions, feelings
-frightening	2	education
-frog	1	animals
-frog	2	animals, body
-frog	3	military
-frog	4	clothing
-frog	5	transportation
+frightening	2	emotions, feelings
+frog	1	animals, nature
+frog	2	animals, farming
+frog	3	military, clothing
+frog	4	clothing, military
+frog	5	transportation, engineering
 from	1	general
 from	2	general
 from	3	general
 from	4	general
 from	5	general
 from	6	general
-from	7	general
+from	7	communication
 front	1	body
-front	2	general
-front	3	informal
-front	4	body, clothing
-front	5	military, politics
-front	6	personality
-front	7	nature, leisure, travel, tourism
-front	8	body, appearance
-front	9	general
-front	10	general
-front	11	education
+front	2	body, appearance
+front	3	home, construction, crime
+front	4	clothing
+front	5	politics, military
+front	6	personality, social
+front	7	tourism, leisure, travel
+front	8	appearance, clothing
+front	9	weather, science
+front	10	daily life
+front	11	education, communication
 front	12	general
 front	13	construction
-front	14	general
-front	15	general
-frozen	1	weather
-frozen	2	money
-fruit	1	food, plants
-fruit	2	general
-fruit	3	finance, farming
+front	14	home, geography, construction
+front	15	military, politics, work
+frozen	1	weather, food, cooking
+frozen	2	economy, finance, government
+fruit	1	food, plants, farming
+fruit	2	work, success
+fruit	3	farming, finance, economy
 fruit	4	family
-fruit	5	general
-fry	1	animals
-fry	2	animals
+fruit	5	plants, farming
+fry	1	animals, farming
+fry	2	animals, nature
 fry	3	food, cooking
 fry	4	cooking, food
-fuel	1	industry
-fuel	2	emotions, feelings
-fuel	3	industry
-fuel	4	industry, transportation
-full	1	general
-full	2	entertainment, media, transportation
-full	3	food
+fuel	1	industry, transportation, environment
+fuel	2	emotions, communication, politics
+fuel	3	industry, transportation
+fuel	4	transportation
+full	1	daily life
+full	2	transportation, entertainment, daily life
+full	3	food, body, feelings
 full	4	general
-full	5	general
-full	6	general
-full	7	clothing
-full	8	food
-full	9	family, formal
-full	10	general
+full	5	appearance, body
+full	6	time
+full	7	clothing, design
+full	8	food, restaurant
+full	9	family, animals, formal
+full	10	arts, music, appearance
 full	11	general
 full	12	general
-full	13	general
+full	13	sports
 full	14	general
 full	15	general
-full	16	general
-full	17	clothing
-fully	1	personality
+full	16	time, nature
+full	17	industry, clothing
 fully	2	general
-fun	1	emotions, feelings
-fun	2	appearance
-fun	3	entertainment, emotions, feelings
-fun	4	entertainment, informal
-function	1	general
-function	2	general
-function	3	formal, social
-function	4	education, science
-function	5	general
-function	6	technology
-function	7	general
-fund	1	general
-fund	2	finance
+fun	1	entertainment, leisure, feelings
+fun	2	appearance, clothing, design
+fun	3	leisure, entertainment, social
+fun	4	communication, social, informal
+function	1	science, technology, work
+function	2	work, management, formal
+function	3	social, formal, culture
+function	4	mathematics, science, programming
+function	5	work, management, formal
+function	6	technology, engineering, industry
+function	7	work, technology, science
+fund	1	business, work
+fund	2	finance, money, business
 fund	3	finance, money
-fund	4	government, finance
-fund	5	finance
-fund	6	government, finance, money
-fund	7	general
+fund	4	finance, government, economy
+fund	5	finance, business, economy
+fund	6	finance, government, money
+fund	7	business, work
 fundamental	1	general
 fundamental	2	general
-fundamental	3	formal
+fundamental	3	education, science, philosophy
 fundamental	4	music
-funding	1	education
-funding	2	finance
-funny	1	entertainment, emotions, feelings
-funny	2	general
-funny	3	entertainment, emotions, feelings
-funny	4	entertainment, arts, emotions, feelings
-funny	5	sports, transportation
-fur	1	general
-fur	2	food
-fur	3	animals, body
-furniture	1	home
-furniture	2	technology, transportation
-furniture	3	general
-furniture	4	animals
-further	1	general
-further	2	general
-further	3	general
-further	4	general
-further	5	management
-furthermore	1	general
+funding	1	general
+funding	2	finance, business, money
+funny	1	entertainment, emotions, social
+funny	2	daily life, informal
+funny	3	entertainment, communication, social
+funny	4	entertainment, media, arts
+funny	5	sports, transportation, leisure
+fur	3	animals, clothing, nature
+furniture	1	home, daily life, design
+furniture	2	engineering, industry, transportation
+furniture	3	industry, printing
+furniture	4	animals, farming, transportation
+further	1	travel, geography
+further	2	communication
+further	3	travel, geography
+further	4	communication
+further	5	work, business, success
+furthermore	1	communication, formal
 future	1	time
 future	2	time
-future	3	business, money
-future	4	business, money
-gain	1	finance
-gain	2	finance, money
-gain	3	general
-gain	4	finance
-gain	5	general
-gain	6	time
-gallery	1	arts
-gallery	2	general
-gallery	3	sports, entertainment, leisure
-gallery	4	animals, entertainment, media
-gallery	5	government, politics, media, communication
-gallery	6	general
-gallery	7	mining
-gallery	8	mining
-game	1	plants, clothing, sports, entertainment
-game	2	entertainment, leisure
+future	3	business, finance, economy
+future	4	business, finance, law
+gain	1	business, finance, money
+gain	2	finance, money, business
+gain	3	science, business
+gain	4	success, work, competition
+gain	5	travel, transportation
+gain	6	daily life, time, health
+gallery	1	arts, culture, tourism
+gallery	2	construction, home, design
+gallery	3	sports, leisure, entertainment
+gallery	4	entertainment, arts, social
+gallery	5	religion, politics, government
+gallery	6	home, design
+gallery	7	military, construction, mining
+gallery	8	mining, construction, engineering
+game	1	sports, entertainment, leisure
+game	2	sports, entertainment, leisure
 game	3	sports, competition
-game	4	general
-game	5	animals, entertainment
-game	6	general
-game	7	food, animals
-game	8	informal, safety
-game	9	general
-game	10	animals
-game	11	sports, entertainment
-game	12	law, money
-game	13	animals, sports, personality
-game	14	general
-game	15	body, health
-gang	1	teamwork
-gang	2	crime, weather, safety
-gang	3	work, career
-gang	4	general
-gang	5	general
-gang	6	work, career, management
-gap	1	general
-gap	2	general
-gap	3	nature, geography
+game	4	leisure, entertainment, competition
+game	5	social, informal, communication
+game	6	social, psychology, informal
+game	7	animals, food, nature
+game	8	informal, competition, work
+game	9	animals, nature
+game	10	animals, nature
+game	11	entertainment, money, leisure
+game	12	competition, business, politics
+game	13	personality, emotions, competition
+game	14	personality, success
+game	15	health, body, medicine
+gang	1	work, teamwork, industry
+gang	2	crime, social
+gang	3	work, industry, engineering
+gang	4	social, crime, informal
+gang	5	daily life, informal
+gang	6	work, industry, engineering
+gap	1	construction, daily life
+gap	2	time, work, education
+gap	3	geography, nature, travel
 gap	4	military
-gap	5	general
-gap	6	travel
-gap	7	general
+gap	5	engineering, technology, construction
+gap	6	engineering, transportation
+gap	7	communication, social, politics
 garage	1	home, transportation
-garage	2	health, transportation
-garage	3	home, transportation
-garbage	1	body
-garbage	2	cooking, food, home
-garbage	3	general
-garden	1	plants
-garden	2	plants
-garden	3	farming
-garden	4	farming, plants, hobby
-gas	1	science
-gas	2	science
-gas	3	science, body, health
-gas	4	general
-gas	5	science, mining, industry
-gas	6	informal
-gas	7	communication
-gas	8	science
-gas	9	science, body
-gas	10	science
-gas	11	general
-gas	12	crime
-gas	13	transportation
-gas	14	communication
-gate	1	home
-gate	2	money, sports, competition
-gate	3	money, sports, competition
-gate	4	general
-gate	5	government, construction, transportation
-gate	6	nature, geography
-gate	7	body
-gate	8	law, education
-gather	1	general
-gather	2	general
-gather	3	general
-gather	4	general
-gather	5	general
-gather	6	general
-gather	7	general
-gather	8	medicine, health
+garage	2	transportation, work, business
+garage	3	transportation, home, daily life
+garbage	1	animals, food, cooking
+garbage	2	home, daily life, environment
+garbage	3	literature, media, arts
+garden	1	home, plants, nature
+garden	2	nature, leisure, urban
+garden	3	geography, nature, farming
+garden	4	hobby, home, plants
+gas	1	science, nature
+gas	2	home, cooking, industry
+gas	3	medicine, health
+gas	4	military, safety, crime
+gas	5	mining, safety, industry
+gas	6	transportation, informal, daily life
+gas	7	communication, informal, social
+gas	8	home, industry, construction
+gas	9	industry, clothing
+gas	10	home, daily life, history
+gas	11	military, crime
+gas	12	communication, social, informal
+gas	13	science, industry, engineering
+gas	14	communication, informal, social
+gate	1	home, construction, daily life
+gate	2	sports, entertainment
+gate	3	sports, entertainment, money
+gate	4	engineering, construction, environment
+gate	5	transportation, safety, government
+gate	6	geography, nature, travel
+gate	7	engineering, construction, industry
+gate	8	education, formal
+gather	1	social, teamwork
+gather	2	farming, nature, work
+gather	3	daily life, body, health
+gather	4	clothing, body, appearance
+gather	5	communication, education, psychology
+gather	6	social, daily life
+gather	7	science, nature
+gather	8	health, medicine, body
 general	1	general
-general	2	general
-general	3	general
-general	4	general
-general	5	clothing, history
-general	6	religion
-general	7	work
-generally	1	general
-generally	2	general
-generally	3	general
-generally	4	general
-generally	5	clothing, history
-generally	6	religion
-generally	7	work
-generate	1	general
-generate	2	general
-generation	1	general
-generation	2	time
-generation	3	general
-generous	1	personality
-generous	2	personality
-generous	3	food
-generous	4	farming
-generous	5	general
-generous	6	food
-genre	1	arts, literature
-gentle	1	personality
-gentle	2	family, personality
-gentle	3	personality
-gentle	4	animals, leisure, hobby
-gentle	5	family, personality, informal
-gentle	6	animals
+general	2	management, government, work
+general	3	philosophy
+general	4	military, management
+general	5	history, politics, social
+general	6	religion, management
+general	7	home, work, history
+generate	1	science, nature, work
+generate	2	science, technology, engineering
+generation	1	science, nature
+generation	2	family, history, social
+generation	3	engineering, technology, industry
+generous	1	personality, emotions, relationships
+generous	2	personality, money, social
+generous	3	food, restaurant, cooking
+generous	4	farming, nature, environment
+generous	5	arts, design, appearance
+generous	6	food, cooking, restaurant
+genre	1	arts, literature, entertainment
+gentle	1	personality, nature, relationships
+gentle	2	family, history, social
+gentle	3	personality, social, formal
+gentle	4	hobby, leisure, animals
+gentle	5	social, history, informal
+gentle	6	animals, farming, hobby

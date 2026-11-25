@@ -3,7 +3,7 @@
  "words": [
   {
    "word": "thereby",
-   "pronunciation": "/ðɛr.ˈbɑɪ/",
+   "pronunciation": "ðɛr.ˈbɑɪ",
    "cefr": "C1",
    "part_of_speech": [
     "D"
@@ -12,27 +12,24 @@
     {
      "meaning_vi": "Bằng cách ấy, theo cách ấy, do đó.",
      "pos": "D",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "formal"
      ]
     },
     {
      "meaning_vi": "Có dính dáng tới cái đó, có liên quan tới cái đó.",
      "pos": "D",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "formal",
-      "general",
-      "law"
+      "formal"
      ]
     }
    ]
   },
   {
    "word": "thesis",
-   "pronunciation": "/ˈθi.səs/",
+   "pronunciation": "ˈθi.səs",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -41,39 +38,33 @@
     {
      "meaning_vi": "Luận văn, luận án.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "science",
-      "formal"
+      "education"
      ]
     },
     {
      "meaning_vi": "Luận điểm, luận đề, thuyết.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
-      "philosophy",
-      "formal"
+      "philosophy"
      ]
     },
     {
      "meaning_vi": "Chính đề.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "arts",
-      "literature",
-      "music"
+      "education"
      ]
     }
    ]
   },
   {
    "word": "thorough",
-   "pronunciation": "/ˈθɜː.ˌoʊ/",
+   "pronunciation": "ˈθɜː.ˌoʊ",
    "cefr": "B2",
    "part_of_speech": [
     "A",
@@ -83,9 +74,8 @@
     {
      "meaning_vi": "Hoàn toàn, hoàn bị, hoàn hảo.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "work",
       "formal"
      ]
@@ -93,17 +83,16 @@
     {
      "meaning_vi": "Cẩn thận, kỹ lưỡng, tỉ mỉ.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "work",
-      "personality",
-      "general"
+      "personality"
      ]
     },
     {
      "meaning_vi": "(như) through.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ]
@@ -112,46 +101,27 @@
   },
   {
    "word": "thoroughly",
-   "pronunciation": "/ˈθɜː.ˌoʊ/",
+   "pronunciation": null,
    "cefr": "B2",
    "part_of_speech": [
-    "A",
-    "N"
+    "ADV"
    ],
    "senses": [
     {
-     "meaning_vi": "Hoàn toàn, hoàn bị, hoàn hảo.",
-     "pos": "A",
-     "source": "dictionary",
+     "meaning_vi": "một cách kỹ lưỡng, tỉ mỉ; hoàn toàn, triệt để",
+     "pos": "ADV",
+     "source": "manual review",
      "context_labels": [
-      "general",
-      "work",
-      "formal"
-     ]
-    },
-    {
-     "meaning_vi": "Cẩn thận, kỹ lưỡng, tỉ mỉ.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "work",
-      "personality",
-      "general"
-     ]
-    },
-    {
-     "meaning_vi": "(như) through.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "general"
+      "daily life",
+      "education",
+      "work"
      ]
     }
    ]
   },
   {
    "word": "thoughtful",
-   "pronunciation": "/ˈθɔt.fəl/",
+   "pronunciation": "ˈθɔt.fəl",
    "cefr": "C1",
    "part_of_speech": [
     "A"
@@ -160,41 +130,36 @@
     {
      "meaning_vi": "Ngẫm nghĩ, trầm tư, tư lự.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "feelings",
-      "personality",
-      "philosophy",
-      "psychology"
+      "personality"
      ]
     },
     {
      "meaning_vi": "Có suy nghĩ, chín chắn, thận trọng.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "personality"
+      "personality",
+      "work"
      ]
     },
     {
      "meaning_vi": "Thâm trầm, sâu sắc.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "feelings",
-      "philosophy"
+      "personality"
      ]
     },
     {
      "meaning_vi": "Ân cần, lo lắng, quan tâm.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "relationships",
-      "feelings",
-      "personality"
+      "feelings"
      ]
     }
    ]
@@ -203,7 +168,9 @@
    "word": "thought-provoking",
    "pronunciation": null,
    "cefr": "C1",
-   "part_of_speech": [],
+   "part_of_speech": [
+    "A"
+   ],
    "senses": [
     {
      "meaning_vi": "kích thích tư duy, gợi suy ngẫm",
@@ -219,7 +186,7 @@
   },
   {
    "word": "thread",
-   "pronunciation": "/ˈθrɛd/",
+   "pronunciation": "ˈθrɛd",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -229,81 +196,67 @@
     {
      "meaning_vi": "Chỉ, sợi chỉ, sợi dây.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "clothing",
-      "hobby",
-      "sewing"
+      "hobby"
      ]
     },
     {
      "meaning_vi": "Dòng, mạch.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "literature",
-      "general",
-      "communication",
-      "arts"
+      "literature"
      ]
     },
     {
      "meaning_vi": "Đường ren.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "engineering",
-      "industry",
-      "tools"
+      "industry"
      ]
     },
     {
      "meaning_vi": "Mạch nhỏ (quặng).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "mining",
-      "geography",
-      "industry",
-      "geology"
+      "mining"
      ]
     },
     {
      "meaning_vi": "Xâu (kim... ); xâu (hột ngọc... ) thành chuỗi.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "hobby",
-      "daily life",
-      "arts",
-      "clothing"
+      "hobby"
      ]
     },
     {
      "meaning_vi": "Lách qua, len lỏi qua.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "daily life",
-      "movement"
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Ren (đinh ốc).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "engineering",
-      "industry",
-      "tools"
+      "industry"
      ]
     }
    ]
   },
   {
    "word": "threshold",
-   "pronunciation": "/ˈθrɛʃ.ˌhoʊld/",
+   "pronunciation": "ˈθrɛʃ.ˌhoʊld",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -312,19 +265,18 @@
     {
      "meaning_vi": "Ngưỡng cửa.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "home",
-      "construction",
-      "general"
+      "construction"
      ]
     },
     {
      "meaning_vi": "Bước đầu, ngưỡng cửa.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
+      "home",
       "time",
       "success"
      ]
@@ -332,11 +284,10 @@
     {
      "meaning_vi": "Ngưỡng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "science",
-      "psychology",
-      "general"
+      "psychology"
      ]
     }
    ]
@@ -352,17 +303,16 @@
     {
      "meaning_vi": "Quá khứ và phân từ quá khứ của thrill",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "emotions"
+      "feelings"
      ]
     }
    ]
   },
   {
    "word": "thrive",
-   "pronunciation": "/ˈθrɑɪv/",
+   "pronunciation": "ˈθrɑɪv",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -371,7 +321,7 @@
     {
      "meaning_vi": "Thịnh vượng, phát đạt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
       "success"
@@ -380,19 +330,16 @@
     {
      "meaning_vi": "Lớn nhanh, mau lớn, phát triển mạnh.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "plants",
-      "health",
-      "nature",
-      "animals"
+      "plants"
      ]
     }
    ]
   },
   {
    "word": "thumb",
-   "pronunciation": "/ˈθəm/",
+   "pronunciation": "ˈθəm",
    "cefr": "B2",
    "part_of_speech": [
     "N",
@@ -402,7 +349,7 @@
     {
      "meaning_vi": "Ngón tay cái.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "body"
      ]
@@ -410,39 +357,34 @@
     {
      "meaning_vi": "Ngón tay cái của găng tay.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "clothing",
-      "sports",
-      "daily life"
+      "sports"
      ]
     },
     {
      "meaning_vi": "Dở qua (trang sách).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "daily life",
-      "leisure",
-      "literature"
+      "leisure"
      ]
     },
     {
      "meaning_vi": "Vận dụng vụng về, điều khiển vụng về.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "informal",
-      "general",
-      "daily life",
-      "work"
+      "informal"
      ]
     }
    ]
   },
   {
    "word": "tide",
-   "pronunciation": "/ˈtɑɪd/",
+   "pronunciation": "ˈtɑɪd",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -452,61 +394,52 @@
     {
      "meaning_vi": "Triều, thuỷ triều, con nước.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
-      "geography"
+      "geography",
+      "nature"
      ]
     },
     {
      "meaning_vi": "Dòng nước, dòng chảy, dòng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
-      "general",
-      "geography"
+      "nature"
      ]
     },
     {
      "meaning_vi": "Chiều hướng, xu hướng, trào lưu, dư luận.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "general",
-      "media",
-      "politics"
+      "social"
      ]
     },
     {
      "meaning_vi": "Cuốn theo, lôi cuốn.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "social",
-      "feelings"
+      "social"
      ]
     },
     {
      "meaning_vi": "Vượt, khắc phục.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
+      "daily life",
       "time",
-      "sports"
+      "finance"
      ]
     },
     {
      "meaning_vi": "Đi theo thuỷ triều.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
-      "travel",
-      "transportation"
+      "nature"
      ]
     }
    ]
@@ -522,69 +455,60 @@
     {
      "meaning_vi": "Chặt, căng, khít lại.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "engineering",
-      "daily life",
-      "general"
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Căng ra, căng thẳng ra.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "general",
-      "sports",
-      "physics"
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Mím chặt (môi).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "body"
+      "body",
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Thắt chặt, siết chặt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "money",
-      "economy",
-      "safety"
+      "engineering",
+      "safety",
+      "economy"
      ]
     },
     {
      "meaning_vi": "Kéo căng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "engineering",
-      "daily life",
-      "industry",
-      "physics"
+      "engineering"
      ]
     },
     {
      "meaning_vi": "Giữ chặt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "general"
+      "safety"
      ]
     }
    ]
   },
   {
    "word": "timber",
-   "pronunciation": "/ˈtɪm.bɜː/",
+   "pronunciation": "ˈtɪm.bɜː",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -594,7 +518,7 @@
     {
      "meaning_vi": "Gỗ làm nhà, gỗ kiến trúc, gỗ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "construction",
       "industry"
@@ -603,17 +527,16 @@
     {
      "meaning_vi": "Cây gỗ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "plants",
-      "nature",
-      "farming"
+      "nature"
      ]
     },
     {
      "meaning_vi": "Kèo, xà.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "construction",
       "engineering"
@@ -622,17 +545,15 @@
     {
      "meaning_vi": "Khả năng, đức tính (của một người để làm được việc gì).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "work",
-      "success"
+      "personality"
      ]
     },
     {
      "meaning_vi": "Trồng rừng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "environment",
       "farming"
@@ -641,176 +562,51 @@
     {
      "meaning_vi": "Cung cấp gỗ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "industry",
-      "construction",
-      "business"
+      "construction"
      ]
     },
     {
      "meaning_vi": "Xây dựng bằng gỗ, làm bằng gỗ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "construction",
-      "home",
-      "industry"
+      "construction"
      ]
     },
     {
      "meaning_vi": "Đóng gỗ xung quanh, lát gỗ xung quanh (miệng giếng... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "construction",
-      "home",
-      "engineering"
+      "construction"
      ]
     },
     {
      "meaning_vi": "Đốn gỗ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "industry",
-      "environment",
-      "plants",
-      "farming"
+      "industry"
      ]
     }
    ]
   },
   {
    "word": "timely",
-   "pronunciation": "/taɪm/",
+   "pronunciation": null,
    "cefr": "C1",
    "part_of_speech": [
-    "N",
-    "V"
+    "A"
    ],
    "senses": [
-    {
-     "meaning_vi": "Thời gian, thì giờ.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "general"
-     ]
-    },
-    {
-     "meaning_vi": "Thời, thời buổi, mùa.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "weather",
-      "culture"
-     ]
-    },
-    {
-     "meaning_vi": "Dịp, cơ hội, thời cơ.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "social",
-      "work",
-      "success"
-     ]
-    },
-    {
-     "meaning_vi": "Thời kỳ, thời đại, đời.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "history"
-     ]
-    },
-    {
-     "meaning_vi": "Thời hạn, kỳ hạn.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "work",
-      "law",
-      "business"
-     ]
-    },
-    {
-     "meaning_vi": "Giờ.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "daily life"
-     ]
-    },
-    {
-     "meaning_vi": "Lúc.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "daily life"
-     ]
-    },
-    {
-     "meaning_vi": "Lần, lượt, phen.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "general"
-     ]
-    },
-    {
-     "meaning_vi": "Nhịp.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "music"
-     ]
-    },
-    {
-     "meaning_vi": "Chọn thời gian, tính toán thì giờ, sắp xếp thời gian.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "work",
-      "management"
-     ]
-    },
-    {
-     "meaning_vi": "Tính giờ, bấm giờ (một cuộc đua... ).",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "time",
-      "sports"
-     ]
-    },
-    {
-     "meaning_vi": "Điều chỉnh (cho đúng nhịp).",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "music",
-      "time",
-      "sports"
-     ]
-    },
     {
      "meaning_vi": "kịp thời, đúng lúc",
      "pos": "A",
      "source": "manual review",
      "context_labels": [
-      "general",
       "time"
      ]
     }
@@ -828,48 +624,43 @@
     {
      "meaning_vi": "hiện tại phân từ của time",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
-      "education",
-      "literature",
-      "language"
+      "time"
      ]
     },
     {
      "meaning_vi": "Sự chọn đúng lúc; sự tính toán thời gian; sự phối hợp thời gian; sự phối hợp thời gian.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "time",
-      "work",
-      "success"
+      "work"
      ]
     },
     {
      "meaning_vi": "Sự bấm giờ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
-      "sports"
+      "sports",
+      "time"
      ]
     },
     {
      "meaning_vi": "Sự điều chỉnh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "time",
-      "music",
-      "general"
+      "music"
      ]
     }
    ]
   },
   {
    "word": "tissue",
-   "pronunciation": "/ˈtɪ.ˌʃuː/",
+   "pronunciation": "ˈtɪ.ˌʃuː",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -878,28 +669,25 @@
     {
      "meaning_vi": "Vải mỏng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "clothing",
-      "daily life",
-      "arts",
-      "textiles"
+      "clothing"
      ]
     },
     {
      "meaning_vi": "Mớ, tràng, dây (chuyện nói láo, chuyện vô lý... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "communication",
-      "literature",
-      "informal"
+      "informal",
+      "literature"
      ]
     },
     {
      "meaning_vi": "Giấy lụa, khăn giấy; đồng nghĩa với tissue-paper.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "daily life",
       "home"
@@ -908,19 +696,16 @@
     {
      "meaning_vi": "Mô.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "medicine",
-      "health",
-      "science",
-      "body"
+      "medicine"
      ]
     }
    ]
   },
   {
    "word": "tobacco",
-   "pronunciation": "/tə.ˈbæ.ˌkoʊ/",
+   "pronunciation": "tə.ˈbæ.ˌkoʊ",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -929,7 +714,7 @@
     {
      "meaning_vi": "Thuốc lá.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
       "daily life"
@@ -938,18 +723,17 @@
     {
      "meaning_vi": "Cây thuốc lá ((cũng) tobacco-plant).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "farming",
-      "plants",
-      "industry"
+      "plants"
      ]
     }
    ]
   },
   {
    "word": "tolerance",
-   "pronunciation": "/ˈtɑː.lə.rənts/",
+   "pronunciation": "ˈtɑː.lə.rənts",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -958,18 +742,15 @@
     {
      "meaning_vi": "Lòng khoan dung; sự tha thứ; sự chấp nhận.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "feelings",
-      "relationships",
-      "personality"
+      "social"
      ]
     },
     {
      "meaning_vi": "Sự kiên nhẫn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "personality",
       "feelings"
@@ -978,18 +759,15 @@
     {
      "meaning_vi": "Sự chịu đựng; sức chịu đựng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "general",
-      "sports",
-      "body"
+      "health"
      ]
     },
     {
      "meaning_vi": "Sự chịu được thuốc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
       "medicine"
@@ -998,18 +776,17 @@
     {
      "meaning_vi": "Sai số.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "engineering",
-      "science",
-      "industry"
+      "science"
      ]
     }
    ]
   },
   {
    "word": "tolerate",
-   "pronunciation": "/ˈtɑː.lə.ˌreɪt/",
+   "pronunciation": "ˈtɑː.lə.ˌreɪt",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -1018,28 +795,24 @@
     {
      "meaning_vi": "Tha thứ, khoan thứ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "social",
-      "relationships",
-      "feelings"
+      "relationships"
      ]
     },
     {
      "meaning_vi": "Chịu đựng (sự đau đớn, nóng, lạnh... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "general",
-      "feelings",
-      "sports"
+      "health"
      ]
     },
     {
      "meaning_vi": "Chịu (thuốc).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "medicine",
       "health"
@@ -1059,100 +832,86 @@
     {
      "meaning_vi": "Thuế qua đường, thuế qua cầu; thuế đậu bến; thuế chỗ ngồi (ở chợ... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "money",
-      "government",
-      "finance"
+      "transportation"
      ]
     },
     {
      "meaning_vi": "Phần thóc công xay (phần thóc giữ lại để cho tiền công xay).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "farming",
-      "food",
-      "history"
+      "food"
      ]
     },
     {
      "meaning_vi": "Thu thuế (cầu, đường, chợ... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "government",
-      "finance",
-      "money"
-     ]
-    },
-    {
-     "meaning_vi": "Nộp thuế (cầu, đường, chợ... ).",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "money",
       "government",
       "finance"
      ]
     },
     {
+     "meaning_vi": "Nộp thuế (cầu, đường, chợ... ).",
+     "pos": "V",
+     "source": "dictionary.db",
+     "context_labels": [
+      "finance",
+      "government",
+      "money"
+     ]
+    },
+    {
      "meaning_vi": "Sự rung chuông.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "religion",
-      "general",
-      "daily life"
+      "religion"
      ]
     },
     {
      "meaning_vi": "Tiếng chuông rung.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "religion",
-      "time"
+      "religion"
      ]
     },
     {
      "meaning_vi": "Rung, đánh, gõ (chuông... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "religion",
-      "music",
-      "daily life"
+      "music"
      ]
     },
     {
      "meaning_vi": "Rung, điểm (chuông đồng hồ... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "time",
-      "daily life",
-      "general"
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Rung chuông báo.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
-      "general",
-      "daily life",
-      "communication"
+      "time"
      ]
     }
    ]
   },
   {
    "word": "torture",
-   "pronunciation": "/ˈtɔr.tʃɜː/",
+   "pronunciation": "ˈtɔr.tʃɜː",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -1162,59 +921,53 @@
     {
      "meaning_vi": "Sự tra tấn, sự tra khảo.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "crime",
-      "law",
-      "military"
+      "law"
      ]
     },
     {
      "meaning_vi": "Cách tra tấn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "crime",
-      "military",
-      "law"
+      "military"
      ]
     },
     {
      "meaning_vi": "Nỗi giày vò, nỗi thống khổ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "feelings",
-      "psychology",
-      "health"
+      "psychology"
      ]
     },
     {
      "meaning_vi": "Tra tấn, tra khảo.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "crime",
-      "law",
-      "military"
+      "law"
      ]
     },
     {
      "meaning_vi": "Hành hạ, làm khổ sở.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "crime",
-      "safety",
-      "feelings"
+      "safety"
      ]
     },
     {
      "meaning_vi": "Làm biến chất, làm biến dạng; làm sai lạc ý nghĩa, xuyên tạc.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "communication",
       "literature"
      ]
@@ -1233,91 +986,73 @@
     {
      "meaning_vi": "Sự quẳng lên, sự ném lên, sự tung.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "general",
-      "daily life"
+      "sports"
      ]
     },
     {
      "meaning_vi": "Trò chơi sấp ngửa.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
       "leisure",
-      "social",
-      "entertainment"
+      "sports"
      ]
     },
     {
      "meaning_vi": "Sự hất (đầu, hàm... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "body",
-      "general",
-      "daily life",
-      "social"
+      "body"
      ]
     },
     {
      "meaning_vi": "Sự ngã ((thường) từ trên ngựa xuống).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "safety",
-      "transportation"
+      "sports"
      ]
     },
     {
      "meaning_vi": "Quẳng lên, ném lên, tung.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "sports",
-      "daily life",
-      "general"
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Hất; làm tròng trành.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "general",
-      "daily life",
-      "body"
+      "transportation"
      ]
     },
     {
      "meaning_vi": "Chơi sấp ngửa.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "leisure",
-      "sports",
-      "entertainment",
-      "informal"
+      "leisure"
      ]
     },
     {
      "meaning_vi": "Lúc lắc, tròng trành.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "transportation",
-      "physics"
+      "transportation"
      ]
     },
     {
      "meaning_vi": "Lật đi lật lại; trở mình trằn trọc.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "body",
       "sleep"
@@ -1326,20 +1061,17 @@
     {
      "meaning_vi": "Vỗ bập bềnh (sóng).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
-      "travel",
-      "physics"
+      "nature"
      ]
     },
     {
      "meaning_vi": "Tung bóng lên (quần vợt).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "competition"
+      "sports"
      ]
     }
    ]
@@ -1355,19 +1087,19 @@
     {
      "meaning_vi": "Cuộc đấu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "competition"
+      "competition",
+      "sports"
      ]
     },
     {
      "meaning_vi": "Cuộc đấu thương trên ngựa ((như) tourney).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "history"
+      "history",
+      "sports"
      ]
     }
    ]
@@ -1383,17 +1115,17 @@
     {
      "meaning_vi": "Độc.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "environment"
+      "environment",
+      "health"
      ]
     }
    ]
   },
   {
    "word": "trace",
-   "pronunciation": "/ˈtreɪs/",
+   "pronunciation": "ˈtreɪs",
    "cefr": "B2",
    "part_of_speech": [
     "N",
@@ -1403,7 +1135,7 @@
     {
      "meaning_vi": "Dây kéo (buộc vào ngựa để kéo xe).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "history",
       "transportation"
@@ -1412,94 +1144,74 @@
     {
      "meaning_vi": "Dấu, vết, vết tích.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "crime",
-      "general",
-      "daily life",
-      "science"
+      "crime"
      ]
     },
     {
      "meaning_vi": "Một chút, chút ít.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "cooking",
-      "general",
-      "daily life",
-      "science"
+      "cooking"
      ]
     },
     {
      "meaning_vi": "Vạch, kẻ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "design",
-      "general",
-      "daily life",
-      "education"
+      "design"
      ]
     },
     {
      "meaning_vi": "Vạch ra, chỉ ra, định ra.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "design",
-      "education",
-      "work"
+      "design"
      ]
     },
     {
      "meaning_vi": "Kẻ theo vạch, chỉ theo đường.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
       "design",
-      "general",
-      "movement"
+      "education"
      ]
     },
     {
      "meaning_vi": "Theo vết, theo vết chân.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "crime",
-      "nature",
-      "military",
-      "movement"
+      "crime"
      ]
     },
     {
      "meaning_vi": "Theo, đi theo.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "travel",
-      "movement"
+      "nature"
      ]
     },
     {
      "meaning_vi": "Tìm thấy dấu vết.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "crime",
-      "general",
-      "science"
+      "crime"
      ]
     }
    ]
   },
   {
    "word": "trademark",
-   "pronunciation": "/ˈtreɪd.ˌmɑːrk/",
+   "pronunciation": "ˈtreɪd.ˌmɑːrk",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -1509,29 +1221,28 @@
     {
      "meaning_vi": "Thương hiệu, nhãn hiệu: tên của sản phẩm hay tổ chức, dùng cho giao dịch, thường là đã được đăng ký để được bảo hộ bởi nhà cầm quyền.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "law",
-      "shopping"
+      "law"
      ]
     },
     {
      "meaning_vi": "Đăng ký thương hiệu, đăng ký nhãn hiệu.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "business"
+      "business",
+      "law"
      ]
     },
     {
      "meaning_vi": "Dán thương hiệu lên trên mặt hàng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "shopping",
-      "business"
+      "business",
+      "shopping"
      ]
     }
    ]
@@ -1548,29 +1259,25 @@
     {
      "meaning_vi": "Dạng phân từ hiện tại và danh động từ (gerund) của trade.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "business",
-      "literature",
-      "language"
+      "education"
      ]
     },
     {
      "meaning_vi": "Sự kinh doanh, việc mua bán.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "finance",
-      "economy"
+      "finance"
      ]
     }
    ]
   },
   {
    "word": "tragedy",
-   "pronunciation": "/ˈtræ.dʒə.di/",
+   "pronunciation": "ˈtræ.dʒə.di",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -1579,22 +1286,19 @@
     {
      "meaning_vi": "Bi kịch.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "arts",
-      "feelings",
-      "literature"
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Tấn bi kịch, tấn thảm kịch.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "arts",
-      "literature",
-      "general",
-      "feelings"
+      "literature"
      ]
     }
    ]
@@ -1610,7 +1314,7 @@
     {
      "meaning_vi": "Bi kịch.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "arts",
       "literature"
@@ -1619,18 +1323,17 @@
     {
      "meaning_vi": "Bi thảm, thảm thương.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "feelings",
-      "safety",
-      "general"
+      "safety"
      ]
     }
    ]
   },
   {
    "word": "trail",
-   "pronunciation": "/ˈtreɪɫ/",
+   "pronunciation": "ˈtreɪɫ",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -1640,115 +1343,96 @@
     {
      "meaning_vi": "Vạch, vệt dài.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "nature",
-      "crime"
+      "nature"
      ]
     },
     {
      "meaning_vi": "Vết, dấu vết.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "crime",
-      "general",
-      "science",
-      "nature"
+      "crime"
      ]
     },
     {
      "meaning_vi": "Đường, đường mòn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "nature",
-      "travel",
-      "leisure"
+      "travel"
      ]
     },
     {
      "meaning_vi": "Đuôi, vệt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
       "animals",
-      "general"
+      "nature"
      ]
     },
     {
      "meaning_vi": "Vết chân, đường đi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "nature",
-      "travel",
-      "leisure"
+      "travel"
      ]
     },
     {
      "meaning_vi": "Kéo, kéo lê.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "daily life",
-      "movement"
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Theo dấu vết, đuổi theo dấu vết, lùng, truy nã.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "crime",
-      "safety",
-      "movement"
+      "crime"
      ]
     },
     {
      "meaning_vi": "Mở một con đường mòn (trong rừng).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "nature",
-      "leisure",
-      "travel"
+      "leisure"
      ]
     },
     {
      "meaning_vi": "Lê, quét.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "daily life",
-      "home",
-      "general",
-      "movement"
+      "home"
      ]
     },
     {
      "meaning_vi": "Bò; leo (cây).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
       "animals",
-      "plants",
-      "movement"
+      "nature"
      ]
     },
     {
      "meaning_vi": "Đi kéo lê, lết bước.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "daily life",
-      "health",
-      "body",
-      "movement"
+      "health"
      ]
     }
    ]
@@ -1764,18 +1448,15 @@
     {
      "meaning_vi": "Người lần theo dấu vết, người theo dò.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "crime",
-      "general",
-      "nature",
-      "military"
+      "crime"
      ]
     },
     {
      "meaning_vi": "Xe moóc, toa moóc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "transportation",
       "travel"
@@ -1784,28 +1465,24 @@
     {
      "meaning_vi": "Cây bò; cây leo.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "plants",
-      "home",
-      "nature",
-      "farming"
+      "plants"
      ]
     },
     {
      "meaning_vi": "Người đi sau, người tụt lại sau, người rớt lại sau.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "social",
-      "sports"
+      "sports",
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Đoạn phim quảng cáo phim mới.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "entertainment",
       "media"
@@ -1824,7 +1501,7 @@
     {
      "meaning_vi": "Nét, điểm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "personality",
       "psychology"
@@ -1834,7 +1511,7 @@
   },
   {
    "word": "transaction",
-   "pronunciation": "/træn.ˈzæk.ʃən/",
+   "pronunciation": "træn.ˈzæk.ʃən",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -1843,43 +1520,38 @@
     {
      "meaning_vi": "Sự thực hiện; sự giải quyết.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "work",
       "business",
+      "work",
       "formal"
      ]
     },
     {
      "meaning_vi": "Sự quản lý kinh doanh; công việc kinh doanh; sự giao dịch.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "finance",
-      "money"
+      "finance"
      ]
     },
     {
      "meaning_vi": "Văn kiện hội nghị chuyên môn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "formal",
-      "education",
-      "work"
+      "formal"
      ]
     },
     {
      "meaning_vi": "một thao tác đơn vị có tính nguyên tử, không thể bị huỷ giữa chừng; một giao tác, một toàn tác.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
       "programming",
-      "computing"
+      "technology"
      ]
     }
    ]
@@ -1895,18 +1567,17 @@
     {
      "meaning_vi": "Bản sao, bản chép lại; bản dịch (một bản tốc ký).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
-      "law",
-      "formal"
+      "law"
      ]
     }
    ]
   },
   {
    "word": "transformation",
-   "pronunciation": "/ˌtrænts.fɜː.ˈmeɪ.ʃən/",
+   "pronunciation": "ˌtrænts.fɜː.ˈmeɪ.ʃən",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -1915,62 +1586,52 @@
     {
      "meaning_vi": "Sự thay đổi, sự biến đổi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "science"
      ]
     },
     {
      "meaning_vi": "sự biến chất, sự biến tính.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "medicine",
-      "biology"
+      "science"
      ]
     },
     {
      "meaning_vi": "Chùm tóc giả (của phụ nữ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "appearance",
-      "clothing",
-      "entertainment"
+      "clothing"
      ]
     },
     {
      "meaning_vi": "Phép biến đổi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "science",
-      "education",
-      "mathematics"
+      "education"
      ]
     },
     {
      "meaning_vi": "biến nạp",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
-      "science",
-      "religion",
-      "christianity"
+      "science"
      ]
     },
     {
      "meaning_vi": "chuyển hóa",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "health",
-      "medicine",
-      "biology"
+      "science"
      ]
     }
    ]
@@ -1987,48 +1648,41 @@
     {
      "meaning_vi": "Sự đi qua, sự vượt qua.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "general",
-      "travel"
+      "transportation"
      ]
     },
     {
      "meaning_vi": "Sự quá cảnh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "travel",
-      "transportation"
+      "transportation",
+      "travel"
      ]
     },
     {
      "meaning_vi": "Đường.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "general",
-      "geography"
+      "transportation"
      ]
     },
     {
      "meaning_vi": "Sự qua đường kinh (kinh tuyến) (của một thiên thể); sự ngang qua mặt trời (của một hành tinh).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "geography",
-      "astronomy"
+      "science"
      ]
     },
     {
      "meaning_vi": "Đi qua, qua.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "transportation"
      ]
     }
@@ -2045,7 +1699,7 @@
     {
      "meaning_vi": "Sự chuyển giao, sự truyền.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "communication",
       "technology"
@@ -2054,17 +1708,17 @@
     {
      "meaning_vi": "Hộp số.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "engineering"
+      "engineering",
+      "transportation"
      ]
     }
    ]
   },
   {
    "word": "transmit",
-   "pronunciation": "/trænts.ˈmɪt/",
+   "pronunciation": "trænts.ˈmɪt",
    "cefr": "B2",
    "part_of_speech": [
     "V"
@@ -2073,7 +1727,7 @@
     {
      "meaning_vi": "Chuyển giao, truyền.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "communication",
       "technology"
@@ -2092,39 +1746,33 @@
     {
      "meaning_vi": "Tính trong suốt; độ trong suốt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
       "design",
-      "general",
-      "physics"
+      "science"
      ]
     },
     {
      "meaning_vi": "Kính ảnh phim đèn chiếu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "media",
-      "photography",
-      "technology"
+      "photography"
      ]
     },
     {
      "meaning_vi": "Giấy bóng kinh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "design",
-      "daily life",
-      "technology",
-      "media"
+      "design"
      ]
     },
     {
      "meaning_vi": "Tính minh bạch (chính phủ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
       "politics"
@@ -2133,7 +1781,7 @@
     {
      "meaning_vi": "Như transparence",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ]
@@ -2142,7 +1790,7 @@
   },
   {
    "word": "transparent",
-   "pronunciation": "/trænts.ˈpɛr.ənt/",
+   "pronunciation": "trænts.ˈpɛr.ənt",
    "cefr": "C1",
    "part_of_speech": [
     "A"
@@ -2151,61 +1799,50 @@
     {
      "meaning_vi": "Trong suốt.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
       "design",
-      "general",
-      "physics"
+      "science"
      ]
     },
     {
      "meaning_vi": "Trong trẻo, trong sạch.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
-      "general",
-      "feelings",
-      "health"
+      "nature"
      ]
     },
     {
      "meaning_vi": "Trong sáng.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "general",
-      "social",
-      "feelings"
+      "personality"
      ]
     },
     {
      "meaning_vi": "minh bạch.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
-      "politics",
-      "business"
+      "politics"
      ]
     },
     {
      "meaning_vi": "Rõ ràng, rõ rệt.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "communication",
-      "general",
-      "formal"
+      "communication"
      ]
     }
    ]
   },
   {
    "word": "trap",
-   "pronunciation": "/ˈtræp/",
+   "pronunciation": "ˈtræp",
    "cefr": "B2",
    "part_of_speech": [
     "N",
@@ -2215,99 +1852,82 @@
     {
      "meaning_vi": "Đồ đạc quần áo, đồ dùng riêng; hành lý.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "clothing",
-      "travel",
-      "daily life"
+      "travel"
      ]
     },
     {
      "meaning_vi": "Đá trap ((cũng) traprock).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "mining",
-      "nature",
-      "geography",
-      "construction"
+      "mining"
      ]
     },
     {
      "meaning_vi": "Bẫy, cạm bẫy ((nghĩa đen) & (nghĩa bóng)).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "animals",
-      "safety",
-      "general",
-      "crime"
+      "safety"
      ]
     },
     {
      "meaning_vi": "Trap-door.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "home",
-      "construction",
-      "safety"
+      "construction"
      ]
     },
     {
      "meaning_vi": "Xifông; ống chữ U.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "home",
-      "construction",
-      "engineering",
-      "plumbing"
+      "home"
      ]
     },
     {
      "meaning_vi": "Máy tung bóng để tập bắn, máy tung chim để tập bắn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "military",
-      "hunting"
+      "sports"
      ]
     },
     {
      "meaning_vi": "Xe hai bánh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "daily life"
+      "transportation"
      ]
     },
     {
      "meaning_vi": "Cảnh sát; mật thám.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "crime",
-      "law",
-      "informal"
+      "crime"
      ]
     },
     {
      "meaning_vi": "(âm nhạc) nhạc khí gõ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "music",
-      "entertainment",
-      "arts"
+      "music"
      ]
     },
     {
-     "meaning_vi": ", (từ lóng) cái mồm.",
+     "meaning_vi": "(từ lóng) cái mồm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "body",
       "informal"
@@ -2316,33 +1936,26 @@
     {
      "meaning_vi": "Đặt bẫy, bẫy.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "animals",
-      "crime",
-      "general",
-      "safety"
+      "crime"
      ]
     },
     {
      "meaning_vi": "Đặt cửa sập, đặt cửa lật (trên sàn, trần... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "construction",
-      "home",
-      "engineering"
+      "construction"
      ]
     },
     {
      "meaning_vi": "Đặt xifông, đặt ống chữ U.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "home",
-      "construction",
-      "engineering",
-      "plumbing"
+      "home"
      ]
     }
    ]
@@ -2358,7 +1971,7 @@
     {
      "meaning_vi": "Chấn thương.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
       "medicine"
@@ -2367,21 +1980,18 @@
     {
      "meaning_vi": "Một vết thương tình cảm dẫn đến chấn thương tâm lý.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "psychology",
-      "health",
-      "feelings"
+      "health"
      ]
     },
     {
      "meaning_vi": "Một sự kiện gây ra nạn lớn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "general",
-      "media"
+      "safety"
      ]
     }
    ]
@@ -2398,186 +2008,47 @@
     {
      "meaning_vi": "Bạc vàng, châu báu, của cải; kho của quý.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "history",
-      "money",
-      "finance"
+      "money"
      ]
     },
     {
      "meaning_vi": "của quý, vật quý, người yêu quý; người được việc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "relationships",
-      "feelings",
-      "family"
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Tích luỹ, để dành, trữ (của cải, châu báu... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "money",
-      "general",
-      "home",
-      "finance"
+      "money"
      ]
     },
     {
      "meaning_vi": "Quý trọng, coi như của quý, trân trọng giữ gìn.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "general",
-      "family",
-      "relationships"
+      "feelings"
      ]
     }
    ]
   },
   {
    "word": "treaty",
-   "pronunciation": "/ˈtrit/",
+   "pronunciation": null,
    "cefr": "C1",
    "part_of_speech": [
-    "N",
-    "V"
+    "N"
    ],
    "senses": [
-    {
-     "meaning_vi": "Sự đãi, sự thết đãi.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "social",
-      "restaurant",
-      "food"
-     ]
-    },
-    {
-     "meaning_vi": "Tiệc, buổi chiêu đãi.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "social",
-      "restaurant",
-      "food"
-     ]
-    },
-    {
-     "meaning_vi": "Điều vui thích, điều thú vị, điều khoan khoái.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "leisure",
-      "feelings"
-     ]
-    },
-    {
-     "meaning_vi": "Cuộc vui ngoài trời (cho thiếu nhi ở trường học).",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "leisure",
-      "education",
-      "family"
-     ]
-    },
-    {
-     "meaning_vi": "Đối xử, đối đãi, cư xử, ăn ở.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "relationships",
-      "social",
-      "personality"
-     ]
-    },
-    {
-     "meaning_vi": "Xem như, coi như.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "formal"
-     ]
-    },
-    {
-     "meaning_vi": "Thết, thết đãi.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "social",
-      "food",
-      "restaurant"
-     ]
-    },
-    {
-     "meaning_vi": "Mua (cử tri... ) bằng cách thết đãi ăn uống.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "politics",
-      "law",
-      "crime",
-      "informal"
-     ]
-    },
-    {
-     "meaning_vi": "Xét, nghiên cứu; giải quyết.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "education",
-      "work",
-      "science"
-     ]
-    },
-    {
-     "meaning_vi": "Chữa (bệnh), điều trị.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "health",
-      "medicine"
-     ]
-    },
-    {
-     "meaning_vi": "Xử lý.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "industry",
-      "general",
-      "work",
-      "science"
-     ]
-    },
-    {
-     "meaning_vi": "Bàn về, luận giải, nghiên cứu.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "education",
-      "literature",
-      "communication"
-     ]
-    },
-    {
-     "meaning_vi": "Điều đình, thương lượng.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "business",
-      "politics",
-      "law",
-      "formal"
-     ]
-    },
     {
      "meaning_vi": "hiệp ước, hiệp định, điều ước",
      "pos": "N",
@@ -2592,7 +2063,7 @@
   },
   {
    "word": "tremendous",
-   "pronunciation": "/trɪ.ˈmɛn.dəs/",
+   "pronunciation": "trɪ.ˈmɛn.dəs",
    "cefr": "C1",
    "part_of_speech": [
     "A"
@@ -2601,19 +2072,16 @@
     {
      "meaning_vi": "Ghê gớm, kinh khủng, khủng khiếp, dữ dội.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "general",
-      "informal"
+      "feelings"
      ]
     },
     {
      "meaning_vi": "To lớn; kỳ lạ.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "informal"
      ]
     }
@@ -2630,17 +2098,16 @@
     {
      "meaning_vi": "Bộ lạc.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "culture",
-      "history",
-      "social"
+      "history"
      ]
     },
     {
      "meaning_vi": "Thành bộ lạc.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "culture",
       "social"
@@ -2650,7 +2117,7 @@
   },
   {
    "word": "tribe",
-   "pronunciation": "/ˈtrɑɪb/",
+   "pronunciation": "ˈtrɑɪb",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -2659,7 +2126,7 @@
     {
      "meaning_vi": "Bộ lạc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "culture",
       "history"
@@ -2668,28 +2135,25 @@
     {
      "meaning_vi": "Lũ, bọn, tụi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "informal"
+      "informal",
+      "social"
      ]
     },
     {
      "meaning_vi": "Tông.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "family",
-      "culture",
-      "animals",
-      "history"
+      "family"
      ]
     }
    ]
   },
   {
    "word": "tribute",
-   "pronunciation": "/ˈtrɪ.ˌbjuːt/",
+   "pronunciation": "ˈtrɪ.ˌbjuːt",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -2698,22 +2162,18 @@
     {
      "meaning_vi": "Vật cống, đồ cống.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "history",
-      "government",
-      "politics"
+      "government"
      ]
     },
     {
      "meaning_vi": "Vật tặng để tỏ lòng kính trọng; cái để tỏ lòng tôn kính.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "feelings",
-      "entertainment",
-      "culture"
+      "social"
      ]
     }
    ]
@@ -2730,37 +2190,34 @@
     {
      "meaning_vi": "Cò súng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military",
-      "safety",
-      "crime"
+      "safety"
      ]
     },
     {
      "meaning_vi": "Nút bấm (máy ảnh... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "photography"
+      "photography",
+      "technology"
      ]
     },
     {
      "meaning_vi": "gây ra, gây nên.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "psychology",
-      "science"
+      "psychology"
      ]
     }
    ]
   },
   {
    "word": "trillion",
-   "pronunciation": "/ˈtrɪl.jən/",
+   "pronunciation": "ˈtrɪl.jən",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -2769,12 +2226,10 @@
     {
      "meaning_vi": "Một tỷ tỷ; (từ Mỹ, nghĩa Mỹ) một ngàn tỷ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "economy",
-      "finance",
-      "money",
-      "mathematics"
+      "finance"
      ]
     }
    ]
@@ -2790,16 +2245,15 @@
     {
      "meaning_vi": "Bộ ba.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "music"
      ]
     },
     {
      "meaning_vi": "Phần triô.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "music",
       "arts"
@@ -2809,7 +2263,7 @@
   },
   {
    "word": "triumph",
-   "pronunciation": "/ˈtrɑɪ.əɱf/",
+   "pronunciation": "ˈtrɑɪ.əɱf",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -2819,53 +2273,44 @@
     {
      "meaning_vi": "Chiến thắng lớn, thắng lợi lớn; thành công lớn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "sports",
-      "success",
-      "competition"
+      "success"
      ]
     },
     {
      "meaning_vi": "Niềm vui chiến thắng, niềm vui thắng lợi, niềm hân hoan.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "sports",
-      "emotions",
-      "success"
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Lễ khải hoàn, lễ mừng chiến thắng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "culture",
-      "history",
-      "celebration",
-      "holiday"
+      "history"
      ]
     },
     {
      "meaning_vi": "Chiến thắng, giành thắng lợi lớn.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "sports",
-      "competition",
-      "success"
+      "competition"
      ]
     },
     {
      "meaning_vi": "Vui mừng, hân hoan, hoan hỉ (vì chiến thắng).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "emotions",
-      "success"
+      "feelings"
      ]
     }
    ]
@@ -2882,18 +2327,17 @@
     {
      "meaning_vi": "Đoàn, lũ, đàn, đám, bọn, toán.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "social",
-      "informal",
+      "animals",
       "military"
      ]
     },
     {
      "meaning_vi": "Đội hướng đạo sinh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
       "leisure"
@@ -2902,16 +2346,15 @@
     {
      "meaning_vi": "Phân đội kỵ binh (gồm 60 người do một đại uý chỉ huy).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "history"
+      "military"
      ]
     },
     {
      "meaning_vi": "Quân, bộ đội; lính.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military"
      ]
@@ -2919,71 +2362,45 @@
     {
      "meaning_vi": "Gánh (hát... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "entertainment",
       "arts",
-      "business",
-      "music"
+      "entertainment"
      ]
     },
     {
      "meaning_vi": "Xúm lại, lũ lượt kéo đến; đi từng đàn từng lũ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "general",
-      "daily life",
-      "movement"
+      "social"
      ]
     },
     {
      "meaning_vi": "Phân thành phân đội kỵ binh.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "history"
+      "military"
      ]
     }
    ]
   },
   {
    "word": "trophy",
-   "pronunciation": "/ˈtɹoʊfi/",
+   "pronunciation": null,
    "cefr": "C1",
    "part_of_speech": [
     "N"
    ],
    "senses": [
     {
-     "meaning_vi": "Vật kỷ niệm chiến công, chiến tích ((nghĩa đen) & (nghĩa bóng)).",
+     "meaning_vi": "cúp, giải thưởng (chiến thắng thể thao, cuộc thi); chiến lợi phẩm",
      "pos": "N",
-     "source": "dictionary",
+     "source": "manual review",
      "context_labels": [
-      "sports",
-      "success",
-      "leisure"
-     ]
-    },
-    {
-     "meaning_vi": "Đồ trần thiết ở tường.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "home",
-      "arts",
-      "hunting"
-     ]
-    },
-    {
-     "meaning_vi": "Giải thưởng, cúp.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "sports",
       "competition",
+      "sports",
       "success"
      ]
     }
@@ -2991,7 +2408,7 @@
   },
   {
    "word": "troubled",
-   "pronunciation": "/ˈtrə.bəld/",
+   "pronunciation": "ˈtrə.bəld",
    "cefr": "C1",
    "part_of_speech": [
     "A",
@@ -3001,42 +2418,34 @@
     {
      "meaning_vi": "Quá khứ và phân từ quá khứ của trouble",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "education",
-      "literature",
-      "language"
+      "education"
      ]
     },
     {
      "meaning_vi": "Đục, không trong.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "environment",
-      "health",
-      "nature",
-      "water"
+      "environment"
      ]
     },
     {
      "meaning_vi": "Không yên, băn khoăn, lo lắng, bồn chồn.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "feelings",
-      "psychology",
-      "emotions"
+      "psychology"
      ]
     },
     {
      "meaning_vi": "Rối loạn, hỗn loạn.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "general"
+      "social"
      ]
     }
    ]
@@ -3052,18 +2461,15 @@
     {
      "meaning_vi": "Người được uỷ thác trông nom.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "family",
-      "management",
-      "finance"
+      "law"
      ]
     },
     {
      "meaning_vi": "Uỷ viên quản trị (của một trường học, tổ chức từ thiện... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
       "management"
@@ -3082,11 +2488,10 @@
     {
      "meaning_vi": "Sóng lớn (gây ra do động đất ngầm dưới nước); sóng do địa chấn; sóng thần.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "nature",
-      "safety",
-      "environment"
+      "safety"
      ]
     }
    ]
@@ -3102,7 +2507,7 @@
     {
      "meaning_vi": "Sự dạy học, sự giảng dạy.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education"
      ]
@@ -3110,11 +2515,10 @@
     {
      "meaning_vi": "Tiền học, học phí.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
-      "money",
-      "finance"
+      "money"
      ]
     }
    ]
@@ -3130,7 +2534,7 @@
     {
      "meaning_vi": "Khối u, u, bướu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
       "medicine"
@@ -3142,22 +2546,24 @@
    "word": "turnout",
    "pronunciation": null,
    "cefr": "C1",
-   "part_of_speech": [],
+   "part_of_speech": [
+    "N"
+   ],
    "senses": [
     {
      "meaning_vi": "lượng người tham dự; số cử tri đi bầu",
      "pos": "N",
      "source": "manual review",
      "context_labels": [
-      "social",
-      "politics"
+      "politics",
+      "social"
      ]
     }
    ]
   },
   {
    "word": "turnover",
-   "pronunciation": "/ˈtɜːn.ˌoʊ.vɜː/",
+   "pronunciation": "ˈtɜːn.ˌoʊ.vɜː",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -3166,17 +2572,16 @@
     {
      "meaning_vi": "Sự đổ lật (xe).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "transportation",
-      "safety",
-      "accident"
+      "safety"
      ]
     },
     {
      "meaning_vi": "Doanh thu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
       "finance"
@@ -3185,7 +2590,7 @@
     {
      "meaning_vi": "Sự luận chuyển vốn; vốn luân chuyển.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
       "finance"
@@ -3194,27 +2599,25 @@
     {
      "meaning_vi": "Số lượng công nhân thay thế (những người thôi việc trong một thời gian nhất định).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
       "business",
-      "management"
+      "management",
+      "work"
      ]
     },
     {
      "meaning_vi": "Bài báo lấn sang trang.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "media",
-      "literature",
-      "design"
+      "media"
      ]
     },
     {
      "meaning_vi": "Bánh xèo, bánh kẹp.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "food",
       "cooking"
@@ -3224,7 +2627,7 @@
   },
   {
    "word": "twist",
-   "pronunciation": "/ˈtwɪst/",
+   "pronunciation": "ˈtwɪst",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -3234,96 +2637,86 @@
     {
      "meaning_vi": "Sự xoắn, sự vặn, sự bện; vòng xoắn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "engineering",
-      "physics"
+      "science",
+      "design"
      ]
     },
     {
      "meaning_vi": "Sợi xe, thừng bện.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "clothing",
-      "general",
-      "industry",
-      "tools"
+      "clothing"
      ]
     },
     {
      "meaning_vi": "Cuộn (thuốc lá); gói (thuốc, kẹo... ) xoắn hai đầu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "daily life",
-      "food",
-      "health"
+      "food"
      ]
     },
     {
      "meaning_vi": "Sự nhăn nhó, sự méo mó, sự quằn quại.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "body"
+      "body",
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Khúc cong, khúc lượn quanh co.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "transportation",
-      "geography",
-      "general"
+      "geography"
      ]
     },
     {
      "meaning_vi": "Sự xoáy (quả bóng).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "science"
+      "sports"
      ]
     },
     {
      "meaning_vi": "Sự trẹo gân, sự sái gân, sự trẹo xương.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
-      "body",
-      "sports"
+      "body"
      ]
     },
     {
      "meaning_vi": "Sự vênh (tấm ván).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "construction",
-      "materials",
-      "industry"
+      "construction"
      ]
     },
     {
      "meaning_vi": "Điệu nhảy tuýt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "music",
-      "entertainment",
-      "dance"
+      "entertainment"
      ]
     },
     {
      "meaning_vi": "Khuynh hướng; bản tính.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "personality",
       "psychology"
@@ -3332,115 +2725,94 @@
     {
      "meaning_vi": "Sự bóp méo, sự xuyên tạc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "communication",
-      "media",
-      "general",
-      "politics"
+      "media"
      ]
     },
     {
      "meaning_vi": "Rượu pha trộn (cônhăc, uytky... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "food",
-      "restaurant",
-      "social",
-      "drink"
+      "restaurant"
      ]
     },
     {
      "meaning_vi": "Sự thèm ăn, sự muốn ăn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "food",
-      "feelings",
-      "health"
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Xoắn, vặn, xe, bện, kết.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
-      "general",
-      "clothing",
-      "tools"
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Nhăn, làm méo.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "body",
-      "general",
-      "daily life",
-      "appearance"
+      "body"
      ]
     },
     {
      "meaning_vi": "Làm trẹo, làm cho sái.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
-      "body",
-      "sports"
+      "body"
      ]
     },
     {
      "meaning_vi": "Đánh xoáy (nghĩa bóng).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "general",
-      "social",
-      "competition"
+      "sports"
      ]
     },
     {
      "meaning_vi": "Bóp méo, làm sai đi, xuyên tạc.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "communication",
-      "media",
-      "general",
-      "politics"
+      "media"
      ]
     },
     {
      "meaning_vi": "Lách, len lỏi, đi vòng vèo.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "daily life",
-      "transportation",
-      "movement"
+      "travel",
+      "transportation"
      ]
     },
     {
      "meaning_vi": "Xoắn lại, cuộn lại.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
-      "general",
-      "home",
-      "movement"
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Quằn quại, oằn oại, vặn vẹo mình.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "body",
       "feelings"
@@ -3449,41 +2821,34 @@
     {
      "meaning_vi": "Trật, sái.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "general",
-      "sports",
-      "body"
+      "health"
      ]
     },
     {
      "meaning_vi": "Lượn vòng, uốn khúc quanh co.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "geography",
-      "general",
-      "transportation",
-      "movement"
+      "geography"
      ]
     },
     {
      "meaning_vi": "Len, lách, đi vòng vèo.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
       "transportation",
-      "movement",
-      "informal"
+      "daily life",
+      "urban"
      ]
     }
    ]
   },
   {
    "word": "ultimate",
-   "pronunciation": "/ˈʌltəmɪt/",
+   "pronunciation": "/ˈʌltɪmət/",
    "cefr": "B2",
    "part_of_speech": [
     "A",
@@ -3493,50 +2858,43 @@
     {
      "meaning_vi": "Cuối cùng, sau cùng, chót.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
-      "general"
+      "time"
      ]
     },
     {
      "meaning_vi": "Cơ bản, chủ yếu.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "philosophy",
-      "formal"
+      "philosophy"
      ]
     },
     {
      "meaning_vi": "Lớn nhất, tối đa.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "informal"
      ]
     },
     {
      "meaning_vi": "Điểm cuối cùng; kết quả cuối cùng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "time",
-      "sports",
       "success"
      ]
     },
     {
      "meaning_vi": "Điểm cơ bản; nguyên tắc cơ bản.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "philosophy",
-      "education",
-      "general"
+      "education"
      ]
     }
    ]
@@ -3552,9 +2910,8 @@
     {
      "meaning_vi": "Không thể nhận, không chấp nhận được.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "social",
       "formal"
      ]
@@ -3562,60 +2919,29 @@
     {
      "meaning_vi": "Không thể chịu được, khó chịu.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "general",
-      "informal"
+      "feelings"
      ]
     }
    ]
   },
   {
    "word": "uncertainty",
-   "pronunciation": ".tᵊn.ti",
+   "pronunciation": null,
    "cefr": "B2",
    "part_of_speech": [
     "N"
    ],
    "senses": [
     {
-     "meaning_vi": "Sự không chắc chắn.",
+     "meaning_vi": "sự không chắc chắn, sự bất ổn, nỗi băn khoăn",
      "pos": "N",
-     "source": "dictionary",
+     "source": "manual review",
      "context_labels": [
-      "general",
-      "feelings",
-      "psychology"
-     ]
-    },
-    {
-     "meaning_vi": "Điều không chắc chắn; điều không rõ; điều không xác thực.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "science"
-     ]
-    },
-    {
-     "meaning_vi": "Tính dễ đổi, tính dễ biến.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "science",
-      "general",
-      "nature"
-     ]
-    },
-    {
-     "meaning_vi": "Sự bất định",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "science",
-      "general",
-      "philosophy"
+      "economy",
+      "business",
+      "feelings"
      ]
     }
    ]
@@ -3631,11 +2957,10 @@
     {
      "meaning_vi": "Trái hiến pháp, vi hiến, vi phạm hiến pháp.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
-      "government",
-      "politics"
+      "government"
      ]
     }
    ]
@@ -3651,9 +2976,8 @@
     {
      "meaning_vi": "Chịu, bị, trải qua.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "health",
       "medicine"
      ]
@@ -3671,7 +2995,7 @@
     {
      "meaning_vi": "Sinh viên đại học chưa tốt nghiệp.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education"
      ]
@@ -3689,9 +3013,8 @@
     {
      "meaning_vi": "Nằm dưới, dưới.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "science",
       "geography"
      ]
@@ -3699,28 +3022,25 @@
     {
      "meaning_vi": "Ẩn, hàm ẩn, ngầm, căn cứ.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
       "psychology",
-      "general"
+      "science"
      ]
     },
     {
      "meaning_vi": "Cơ bản, cơ sở.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "education",
-      "science"
+      "education"
      ]
     }
    ]
   },
   {
    "word": "undermine",
-   "pronunciation": "/ˌən.dɜː.ˈmɑɪn/",
+   "pronunciation": "ˌən.dɜː.ˈmɑɪn",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -3729,29 +3049,25 @@
     {
      "meaning_vi": "Đào dưới chân; xói mòn chân.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "construction",
-      "environment",
-      "general"
+      "environment"
      ]
     },
     {
      "meaning_vi": "Làm hao mòn, phá ngầm, phá hoại, đục khoét.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "politics",
-      "general",
-      "social",
-      "work"
+      "politics"
      ]
     }
    ]
   },
   {
    "word": "undertake",
-   "pronunciation": "/ˌən.dɜː.ˈteɪk/",
+   "pronunciation": "ˌən.dɜː.ˈteɪk",
    "cefr": "B2",
    "part_of_speech": [
     "V"
@@ -3760,49 +3076,39 @@
     {
      "meaning_vi": "Làm, thực hiện.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "general",
-      "management"
+      "work"
      ]
     },
     {
      "meaning_vi": "Đảm nhiệm, nhận làm, cam kết, kiêm nhiệm",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "business",
-      "management",
-      "career"
+      "work"
      ]
     },
     {
      "meaning_vi": "Bảo đảm, cam đoan.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "formal",
-      "law",
-      "business"
+      "formal"
      ]
     },
     {
      "meaning_vi": "Làm nghề lo liệu đám ma.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "business",
-      "work",
-      "family",
-      "informal"
+      "business"
      ]
     },
     {
      "meaning_vi": "Hứa làm, cam đoan làm được.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "formal",
       "work"
@@ -3812,18 +3118,18 @@
   },
   {
    "word": "undoubtedly",
-   "pronunciation": "/.ˈdɑʊ.təd/",
+   "pronunciation": null,
    "cefr": "C1",
    "part_of_speech": [
-    "A"
+    "ADV"
    ],
    "senses": [
     {
-     "meaning_vi": "Không nghi ngờ được, chắc chắn.",
-     "pos": "A",
-     "source": "dictionary",
+     "meaning_vi": "không nghi ngờ gì nữa, chắc chắn là",
+     "pos": "ADV",
+     "source": "manual review",
      "context_labels": [
-      "general",
+      "communication",
       "formal"
      ]
     }
@@ -3840,27 +3146,24 @@
     {
      "meaning_vi": "Mở ra, trải ra.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "daily life",
-      "movement"
+      "daily life"
      ]
     },
     {
      "meaning_vi": "Bày tỏ, để lộ, bộc lộ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "communication",
-      "feelings",
-      "general"
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Lộ ra, bày ra; mở ra (nụ hoa).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "nature",
       "plants"
@@ -3880,31 +3183,26 @@
     {
      "meaning_vi": "Không may, rủi ro, bất hạnh.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "feelings"
      ]
     },
     {
      "meaning_vi": "Đáng buồn, đáng tiếc, bất như ý; tai hại.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "general",
-      "safety",
-      "informal"
+      "feelings"
      ]
     },
     {
      "meaning_vi": "Người bất hạnh, người bạc mệnh, người không may.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
       "feelings",
-      "general"
+      "social"
      ]
     }
    ]

@@ -38,6 +38,8 @@ words2 = set(Path('dictionary/words2.txt').read_text(encoding='utf-8').splitline
 cefr_map = json.loads(Path('cefr_map.json').read_text(encoding='utf-8'))
 
 BLANK_RE = re.compile(r'_{2,}|\(\s*\.\s*\.\s*\.\s*\)')
+MID_WORD_BLANK_RE = re.compile(r'[A-Za-z]_{2,}|_{2,}[A-Za-z]')
+LABEL_RE = re.compile(r'^[a-z][a-z\s\-]*$')
 
 
 def word_source(w):
@@ -58,6 +60,8 @@ for sid, name in cur.execute('SELECT id, source_name FROM sources').fetchall():
 
 
 def get_source_id(name):
+    if name == 'dictionary':
+        name = 'dictionary.db'
     if name in src_id:
         return src_id[name]
     cur.execute('INSERT INTO sources (source_name, verified) VALUES (?, 0)', (name,))
@@ -85,12 +89,24 @@ def validate_example(ex, word):
         errs.append('empty blank_sentence')
     if not ans:
         errs.append('empty answer')
-    if sent and ans and ans.lower() not in sent.lower():
-        errs.append('answer not in sentence')
-    if blank and not BLANK_RE.search(blank):
-        errs.append('blank_sentence has no blank marker')
-    if blank and ans and ans.lower() in blank.lower():
-        errs.append('answer leaked into blank_sentence')
+    if ans and re.search(r'\d+$', ans) and not re.match(r'^\d+$', ans):
+        errs.append('answer contains trailing sense digit')
+    if sent and ans:
+        ans_pat = re.compile(r'(?<!\w)' + re.escape(ans) + r'(?!\w)', re.IGNORECASE)
+        if not ans_pat.search(sent):
+            errs.append('answer not found as whole word in sentence')
+    if blank:
+        blanks = BLANK_RE.findall(blank)
+        if not blanks:
+            errs.append('blank_sentence has no blank marker')
+        elif len(blanks) > 1:
+            errs.append('blank_sentence has multiple blanks')
+        if MID_WORD_BLANK_RE.search(blank):
+            errs.append('blank_sentence has mid-word blank corruption')
+    if blank and ans:
+        ans_pat = re.compile(r'(?<!\w)' + re.escape(ans) + r'(?!\w)', re.IGNORECASE)
+        if ans_pat.search(blank):
+            errs.append('answer leaked into blank_sentence')
     for alt in ex.get('accepted_answers') or []:
         if not str(alt).strip():
             errs.append('empty accepted_answer')
@@ -160,8 +176,9 @@ for bf in files:
                 stats['invalid'].append({'word': wname, 'error': 'missing meaning_vi'})
                 continue
             ssource = s.get('source') or 'dictionary.db'
-            cur.execute('SELECT id FROM senses WHERE word_id = ? AND meaning_vi = ?',
-                        (wid, mv))
+            spos = (s.get('pos') or '').strip() or None
+            cur.execute('SELECT id FROM senses WHERE word_id = ? AND meaning_vi = ? AND COALESCE(pos, "") = COALESCE(?, "")',
+                        (wid, mv, spos))
             srow = cur.fetchone()
             if srow:
                 sid = srow[0]
@@ -169,7 +186,7 @@ for bf in files:
             else:
                 cur.execute('''INSERT INTO senses (word_id, meaning_vi, pos, sense_order, source_id)
                                VALUES (?, ?, ?, ?, ?)''',
-                            (wid, mv, s.get('pos'), order, get_source_id(ssource)))
+                            (wid, mv, spos, order, get_source_id(ssource)))
                 sid = cur.lastrowid
                 stats['senses_inserted'] += 1
 
@@ -178,8 +195,13 @@ for bf in files:
             if not labels:
                 fentry['errors'].append(f'{wname}: sense "{mv[:30]}" has no context_labels')
             for lab in labels:
-                lab = str(lab).strip()
+                lab = str(lab).strip().lower()
                 if not lab:
+                    continue
+                if not LABEL_RE.match(lab) or len(lab) > 30:
+                    fentry['errors'].append(f'{wname}: invalid context_label "{lab}"')
+                    stats['invalid'].append({'word': wname, 'context_label': lab,
+                                             'error': 'invalid context_label'})
                     continue
                 cid = ctx_id(lab)
                 cur.execute('''INSERT OR IGNORE INTO sense_contexts (sense_id, context_id)

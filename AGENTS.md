@@ -4,6 +4,15 @@
 Data-generation pipeline building `dataset/vocabulary.sqlite` from `words.txt` + `dictionary/words2.txt`, using `dataset/dictionary.db` (gitignored source of Vietnamese meanings). Not an app; `main.py` is a one-off PDF→markdown converter.
 Spec authority: `Content Generation Task Specification.md` is the guide, but user chat instructions (`prompt_history.md`, Prompt 1) override it on conflict.
 
+From 2026-10 the repo also contains the **Android backend phase** (section below); the pipeline in the rest of this file remains the authoritative generator of `dataset/vocabulary.sqlite` — this pipeline state must not be deleted when updating this file.
+
+## Backend phase (Android app) — PLANNING ONLY, decided in chat 2026-10-20
+- User decision: **"Spec android offline, A + kotlin"** — backend embedded in the app as domain/repository layers (not a separate HTTP server; not a standalone core library). Stack: **Kotlin + Room/SQLite**, fully offline.
+- Governing spec: `English Learning App — Implementation Specification.md`.
+- Detailed design doc: `docs/backend-design.md` — two-DB split (`dictionary.db` read-only asset + `learning.db` Room), service contracts (DictionaryRepository, ReviewService, AnswerEvaluatorService, SrsScheduler — SM-2 behind interface), learning schema (per-sense `learning_state`, append-only `review_history`), content-update/versioning flow (`db_metadata(dictionary_version)` on the pipeline side; backup-safety contract for learning data).
+- Status: no Android code has been written. Do not start coding without user confirmation. Unresolved design questions enumerated in `docs/backend-design.md` §10 must be resolved with the user first.
+- Pipeline ↔ app integrity rule: do not touch `dataset/vocabulary.sqlite` schema while the app design depends on it unless the change is agreed in chat (planned pipeline follow-ups: add `db_metadata` table + indexes on `senses(word_id)`, `examples(sense_id)`, `accepted_answers(example_id)`).
+
 ## Running scripts
 - Windows + PowerShell. Invoke Python as `py` (e.g. `py import_to_db.py`).
 - Any script printing Vietnamese must first set `sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')`, or it crashes on cp1252 (`UnicodeEncodeError`).

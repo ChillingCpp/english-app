@@ -35,7 +35,8 @@ word_cache = {}
 queried_bases = set()
 
 def try_query(word):
-    """Try to query a word from DB, return word_id or None"""
+    """Query an English word strictly from dictionary.db (lang_code='en' only).
+    Never fall back to foreign languages or heuristic root-stripping."""
     # Exact match with lang_code='en'
     cur.execute("SELECT id, word, lang_code FROM words WHERE word = ? AND lang_code = 'en'", (word,))
     rows = cur.fetchall()
@@ -46,16 +47,6 @@ def try_query(word):
     cur.execute("SELECT id, word, lang_code FROM words WHERE LOWER(word) = LOWER(?) AND lang_code = 'en'", (word,))
     rows = cur.fetchall()
     if rows:
-        return rows[0][0], rows[0][1], rows[0][2]
-    
-    # Try any lang_code (for words that might be stored with wrong lang)
-    cur.execute("SELECT id, word, lang_code FROM words WHERE word = ? LIMIT 5", (word,))
-    rows = cur.fetchall()
-    if rows:
-        # Prefer 'vi' or 'en', then others
-        for r in rows:
-            if r[2] in ('vi', 'en'):
-                return r[0], r[1], r[2]
         return rows[0][0], rows[0][1], rows[0][2]
     
     return None, None, None
@@ -71,7 +62,7 @@ def get_word_info(word_id):
     """, (word_id,))
     defs = cur.fetchall()
     
-    # Get pronunciations
+    # Get pronunciations (prefer US / UK / unlabelled IPA)
     cur.execute("SELECT ipa, region FROM pronunciations WHERE word_id = ?", (word_id,))
     prons = cur.fetchall()
     
@@ -81,34 +72,15 @@ def get_word_info(word_id):
     
     return defs, prons, trans
 
-def find_root_form(word):
-    """Try to find root form by removing common suffixes"""
-    suffixes = [
-        'ly', 'ness', 'ity', 'tion', 'sion', 'ment', 'er', 'est', 's', 'es', 'ed', 'ing',
-        'ies', 'ied', 'ying', 'able', 'ible', 'ful', 'less', 'ous', 'ive', 'ize', 'ise',
-        'ally', 'ically', 'iness', 'ious', 'eous', 'uous', 'ant', 'ent', 'ance', 'ence',
-        'ancy', 'ency', 'dom', 'ship', 'hood', 'th', 'ward', 'wards', 'wise', 'wide',
-        'wards', 'ward', 'most', 'less', 'ful', 'ish', 'like', 'ly', 'y', 'al', 'ial',
-        'ical', 'ic', 'ous', 'ious', 'eous', 'uous', 'ive', 'ative', 'itive', 'ize',
-        'ise', 'ify', 'fy', 'en', 'ify', 'ate', 'ite', 'itude', 'itude', 'hood', 'ship',
-        'dom', 'th', 'ward', 'wards', 'wise', 'wide', 'wards', 'ward', 'most', 'less',
-        'ful', 'ish', 'like', 'ly', 'y', 'al', 'ial', 'ical', 'ic', 'ous', 'ious',
-        'eous', 'uous', 'ive', 'ative', 'itive', 'ize', 'ise', 'ify', 'fy', 'en',
-        'ify', 'ate', 'ite', 'itude', 'itude', 'hood', 'ship', 'dom', 'th', 'ward',
-        'wards', 'wise', 'wide', 'wards', 'ward', 'most', 'less', 'ful', 'ish', 'like',
-    ]
-    
-    for suffix in suffixes:
-        if word.endswith(suffix) and len(word) > len(suffix) + 2:
-            root = word[:-len(suffix)]
-            # Try adding back common endings
-            for ending in ['', 'e', 'y', 'i', 'a', 'o', 'u', 'er', 'or', 'ar']:
-                candidate = root + ending
-                wid, w, lang = try_query(candidate)
-                if wid:
-                    return wid, w, candidate
-    
-    return None, None, None
+def pick_pronunciation(prons):
+    """Select preferred US/UK/neutral IPA from pronunciation rows."""
+    if not prons:
+        return None
+    for pref in ('US', 'UK', None, ''):
+        for p in prons:
+            if p['region'] == pref and p['ipa']:
+                return p['ipa']
+    return prons[0]['ipa']
 
 results = []
 not_found = []
@@ -120,9 +92,7 @@ for i, word in enumerate(all_words):
     if base not in queried_bases:
         queried_bases.add(base)
         
-        # Try direct query first
         wid, w, lang = try_query(base)
-        
         if wid:
             defs, prons, trans = get_word_info(wid)
             word_cache[base] = {
@@ -134,21 +104,7 @@ for i, word in enumerate(all_words):
                 'translations': trans
             }
         else:
-            # Try to find root form
-            wid, w, root = find_root_form(base)
-            if wid:
-                defs, prons, trans = get_word_info(wid)
-                word_cache[base] = {
-                    'word_id': wid,
-                    'word': w,
-                    'lang': lang,
-                    'definitions': defs,
-                    'pronunciations': prons,
-                    'translations': trans,
-                    'root_form': root
-                }
-            else:
-                word_cache[base] = None
+            word_cache[base] = None
     
     # Get cached result
     info = word_cache.get(base)
@@ -205,7 +161,9 @@ with open(TMP_PATH, 'w', encoding='utf-8') as f:
                 f.write(f"(lang: {r['lang']})\n")
             f.write(f"POS: {', '.join(r['pos_list'])}\n")
             if r['pronunciations']:
-                f.write(f"Pronunciation: {r['pronunciations'][0]['ipa']}\n")
+                ipa = pick_pronunciation(r['pronunciations'])
+                if ipa:
+                    f.write(f"Pronunciation: {ipa}\n")
             f.write(f"Meanings ({len(r['meanings'])}):\n")
             for j, m in enumerate(r['meanings'], 1):
                 ex = f" | Ex: {m['example']}" if m['example'] else ""
