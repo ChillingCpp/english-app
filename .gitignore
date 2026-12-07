@@ -1,1 +1,13 @@
 dataset/dictionary.db
+
+# Python build artifacts
+__pycache__/
+*.pyc
+
+# Throwaway test artifacts (delete before the final import; never commit)
+test_batch/
+test_report.json
+dataset/test_vocab.sqlite
+
+# Validator report (regenerate with `py validate_batches.py`)
+validation_report.json
