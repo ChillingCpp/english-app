@@ -1,13 +1,16 @@
 # -*- coding: utf-8 -*-
 """Tạo schema SQLite cho vocabulary database theo 'file hướng dẫn'."""
+import os
 import sqlite3
 import sys
 import io
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
-DB_PATH = 'dataset/vocabulary.sqlite'
+DB_PATH = os.environ.get('VOCAB_DB', 'dataset/vocabulary.sqlite')
+DICT_VERSION = os.environ.get('VOCAB_DICT_VERSION', '1')
 
 if Path(DB_PATH).exists():
     Path(DB_PATH).unlink()
@@ -85,6 +88,11 @@ CREATE TABLE sources (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+CREATE TABLE db_metadata (
+    key TEXT PRIMARY KEY,
+    value TEXT NOT NULL
+);
+
 CREATE INDEX idx_words_word ON words(word);
 CREATE INDEX idx_senses_word_id ON senses(word_id);
 CREATE INDEX idx_examples_sense_id ON examples(sense_id);
@@ -135,11 +143,22 @@ CONTEXTS = [
 cur.executemany("INSERT OR IGNORE INTO contexts (name) VALUES (?)",
                 [(c,) for c in CONTEXTS])
 
+now_iso = datetime.now(timezone.utc).isoformat()
+cur.executemany(
+    "INSERT OR REPLACE INTO db_metadata (key, value) VALUES (?, ?)",
+    [
+        ('dictionary_version', str(DICT_VERSION)),
+        ('schema_version', '1'),
+        ('created_at', now_iso),
+        ('updated_at', now_iso),
+    ],
+)
+
 con.commit()
 
 # Thống kê
 for t in ('words', 'senses', 'contexts', 'examples', 'sense_contexts',
-          'sources'):
+          'sources', 'db_metadata'):
     cur.execute(f"SELECT COUNT(*) FROM {t}")
     print(f"{t}: {cur.fetchone()[0]}")
 

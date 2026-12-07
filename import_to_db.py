@@ -25,6 +25,7 @@ import re
 import sqlite3
 import sys
 import io
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
@@ -32,6 +33,8 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 DB = Path(os.environ.get('VOCAB_DB', 'dataset/vocabulary.sqlite'))
 BATCH_DIR = Path(os.environ.get('VOCAB_BATCH_DIR', 'batch_output'))
 REPORT = Path(os.environ.get('VOCAB_REPORT', 'import_report.json'))
+BATCH_GLOB = os.environ.get('VOCAB_BATCH_GLOB', 'batch_*.json')
+DICT_VERSION = os.environ.get('VOCAB_DICT_VERSION')
 
 words1 = set(Path('words.txt').read_text(encoding='utf-8').splitlines())
 words2 = set(Path('dictionary/words2.txt').read_text(encoding='utf-8').splitlines())
@@ -115,7 +118,7 @@ def validate_example(ex, word):
     return errs
 
 
-files = sorted(BATCH_DIR.glob('batch_*.json'))
+files = sorted(BATCH_DIR.glob(BATCH_GLOB))
 if not files:
     print('no batch files found in batch_output/')
     sys.exit(0)
@@ -251,6 +254,20 @@ for bf in files:
         fentry['words'] += 1
 
     report['files'].append(fentry)
+
+# --- ensure db_metadata is present and updated ---
+cur.execute('''CREATE TABLE IF NOT EXISTS db_metadata (
+                   key TEXT PRIMARY KEY,
+                   value TEXT NOT NULL
+               )''')
+now_iso = datetime.now(timezone.utc).isoformat()
+cur.execute("INSERT OR IGNORE INTO db_metadata (key, value) VALUES ('schema_version', '1')")
+if DICT_VERSION is not None:
+    cur.execute("INSERT OR REPLACE INTO db_metadata (key, value) VALUES ('dictionary_version', ?)",
+                (str(DICT_VERSION),))
+else:
+    cur.execute("INSERT OR IGNORE INTO db_metadata (key, value) VALUES ('dictionary_version', '1')")
+cur.execute("INSERT OR REPLACE INTO db_metadata (key, value) VALUES ('updated_at', ?)", (now_iso,))
 
 con.commit()
 

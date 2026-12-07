@@ -70,12 +70,13 @@ accepted_answers(id, example_id→examples, answer)   -- 0 rows today, filled la
 sources(id, source_type, source_name, verified, created_at)
 ```
 
-**Planned pipeline follow-ups (not part of Android work; must not block app coding):**
-1. Add `db_metadata(key TEXT PRIMARY KEY, value TEXT)` to `vocabulary.sqlite` with at minimum
-   `dictionary_version` (Spec §21 — today the DB has NO version table; versioning would otherwise
-   be guesswork).
-2. Add explicit indexes: `senses(word_id)`, `examples(sense_id)`, `accepted_answers(example_id)`
-   (SQLite does not auto-index FKs; 25,952-row examples table otherwise full-scans per word detail).
+**Pipeline follow-ups status:**
+1. `db_metadata(key TEXT PRIMARY KEY, value TEXT NOT NULL)` with `dictionary_version`,
+   `schema_version`, and `updated_at` has been added to `create_vocabulary_db.py` and
+   `import_to_db.py` (takes effect on the next DB rebuild).
+2. Explicit indexes (`idx_senses_word_id`, `idx_examples_sense_id`,
+   `idx_accepted_answers_example_id`, plus `idx_words_word` and `sense_contexts` indexes)
+   are already present in `create_vocabulary_db.py` and `vocabulary.sqlite`.
 
 Repository API (exact/prefix/case-insensitive search only — Spec §19, no fuzzy in MVP):
 

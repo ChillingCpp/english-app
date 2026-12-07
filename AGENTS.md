@@ -11,7 +11,15 @@ From 2026-10 the repo also contains the **Android backend phase** (section below
 - Governing spec: `English Learning App — Implementation Specification.md`.
 - Detailed design doc: `docs/backend-design.md` — two-DB split (`dictionary.db` read-only asset + `learning.db` Room), service contracts (DictionaryRepository, ReviewService, AnswerEvaluatorService, SrsScheduler — SM-2 behind interface), learning schema (per-sense `learning_state`, append-only `review_history`), content-update/versioning flow (`db_metadata(dictionary_version)` on the pipeline side; backup-safety contract for learning data).
 - Status: no Android code has been written. Do not start coding without user confirmation. Unresolved design questions enumerated in `docs/backend-design.md` §10 must be resolved with the user first.
-- Pipeline ↔ app integrity rule: do not touch `dataset/vocabulary.sqlite` schema while the app design depends on it unless the change is agreed in chat (planned pipeline follow-ups: add `db_metadata` table + indexes on `senses(word_id)`, `examples(sense_id)`, `accepted_answers(example_id)`).
+- Pipeline ↔ app integrity rule: do not touch `dataset/vocabulary.sqlite` schema while the app design depends on it unless the change is agreed in chat (`db_metadata` table has been approved in chat 2026-11-25 and added to `create_vocabulary_db.py` + `import_to_db.py`; the 3 FK indexes on `senses`, `examples`, `accepted_answers` already exist).
+
+## Current handoff snapshot (2026-12-07) — READ `docs/PROJECT_STATUS_AND_HANDOFF.md`
+- Detailed status report & step-by-step agent handoff manual: **`docs/PROJECT_STATUS_AND_HANDOFF.md`** (note: its 2026-11-25 numbers are superseded by this section).
+- `batch_input/batch_01..67.json` is 100% clean (**4,966 words, 24,647 senses**, 0 conflicts, 0 empty contexts).
+- `batch_output/batch_01..40.json` (**40/67 batches**, 3,000 words, 17,391 senses, 32,231 natural examples, 6,408 `accepted_answers`) are **complete & verified with 0 errors and 0 templates** (batches 39–40 audited 2026-12-07: answer-in-sentence, blank/restore, no leak, no duplicate sentence → 0 errors).
+- `batch_output/batch_41..67.json` (**27/67 batches**, 1,966 words, 7,256 senses) still hold **old pre-rework fake templates** (`Please remember <word>.`, `Regular exercise helps <word> good health.`, etc.), have **sense counts that do NOT match `batch_input/`**, and must be regenerated fresh from `batch_input/batch_41..67.json` (never seed from old output).
+- `dataset/vocabulary.sqlite` has **not yet been rebuilt** — wait until `batch_41..67` are regenerated, then run `py create_vocabulary_db.py && py import_to_db.py` (`VOCAB_DICT_VERSION=2`) and verify 0 errors.
+- No reusable validator exists yet: `check_batch*.py` etc. are throwaway one-offs. Plan step B1 is to add one standard `validate_batches.py`.
 
 ## Running scripts
 - Windows + PowerShell. Invoke Python as `py` (e.g. `py import_to_db.py`).
