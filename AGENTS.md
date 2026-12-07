@@ -24,7 +24,10 @@ From 2026-10 the repo also contains the **Android backend phase** (section below
 ## Running scripts
 - Windows + PowerShell. Invoke Python as `py` (e.g. `py import_to_db.py`).
 - Any script printing Vietnamese must first set `sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')`, or it crashes on cp1252 (`UnicodeEncodeError`).
-- No build/lint/test framework. `test_dictionary_query.py` is stale — it imports `dictionary_query`, `verify_batch`, and `batches/`, none of which exist. Do not rely on it.
+- No build/lint/test framework. Validate batch content with `py validate_batches.py`:
+  - `py validate_batches.py` — audit all 67 batches; `--batches 41-67`; `--details 5` to print the first errors; `--no-report` to skip the JSON.
+  - Exit code 0 = clean, 1 = blocking errors. Writes `validation_report.json` (gitignored).
+  - Rules live in **`batch_validation.py`** and are shared with `import_to_db.py`; never copy the rules into another script.
 
 ## Pipeline order
 1. `query_meanings.py` → `tmp` (strip trailing sense numbers like `do1` before lookup; dedupe lookups via set).

@@ -21,12 +21,13 @@ Nguyên tắc:
 """
 import json
 import os
-import re
 import sqlite3
 import sys
 import io
 from datetime import datetime, timezone
 from pathlib import Path
+
+from batch_validation import LABEL_MAX_LEN, LABEL_RE, validate_example
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
@@ -40,9 +41,8 @@ words1 = set(Path('words.txt').read_text(encoding='utf-8').splitlines())
 words2 = set(Path('dictionary/words2.txt').read_text(encoding='utf-8').splitlines())
 cefr_map = json.loads(Path('cefr_map.json').read_text(encoding='utf-8'))
 
-BLANK_RE = re.compile(r'_{2,}|\(\s*\.\s*\.\s*\.\s*\)')
-MID_WORD_BLANK_RE = re.compile(r'[A-Za-z]_{2,}|_{2,}[A-Za-z]')
-LABEL_RE = re.compile(r'^[a-z][a-z\s\-]*$')
+# Example / label rules live in batch_validation.py so validate_batches.py and this
+# importer can never disagree about what "valid" means.
 
 
 def word_source(w):
@@ -79,43 +79,6 @@ def ctx_id(name):
         return row[0]
     cur.execute('INSERT INTO contexts (name) VALUES (?)', (name,))
     return cur.lastrowid
-
-
-def validate_example(ex, word):
-    errs = []
-    sent = (ex.get('sentence') or '').strip()
-    blank = (ex.get('blank_sentence') or '').strip()
-    ans = (ex.get('answer') or '').strip()
-    if not sent:
-        errs.append('empty sentence')
-    if not blank:
-        errs.append('empty blank_sentence')
-    if not ans:
-        errs.append('empty answer')
-    if ans and re.search(r'\d+$', ans) and not re.match(r'^\d+$', ans):
-        errs.append('answer contains trailing sense digit')
-    if sent and ans:
-        ans_pat = re.compile(r'(?<!\w)' + re.escape(ans) + r'(?!\w)', re.IGNORECASE)
-        if not ans_pat.search(sent):
-            errs.append('answer not found as whole word in sentence')
-    if blank:
-        blanks = BLANK_RE.findall(blank)
-        if not blanks:
-            errs.append('blank_sentence has no blank marker')
-        elif len(blanks) > 1:
-            errs.append('blank_sentence has multiple blanks')
-        if MID_WORD_BLANK_RE.search(blank):
-            errs.append('blank_sentence has mid-word blank corruption')
-    if blank and ans:
-        ans_pat = re.compile(r'(?<!\w)' + re.escape(ans) + r'(?!\w)', re.IGNORECASE)
-        if ans_pat.search(blank):
-            errs.append('answer leaked into blank_sentence')
-    for alt in ex.get('accepted_answers') or []:
-        if not str(alt).strip():
-            errs.append('empty accepted_answer')
-        elif str(alt).strip().lower() == ans.lower():
-            errs.append('accepted_answer duplicates primary answer')
-    return errs
 
 
 files = sorted(BATCH_DIR.glob(BATCH_GLOB))
@@ -201,7 +164,7 @@ for bf in files:
                 lab = str(lab).strip().lower()
                 if not lab:
                     continue
-                if not LABEL_RE.match(lab) or len(lab) > 30:
+                if not LABEL_RE.match(lab) or len(lab) > LABEL_MAX_LEN:
                     fentry['errors'].append(f'{wname}: invalid context_label "{lab}"')
                     stats['invalid'].append({'word': wname, 'context_label': lab,
                                              'error': 'invalid context_label'})

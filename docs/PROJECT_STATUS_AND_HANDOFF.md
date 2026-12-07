@@ -70,8 +70,9 @@ Currently modified / untracked in working tree (not yet committed):
 ### 3.1 Mandatory First Reads (Read Before Acting)
 1. `AGENTS.md` — hard constraints, Windows/`py`/UTF-8 rules, pipeline order, data contracts.
 2. `prompts/EXAMPLE_RULES.md` — authoritative quality rules for generating English examples, blanks, and `accepted_answers`.
-3. `import_to_db.py` — exact validation rules (`validate_example`) and DB import behavior.
-4. `docs/backend-design.md` — full Android backend architecture & §10 open questions (if moving to Phase 2).
+3. `import_to_db.py` — exact validation rules (`validate_example`) and DB import behavior. The rules themselves live in `batch_validation.py`.
+4. `validate_batches.py` — the release gate: run it after every regeneration (`--batches N-M --details 5`); it reports drift against `batch_input/`, banned templates, blank/answer errors and duplicate sentences.
+5. `docs/backend-design.md` — full Android backend architecture & §10 open questions (if moving to Phase 2).
 
 ### 3.2 Environment Rules (Windows + PowerShell)
 - Invoke Python as `py` (e.g., `py import_to_db.py`).
