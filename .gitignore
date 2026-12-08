@@ -11,3 +11,7 @@ dataset/test_vocab.sqlite
 
 # Validator report (regenerate with `py validate_batches.py`)
 validation_report.json
+
+# Generation scratch (regenerate with make_gen_chunks.py; final output is batch_output/)
+gen_input/
+gen_parts/

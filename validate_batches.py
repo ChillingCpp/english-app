@@ -84,7 +84,7 @@ def quality_code(message):
     return 'quality'
 
 
-def compare_batch(batch, input_path, output_path):
+def compare_batch(batch, input_path, output_path, flagged=()):
     """Return a result dict for one batch. Never raises for bad content."""
     errors, warnings = [], []
     stats = {'input_words': 0, 'output_words': 0, 'input_senses': 0,
@@ -183,6 +183,7 @@ def compare_batch(batch, input_path, output_path):
                 f'input has {len(src_senses)} senses, output has {len(out_senses)}',
                 word=name)
 
+        seen_sentences = set()
         for si in range(min(len(src_senses), len(out_senses))):
             ss, os_ = src_senses[si], out_senses[si]
             for field in SENSE_FIELDS:
@@ -199,9 +200,15 @@ def compare_batch(batch, input_path, output_path):
             examples = os_.get('examples') or []
             stats['output_senses'] += 1
             if not examples:
-                add(errors, 'sense_no_examples', 'sense has no examples', word=name, sense_index=si)
+                key = f'{name}|{si}'
+                if (batch, key) in flagged:
+                    warnings.append({'code': 'sense_flagged', 'word': name,
+                                     'sense_index': si,
+                                     'message': 'no examples (flagged for review)'})
+                else:
+                    add(errors, 'sense_no_examples', 'sense has no examples',
+                        word=name, sense_index=si)
                 continue
-            seen_sentences = set()
             for ei, ex in enumerate(examples):
                 stats['examples'] += 1
                 for msg in validate_example(ex, name):
@@ -266,6 +273,8 @@ def main(argv=None):
                     help='JSON report path (default: validation_report.json)')
     ap.add_argument('--no-report', action='store_true')
     ap.add_argument('--details', type=int, default=0, help='print first N errors per failing batch')
+    ap.add_argument('--flags', default='review_flags.json',
+                    help='senses flagged in this file may have no examples (default review_flags.json)')
     ap.add_argument('--quiet', action='store_true', help='only print totals')
     args = ap.parse_args(argv)
 
@@ -288,13 +297,24 @@ def main(argv=None):
         print(f'error: --batches {args.batches!r} matches no input file')
         return 2
 
+    flagged = set()
+    flag_path = Path(args.flags)
+    if flag_path.exists():
+        try:
+            for entry in load_json(flag_path).get('flags') or []:
+                flagged.add((entry.get('batch'), entry.get('key')))
+        except Exception as exc:  # noqa: BLE001 - optional scratch file
+            print(f'warning: cannot read {flag_path}: {exc}')
+    if flagged:
+        print(f'review_flags: {len(flagged)} sense(s) allowed to have no examples')
+
     results, sentence_owners = [], []
     code_counter = Counter()
 
     for batch in batches:
         input_path = available[batch]
         output_path = out_dir / input_path.name
-        result = compare_batch(batch, input_path, output_path)
+        result = compare_batch(batch, input_path, output_path, flagged)
         results.append(result)
         code_counter.update(result['error_codes'])
 
@@ -353,6 +373,8 @@ def main(argv=None):
         'examples': sum(r['stats']['examples'] for r in results),
         'errors': sum(r['error_count'] + r['truncated'] for r in results),
         'warnings': sum(r['warning_count'] for r in results),
+        'flagged_senses': sum(1 for r in results for w in r['warnings']
+                              if w.get('code') == 'sense_flagged'),
         'failing_batches': [r['batch'] for r in results if r['error_count'] or r['truncated']],
     }
 

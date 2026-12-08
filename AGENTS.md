@@ -17,9 +17,19 @@ From 2026-10 the repo also contains the **Android backend phase** (section below
 - Detailed status report & step-by-step agent handoff manual: **`docs/PROJECT_STATUS_AND_HANDOFF.md`** (note: its 2026-11-25 numbers are superseded by this section).
 - `batch_input/batch_01..67.json` is 100% clean (**4,966 words, 24,647 senses**, 0 conflicts, 0 empty contexts).
 - `batch_output/batch_01..40.json` (**40/67 batches**, 3,000 words, 17,391 senses, 32,231 natural examples, 6,408 `accepted_answers`) are **complete & verified with 0 errors and 0 templates** (batches 39–40 audited 2026-12-07: answer-in-sentence, blank/restore, no leak, no duplicate sentence → 0 errors).
-- `batch_output/batch_41..67.json` (**27/67 batches**, 1,966 words, 7,256 senses) still hold **old pre-rework fake templates** (`Please remember <word>.`, `Regular exercise helps <word> good health.`, etc.), have **sense counts that do NOT match `batch_input/`**, and must be regenerated fresh from `batch_input/batch_41..67.json` (never seed from old output).
-- `dataset/vocabulary.sqlite` has **not yet been rebuilt** — wait until `batch_41..67` are regenerated, then run `py create_vocabulary_db.py && py import_to_db.py` (`VOCAB_DICT_VERSION=2`) and verify 0 errors.
-- No reusable validator exists yet: `check_batch*.py` etc. are throwaway one-offs. Plan step B1 is to add one standard `validate_batches.py`.
+- `batch_output/batch_41..66.json` (**26/67 batches**, 1,950 words, 7,184 senses) still hold **old pre-rework fake templates** (`Please remember <word>.`, `Regular exercise helps <word> good health.`, etc.), have **sense counts that do NOT match `batch_input/`**, and must be regenerated fresh from `batch_input/batch_41..66.json` (never seed from old output).
+- `batch_output/batch_67.json` **regenerated 2026-12-08** with the new chunk workflow: 16 words, 72 senses, 102 examples, 0 validation errors; 4 senses flagged in `review_flags.json` (`warming|1`, `vibrant|1`, `vibrant|2`, `widow|3` — archaic/duplicate glosses) → those words become `needs_review` on import. This is the pilot that proves the B2 tooling; **41/67 batches now done**.
+- `dataset/vocabulary.sqlite` has **not yet been rebuilt** — wait until `batch_41..66` are regenerated, then run `py create_vocabulary_db.py && py import_to_db.py` (`VOCAB_DICT_VERSION=2`) and verify 0 errors.
+- Example generation has **no API generator**: an agent writes chunk parts (B2 tooling, see below). `prompts/GEN_EXAMPLES_BRIEF.md` is the agent instruction sheet.
+
+## Example generation workflow (chunk → part → merge → validate)
+1. `py make_gen_chunks.py --batches 41-66 --chunk-size 24` → `gen_input/batch_NN/chunk_MM.json` + `manifest.json` (gitignored).
+2. Agent reads one chunk and writes `gen_parts/batch_NN/chunk_MM.json` exactly per `prompts/GEN_EXAMPLES_BRIEF.md` (`key = "word|sense_index"`, `{"key", "examples"}` items).
+3. `py merge_gen_examples.py --part gen_parts/batch_NN/chunk_MM.json` — fast self-check, must print `errors=0`.
+4. `py merge_gen_examples.py --batches NN` — revalidates every part, **refuses to write an incomplete batch**, then writes `batch_output/batch_NN.json` (input fields copied verbatim, only `examples` added).
+5. `py validate_batches.py --batches NN` — must report 0 errors.
+- A sense whose Vietnamese gloss cannot be illustrated naturally (archaic/wrong gloss, duplicate of another sense) is **not** faked: write `{"key": "...", "review": "reason"}` instead of `examples`. Merge records it in `review_flags.json`; `validate_batches.py` then treats the missing examples as a warning, and `import_to_db.py` marks the word `needs_review`.
+- Never hand-edit `batch_output/` and never merge senses: the validator enforces exact sense counts.
 
 ## Running scripts
 - Windows + PowerShell. Invoke Python as `py` (e.g. `py import_to_db.py`).

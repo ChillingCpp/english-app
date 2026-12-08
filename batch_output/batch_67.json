@@ -3,7 +3,7 @@
  "words": [
   {
    "word": "ward",
-   "pronunciation": "/ˈwɔrd/",
+   "pronunciation": "ˈwɔrd",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -13,33 +13,41 @@
     {
      "meaning_vi": "phường (đơn vị hành chính)",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
       "urban"
      ],
      "examples": [
       {
-       "sentence": "Please remember ward.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Each ward in the city elects its own local council.",
+       "blank_sentence": "Each ____ in the city elects its own local council.",
        "answer": "ward",
-       "accepted_answers": []
+       "accepted_answers": [
+        "district"
+       ]
+      },
+      {
+       "sentence": "The new clinic will serve families in the eastern ward.",
+       "blank_sentence": "The new clinic will serve families in the eastern ____.",
+       "answer": "ward",
+       "accepted_answers": [
+        "district"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự trông nom, sự bảo trợ; sự giam giữ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "safety",
-      "formal"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember ward.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "After the trial, the boy became a ward of the court.",
+       "blank_sentence": "After the trial, the boy became a ____ of the court.",
        "answer": "ward",
        "accepted_answers": []
       }
@@ -48,35 +56,39 @@
     {
      "meaning_vi": "Khu, khu vực (thành phố).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "urban",
-      "government",
-      "geography"
+      "urban"
      ],
      "examples": [
       {
-       "sentence": "Please remember ward.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "ward",
-       "accepted_answers": []
+       "sentence": "The city is divided into fifty wards, each with a local office.",
+       "blank_sentence": "The city is divided into fifty ____, each with a local office.",
+       "answer": "wards",
+       "accepted_answers": [
+        "districts"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Phòng, khu (nhà thương); phòng giam (nhà tù).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
       "crime",
-      "law",
-      "medicine"
+      "health"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps ward good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
+       "sentence": "The nurse checked on every patient in the children's ward.",
+       "blank_sentence": "The nurse checked on every patient in the children's ____.",
+       "answer": "ward",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The prisoners were locked in a separate ward for the night.",
+       "blank_sentence": "The prisoners were locked in a separate ____ for the night.",
        "answer": "ward",
        "accepted_answers": []
       }
@@ -85,17 +97,14 @@
     {
      "meaning_vi": "Khe răng chìa khoá.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "engineering",
-      "home",
-      "technology",
-      "safety"
+      "engineering"
      ],
      "examples": [
       {
-       "sentence": "Please remember ward.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The locksmith filed the ward of the key so it would fit the old lock.",
+       "blank_sentence": "The locksmith filed the ____ of the key so it would fit the old lock.",
        "answer": "ward",
        "accepted_answers": []
       }
@@ -104,14 +113,14 @@
     {
      "meaning_vi": "(thể dục, thể thao) thế đỡ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "sports"
      ],
      "examples": [
       {
-       "sentence": "Please remember ward.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He raised his sword in a high ward to block the strike.",
+       "blank_sentence": "He raised his sword in a high ____ to block the strike.",
        "answer": "ward",
        "accepted_answers": []
       }
@@ -120,19 +129,27 @@
     {
      "meaning_vi": "Trông nom, bảo trợ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
       "family",
-      "law",
-      "safety"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through ward.",
-       "blank_sentence": "Meeting friends through ____.",
-       "answer": "ward",
-       "accepted_answers": []
+       "sentence": "Under the old law, the family warded the land until the heir came of age.",
+       "blank_sentence": "Under the old law, the family ____ the land until the heir came of age.",
+       "answer": "warded",
+       "accepted_answers": [
+        "guarded"
+       ]
+      },
+      {
+       "sentence": "The charity wards the money left to children who have no parents.",
+       "blank_sentence": "The charity ____ the money left to children who have no parents.",
+       "answer": "wards",
+       "accepted_answers": [
+        "guards"
+       ]
       }
      ]
     }
@@ -149,53 +166,60 @@
     {
      "meaning_vi": "Làm cho rộng ra, nới rộng ra, mở rộng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "construction",
-      "general",
-      "transportation"
+      "construction"
      ],
      "examples": [
       {
-       "sentence": "Please remember widen.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The council plans to widen the road next spring.",
+       "blank_sentence": "The council plans to ____ the road next spring.",
        "answer": "widen",
-       "accepted_answers": []
+       "accepted_answers": [
+        "broaden"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Làm lan rộng, khuếch trưng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "communication",
-      "science",
-      "media"
+      "media",
+      "communication"
      ],
      "examples": [
       {
-       "sentence": "Please remember widen.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "widen",
-       "accepted_answers": []
+       "sentence": "Social media has widened the reach of local news.",
+       "blank_sentence": "Social media has ____ the reach of local news.",
+       "answer": "widened",
+       "accepted_answers": [
+        "expanded"
+       ]
+      },
+      {
+       "sentence": "The company widened its search for new customers abroad.",
+       "blank_sentence": "The company ____ its search for new customers abroad.",
+       "answer": "widened",
+       "accepted_answers": [
+        "expanded"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Rộng ra, mở ra.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember widen.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "widen",
+       "sentence": "The hallway widens near the kitchen to make room for a bench.",
+       "blank_sentence": "The hallway ____ near the kitchen to make room for a bench.",
+       "answer": "widens",
        "accepted_answers": []
       }
      ]
@@ -203,18 +227,27 @@
     {
      "meaning_vi": "Lan rộng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "social",
-      "media"
+      "media",
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Please remember widen.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "widen",
-       "accepted_answers": []
+       "sentence": "The protest widened after the video was shared online.",
+       "blank_sentence": "The protest ____ after the video was shared online.",
+       "answer": "widened",
+       "accepted_answers": [
+        "grew"
+       ]
+      },
+      {
+       "sentence": "Interest in the course widened as more students heard about it.",
+       "blank_sentence": "Interest in the course ____ as more students heard about it.",
+       "answer": "widened",
+       "accepted_answers": [
+        "grew"
+       ]
       }
      ]
     }
@@ -222,7 +255,7 @@
   },
   {
    "word": "yell",
-   "pronunciation": "/ˈjɛɫ/",
+   "pronunciation": "ˈjɛɫ",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -232,56 +265,55 @@
     {
      "meaning_vi": "Sự kêu la, sự la hét.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "communication",
-      "feelings",
-      "informal",
-      "emotions"
+      "communication"
      ],
      "examples": [
       {
-       "sentence": "Please remember yell.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A sudden yell from the garden made everyone run outside.",
+       "blank_sentence": "A sudden ____ from the garden made everyone run outside.",
        "answer": "yell",
-       "accepted_answers": []
+       "accepted_answers": [
+        "shout",
+        "cry"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Tiếng la hét, tiếng thét lác; (từ Mỹ, nghĩa Mỹ) tiếng la hò động viên (trong những cuộc thi đấu thể thao... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "communication",
-      "entertainment"
+      "sports"
      ],
      "examples": [
       {
-       "sentence": "Please remember yell.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The crowd gave a loud yell as the runner crossed the line.",
+       "blank_sentence": "The crowd gave a loud ____ as the runner crossed the line.",
        "answer": "yell",
-       "accepted_answers": []
+       "accepted_answers": [
+        "cheer"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Kêu la, la hét, thét lác.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
-      "communication",
-      "informal",
-      "emotions"
+      "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember yell.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "yell",
-       "accepted_answers": []
+       "sentence": "She yelled at the dog to stop chasing the chickens.",
+       "blank_sentence": "She ____ at the dog to stop chasing the chickens.",
+       "answer": "yelled",
+       "accepted_answers": [
+        "shouted"
+       ]
       }
      ]
     }
@@ -289,7 +321,7 @@
   },
   {
    "word": "vessel",
-   "pronunciation": "/ˈvɛ.səl/",
+   "pronunciation": "ˈvɛ.səl",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -298,52 +330,72 @@
     {
      "meaning_vi": "Bình, chậu, lọ, thùng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "home",
-      "cooking",
-      "daily life"
+      "cooking"
      ],
      "examples": [
       {
-       "sentence": "Please remember vessel.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She poured the soup into a large ceramic vessel.",
+       "blank_sentence": "She poured the soup into a large ceramic ____.",
        "answer": "vessel",
-       "accepted_answers": []
+       "accepted_answers": [
+        "bowl",
+        "pot"
+       ]
+      },
+      {
+       "sentence": "The kitchen shelves were lined with glass vessels of every size.",
+       "blank_sentence": "The kitchen shelves were lined with glass ____ of every size.",
+       "answer": "vessels",
+       "accepted_answers": [
+        "containers",
+        "jars"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Thuyền lớn, tàu thuỷ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "travel",
-      "industry"
+      "transportation"
      ],
      "examples": [
       {
-       "sentence": "Please remember vessel.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The rescue vessel reached the sinking boat before dark.",
+       "blank_sentence": "The rescue ____ reached the sinking boat before dark.",
        "answer": "vessel",
-       "accepted_answers": []
+       "accepted_answers": [
+        "ship",
+        "boat"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "; (thực vật học) ống, mạch.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "plants"
+      "plants",
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on vessel.",
-       "blank_sentence": "Research on ____.",
-       "answer": "vessel",
+       "sentence": "Water travels up the plant through narrow vessels in the stem.",
+       "blank_sentence": "Water travels up the plant through narrow ____ in the stem.",
+       "answer": "vessels",
+       "accepted_answers": [
+        "tubes"
+       ]
+      },
+      {
+       "sentence": "Under the microscope, the leaf showed a fine network of vessels.",
+       "blank_sentence": "Under the microscope, the leaf showed a fine network of ____.",
+       "answer": "vessels",
        "accepted_answers": []
       }
      ]
@@ -362,54 +414,63 @@
     {
      "meaning_vi": "Kho hàng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "business",
-      "work",
-      "transportation",
-      "industry"
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember warehouse.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The goods were stored in a warehouse near the port.",
+       "blank_sentence": "The goods were stored in a ____ near the port.",
        "answer": "warehouse",
-       "accepted_answers": []
+       "accepted_answers": [
+        "depot"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Cửa hàng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "shopping",
       "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember warehouse.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The furniture warehouse offers lower prices than small shops.",
+       "blank_sentence": "The furniture ____ offers lower prices than small shops.",
        "answer": "warehouse",
-       "accepted_answers": []
+       "accepted_answers": [
+        "store"
+       ]
+      },
+      {
+       "sentence": "We bought the sofa directly from the warehouse on the edge of town.",
+       "blank_sentence": "We bought the sofa directly from the ____ on the edge of town.",
+       "answer": "warehouse",
+       "accepted_answers": [
+        "store"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Cất vào kho, xếp vào kho.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "business",
-      "general",
-      "work"
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember warehouse.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Staff warehouse the incoming boxes before they are shipped to stores.",
+       "blank_sentence": "Staff ____ the incoming boxes before they are shipped to stores.",
        "answer": "warehouse",
-       "accepted_answers": []
+       "accepted_answers": [
+        "store"
+       ]
       }
      ]
     }
@@ -426,17 +487,19 @@
     {
      "meaning_vi": "Lan rộng, phổ biến.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "social"
      ],
      "examples": [
       {
-       "sentence": "Please remember widespread.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "There is widespread support for cleaner public transport.",
+       "blank_sentence": "There is ____ support for cleaner public transport.",
        "answer": "widespread",
-       "accepted_answers": []
+       "accepted_answers": [
+        "broad",
+        "general"
+       ]
       }
      ]
     }
@@ -454,50 +517,69 @@
     {
      "meaning_vi": "Sản lượng, hoa lợi (thửa ruộng); hiệu suất (máy... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "industry",
-      "farming"
+      "farming",
+      "industry"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The farm's yield doubled after the new irrigation system was installed.",
+       "blank_sentence": "The farm's ____ doubled after the new irrigation system was installed.",
        "answer": "yield",
-       "accepted_answers": []
+       "accepted_answers": [
+        "harvest",
+        "output"
+       ]
+      },
+      {
+       "sentence": "Engineers improved the yield of the machine by reducing waste.",
+       "blank_sentence": "Engineers improved the ____ of the machine by reducing waste.",
+       "answer": "yield",
+       "accepted_answers": [
+        "output"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Lợi nhuận, lợi tức.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
       "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The rental property gives a modest yield each year.",
+       "blank_sentence": "The rental property gives a modest ____ each year.",
        "answer": "yield",
-       "accepted_answers": []
+       "accepted_answers": [
+        "return"
+       ]
+      },
+      {
+       "sentence": "The fund's yield fell when interest rates dropped.",
+       "blank_sentence": "The fund's ____ fell when interest rates dropped.",
+       "answer": "yield",
+       "accepted_answers": [
+        "return"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Lợi suất",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "finance",
-      "money",
-      "business"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The ten-year bond yield rose to its highest level in months.",
+       "blank_sentence": "The ten-year bond ____ rose to its highest level in months.",
        "answer": "yield",
        "accepted_answers": []
       }
@@ -506,16 +588,14 @@
     {
      "meaning_vi": "Sự cong, sự oằn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "engineering",
-      "science",
-      "physics"
+      "engineering"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The bridge was closed after sensors detected yield in a main support.",
+       "blank_sentence": "The bridge was closed after sensors detected ____ in a main support.",
        "answer": "yield",
        "accepted_answers": []
       }
@@ -524,144 +604,191 @@
     {
      "meaning_vi": "Sản xuất, sản ra, mang lại.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "industry",
       "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "yield",
-       "accepted_answers": []
+       "sentence": "The new variety of rice yields more grain per hectare.",
+       "blank_sentence": "The new variety of rice ____ more grain per hectare.",
+       "answer": "yields",
+       "accepted_answers": [
+        "produces"
+       ]
+      },
+      {
+       "sentence": "The experiment yielded results that no one had expected.",
+       "blank_sentence": "The experiment ____ results that no one had expected.",
+       "answer": "yielded",
+       "accepted_answers": [
+        "produced"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sinh lợi.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "finance",
-      "money"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The savings account yields almost nothing after inflation.",
+       "blank_sentence": "The savings account ____ almost nothing after inflation.",
+       "answer": "yields",
+       "accepted_answers": [
+        "earns"
+       ]
+      },
+      {
+       "sentence": "These shares yield a small dividend every quarter.",
+       "blank_sentence": "These shares ____ a small dividend every quarter.",
        "answer": "yield",
-       "accepted_answers": []
+       "accepted_answers": [
+        "pay"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Chịu thua, chịu nhường.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "competition",
-      "personality",
-      "informal"
+      "competition"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "yield",
-       "accepted_answers": []
+       "sentence": "After three hours, the champion finally yielded to his younger rival.",
+       "blank_sentence": "After three hours, the champion finally ____ to his younger rival.",
+       "answer": "yielded",
+       "accepted_answers": [
+        "gave in"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Giao, chuyển giao.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "business",
-      "formal"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The tenant must yield the property to the owner at the end of the lease.",
+       "blank_sentence": "The tenant must ____ the property to the owner at the end of the lease.",
        "answer": "yield",
-       "accepted_answers": []
+       "accepted_answers": [
+        "hand over"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "; (tài chính) sinh lợi.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "finance",
-      "economy",
-      "business"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "These bonds yield interest twice a year.",
+       "blank_sentence": "These bonds ____ interest twice a year.",
        "answer": "yield",
-       "accepted_answers": []
+       "accepted_answers": [
+        "pay"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Đầu hàng, quy phục, hàng phục, khuất phục.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military",
       "competition"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The soldiers refused to yield even when their supplies ran out.",
+       "blank_sentence": "The soldiers refused to ____ even when their supplies ran out.",
        "answer": "yield",
-       "accepted_answers": []
+       "accepted_answers": [
+        "surrender"
+       ]
+      },
+      {
+       "sentence": "The city yielded after a long siege.",
+       "blank_sentence": "The city ____ after a long siege.",
+       "answer": "yielded",
+       "accepted_answers": [
+        "surrendered"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Chịu thua, chịu lép, nhường.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "competition",
-      "social",
-      "personality",
-      "informal"
+      "competition"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "yield",
-       "accepted_answers": []
+       "sentence": "In the end, the smaller team yielded to the stronger side.",
+       "blank_sentence": "In the end, the smaller team ____ to the stronger side.",
+       "answer": "yielded",
+       "accepted_answers": [
+        "gave in"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Cong, oằn.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "science",
+      "engineering",
       "construction",
-      "engineering"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Please remember yield.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The wooden shelf began to yield under the weight of the books.",
+       "blank_sentence": "The wooden shelf began to ____ under the weight of the books.",
        "answer": "yield",
-       "accepted_answers": []
+       "accepted_answers": [
+        "bend",
+        "give"
+       ]
+      },
+      {
+       "sentence": "In the test, the metal bar yielded before it broke.",
+       "blank_sentence": "In the test, the metal bar ____ before it broke.",
+       "answer": "yielded",
+       "accepted_answers": [
+        "bent"
+       ]
+      },
+      {
+       "sentence": "The bridge is designed to yield slightly during an earthquake.",
+       "blank_sentence": "The bridge is designed to ____ slightly during an earthquake.",
+       "answer": "yield",
+       "accepted_answers": [
+        "bend",
+        "flex"
+       ]
       }
      ]
     }
@@ -679,15 +806,21 @@
     {
      "meaning_vi": "Người kỳ cựu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "career"
+      "career",
+      "work"
      ],
      "examples": [
       {
-       "sentence": "veteran is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "She is a veteran of the software industry, with thirty years of experience.",
+       "blank_sentence": "She is a ____ of the software industry, with thirty years of experience.",
+       "answer": "veteran",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The team relies on a veteran who has handled every kind of crisis.",
+       "blank_sentence": "The team relies on a ____ who has handled every kind of crisis.",
        "answer": "veteran",
        "accepted_answers": []
       }
@@ -696,15 +829,14 @@
     {
      "meaning_vi": "Cựu binh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "social"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember veteran.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The veteran lost his hearing during his service overseas.",
+       "blank_sentence": "The ____ lost his hearing during his service overseas.",
        "answer": "veteran",
        "accepted_answers": []
       }
@@ -713,33 +845,41 @@
     {
      "meaning_vi": "Kỳ cựu.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
       "career",
-      "success"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "veteran is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The veteran teacher knew exactly how to calm the class.",
+       "blank_sentence": "The ____ teacher knew exactly how to calm the class.",
        "answer": "veteran",
-       "accepted_answers": []
+       "accepted_answers": [
+        "experienced"
+       ]
+      },
+      {
+       "sentence": "A veteran reporter covered the trial for the local paper.",
+       "blank_sentence": "A ____ reporter covered the trial for the local paper.",
+       "answer": "veteran",
+       "accepted_answers": [
+        "seasoned"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "(thuộc) cựu chiến binh.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "formal"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember veteran.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He attends a veteran memorial service every November.",
+       "blank_sentence": "He attends a ____ memorial service every November.",
        "answer": "veteran",
        "accepted_answers": []
       }
@@ -749,7 +889,7 @@
   },
   {
    "word": "warfare",
-   "pronunciation": "/ˈwɔr.ˌfɛr/",
+   "pronunciation": "ˈwɔr.ˌfɛr",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -758,18 +898,18 @@
     {
      "meaning_vi": "Chiến tranh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "history",
-      "politics"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember warfare.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The region suffered years of warfare before the peace deal.",
+       "blank_sentence": "The region suffered years of ____ before the peace deal.",
        "answer": "warfare",
-       "accepted_answers": []
+       "accepted_answers": [
+        "war"
+       ]
       }
      ]
     }
@@ -777,7 +917,7 @@
   },
   {
    "word": "widow",
-   "pronunciation": "/ˈwɪ.ˌdoʊ/",
+   "pronunciation": "ˈwɪ.ˌdoʊ",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -787,15 +927,21 @@
     {
      "meaning_vi": "Người đàn bà goá, quả phụ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "family",
       "relationships"
      ],
      "examples": [
       {
-       "sentence": "widow is useful at home.",
-       "blank_sentence": "____ is useful at home.",
+       "sentence": "The widow raised three children on her own after the accident.",
+       "blank_sentence": "The ____ raised three children on her own after the accident.",
+       "answer": "widow",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She became a widow at forty and never remarried.",
+       "blank_sentence": "She became a ____ at forty and never remarried.",
        "answer": "widow",
        "accepted_answers": []
       }
@@ -804,17 +950,22 @@
     {
      "meaning_vi": "Giết chồng, giết vợ (ai); làm cho goá (chồng, vợ); cướp mất chồng, cướp mất vợ (ai).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "family",
       "crime",
-      "marriage"
+      "family"
      ],
      "examples": [
       {
-       "sentence": "widow is useful at home.",
-       "blank_sentence": "____ is useful at home.",
-       "answer": "widow",
+       "sentence": "The war widowed her before she was thirty.",
+       "blank_sentence": "The war ____ her before she was thirty.",
+       "answer": "widowed",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He was widowed twice and raised his children alone.",
+       "blank_sentence": "He was ____ twice and raised his children alone.",
+       "answer": "widowed",
        "accepted_answers": []
       }
      ]
@@ -822,39 +973,29 @@
     {
      "meaning_vi": "Cướp mất (bạn...).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "relationships",
-      "friendship",
-      "informal",
-      "emotions"
+      "relationships"
      ],
      "examples": [
       {
-       "sentence": "widow affects family life.",
-       "blank_sentence": "____ affects family life.",
-       "answer": "widow",
-       "accepted_answers": []
+       "sentence": "War widowed her of her brother as well as her husband.",
+       "blank_sentence": "War ____ her of her brother as well as her husband.",
+       "answer": "widowed",
+       "accepted_answers": [
+        "deprived"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Là vợ goá của (ai).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "family",
-      "relationships",
-      "formal"
+      "family"
      ],
-     "examples": [
-      {
-       "sentence": "widow is useful at home.",
-       "blank_sentence": "____ is useful at home.",
-       "answer": "widow",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
@@ -869,17 +1010,21 @@
     {
      "meaning_vi": "Có thể sống được (thai nhi, cây cối... ).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
-      "science",
-      "plants",
-      "medicine"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps viable good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
+       "sentence": "The pregnancy was no longer viable, the doctor told them gently.",
+       "blank_sentence": "The pregnancy was no longer ____, the doctor told them gently.",
+       "answer": "viable",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "A baby born this early is usually not viable without intensive care.",
+       "blank_sentence": "A baby born this early is usually not ____ without intensive care.",
        "answer": "viable",
        "accepted_answers": []
       }
@@ -888,15 +1033,21 @@
     {
      "meaning_vi": "Có thể nảy mầm (hạt giống).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "plants",
-      "farming"
+      "farming",
+      "plants"
      ],
      "examples": [
       {
-       "sentence": "Please remember viable.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Only seeds kept dry and cool remain viable for the next planting season.",
+       "blank_sentence": "Only seeds kept dry and cool remain ____ for the next planting season.",
+       "answer": "viable",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The flood left very few viable seeds in the field.",
+       "blank_sentence": "The flood left very few ____ seeds in the field.",
        "answer": "viable",
        "accepted_answers": []
       }
@@ -905,33 +1056,48 @@
     {
      "meaning_vi": "Có thể thành tựu được (kế hoạch).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "management",
-      "work"
+      "management"
      ],
      "examples": [
       {
-       "sentence": "Please remember viable.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The board rejected the plan because it was not financially viable.",
+       "blank_sentence": "The board rejected the plan because it was not financially ____.",
        "answer": "viable",
-       "accepted_answers": []
+       "accepted_answers": [
+        "workable"
+       ]
+      },
+      {
+       "sentence": "We need a viable option that fits both the budget and the deadline.",
+       "blank_sentence": "We need a ____ option that fits both the budget and the deadline.",
+       "answer": "viable",
+       "accepted_answers": [
+        "workable"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Có thể tồn tại, có thể đứng vững được (chính phủ).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember viable.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The coalition struggled to form a viable government after the election.",
+       "blank_sentence": "The coalition struggled to form a ____ government after the election.",
+       "answer": "viable",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Without public support, the new administration was not politically viable.",
+       "blank_sentence": "Without public support, the new administration was not politically ____.",
        "answer": "viable",
        "accepted_answers": []
       }
@@ -951,17 +1117,14 @@
     {
      "meaning_vi": "Sự làm ấm, sự hâm, sự hơ, sự sưởi ấm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "home",
-      "daily life",
-      "health",
-      "environment"
+      "home"
      ],
      "examples": [
       {
-       "sentence": "Please remember warming.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The room needs some warming before the guests arrive.",
+       "blank_sentence": "The room needs some ____ before the guests arrive.",
        "answer": "warming",
        "accepted_answers": []
       }
@@ -970,34 +1133,31 @@
     {
      "meaning_vi": "Trận đòn, trận roi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "crime",
-      "informal",
-      "punishment"
+      "informal"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember warming.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "warming",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Làm cho ấm; ấm.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "home",
-      "weather",
-      "daily life"
+      "weather"
      ],
      "examples": [
       {
-       "sentence": "Please remember warming.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She wore a warming scarf on the cold morning walk.",
+       "blank_sentence": "She wore a ____ scarf on the cold morning walk.",
+       "answer": "warming",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The soup had a warming effect after a day in the rain.",
+       "blank_sentence": "The soup had a ____ effect after a day in the rain.",
        "answer": "warming",
        "accepted_answers": []
       }
@@ -1007,7 +1167,7 @@
   },
   {
    "word": "width",
-   "pronunciation": "/ˈwɪdθ/",
+   "pronunciation": "ˈwɪdθ",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -1016,15 +1176,14 @@
     {
      "meaning_vi": "Tính chất rộng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "design",
-      "general"
+      "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember width.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The width of the gap varies along the old stone wall.",
+       "blank_sentence": "The ____ of the gap varies along the old stone wall.",
        "answer": "width",
        "accepted_answers": []
       }
@@ -1033,16 +1192,21 @@
     {
      "meaning_vi": "Bề rộng, bề ngang.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "construction",
-      "design",
-      "general"
+      "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember width.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Measure the width of the window before buying curtains.",
+       "blank_sentence": "Measure the ____ of the window before buying curtains.",
+       "answer": "width",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The road narrows to half its width near the bridge.",
+       "blank_sentence": "The road narrows to half its ____ near the bridge.",
        "answer": "width",
        "accepted_answers": []
       }
@@ -1051,16 +1215,21 @@
     {
      "meaning_vi": "Khổ (vải).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "clothing",
-      "shopping",
-      "design"
+      "shopping"
      ],
      "examples": [
       {
-       "sentence": "Please remember width.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The fabric comes in three widths, from narrow to extra wide.",
+       "blank_sentence": "The fabric comes in three ____, from narrow to extra wide.",
+       "answer": "widths",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The tailor ordered a narrower width of wool for the lining.",
+       "blank_sentence": "The tailor ordered a narrower ____ of wool for the lining.",
        "answer": "width",
        "accepted_answers": []
       }
@@ -1069,15 +1238,14 @@
     {
      "meaning_vi": "Tính chất rộng rãi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember width.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The width of the hall made the small meeting feel empty.",
+       "blank_sentence": "The ____ of the hall made the small meeting feel empty.",
        "answer": "width",
        "accepted_answers": []
       }
@@ -1096,17 +1264,14 @@
     {
      "meaning_vi": "Rung, rung động.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "engineering",
-      "general",
-      "technology",
-      "science"
+      "engineering"
      ],
      "examples": [
       {
-       "sentence": "Please remember vibrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The vibrant hum of the engine could be felt through the floor.",
+       "blank_sentence": "The ____ hum of the engine could be felt through the floor.",
        "answer": "vibrant",
        "accepted_answers": []
       }
@@ -1115,54 +1280,34 @@
     {
      "meaning_vi": "Lúc lắc.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "daily life",
       "science",
-      "physics"
+      "daily life"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember vibrant.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "vibrant",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Rung, run run.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "feelings",
-      "health",
-      "science"
+      "science",
+      "daily life"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember vibrant.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "vibrant",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Kêu, ngân vang.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "music",
-      "communication",
-      "entertainment"
+      "music"
      ],
      "examples": [
       {
-       "sentence": "Please remember vibrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The vibrant notes of the bell echoed across the square.",
+       "blank_sentence": "The ____ notes of the bell echoed across the square.",
        "answer": "vibrant",
        "accepted_answers": []
       }
@@ -1171,18 +1316,19 @@
     {
      "meaning_vi": "Sôi nổi, mạnh mẽ, đầy khí lực.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "social",
-      "feelings"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember vibrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She is a vibrant speaker who holds the whole room.",
+       "blank_sentence": "She is a ____ speaker who holds the whole room.",
        "answer": "vibrant",
-       "accepted_answers": []
+       "accepted_answers": [
+        "lively",
+        "energetic"
+       ]
       }
      ]
     }
@@ -1190,7 +1336,7 @@
   },
   {
    "word": "warrant",
-   "pronunciation": "/ˈwɔr.ənt/",
+   "pronunciation": "ˈwɔr.ənt",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -1200,15 +1346,21 @@
     {
      "meaning_vi": "Sự cho phép; giấy phép.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember warrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The officer showed a warrant allowing the search of the house.",
+       "blank_sentence": "The officer showed a ____ allowing the search of the house.",
+       "answer": "warrant",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "No one may enter the building without a written warrant from the council.",
+       "blank_sentence": "No one may enter the building without a written ____ from the council.",
        "answer": "warrant",
        "accepted_answers": []
       }
@@ -1217,53 +1369,58 @@
     {
      "meaning_vi": "Lý do, lý do xác đáng (của việc làm, báo cáo... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "formal",
-      "law"
+      "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember warrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "There is no warrant for such a serious accusation.",
+       "blank_sentence": "There is no ____ for such a serious accusation.",
        "answer": "warrant",
-       "accepted_answers": []
+       "accepted_answers": [
+        "reason",
+        "justification"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự bảo đảm (cho việc gì).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "business",
-      "law",
-      "finance",
-      "formal"
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember warrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The deed is a warrant of the family's right to the land.",
+       "blank_sentence": "The deed is a ____ of the family's right to the land.",
        "answer": "warrant",
-       "accepted_answers": []
+       "accepted_answers": [
+        "guarantee"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Lệnh, trát.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
-      "crime",
-      "government"
+      "crime"
      ],
      "examples": [
       {
-       "sentence": "Please remember warrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A judge signed the warrant for his arrest that morning.",
+       "blank_sentence": "A judge signed the ____ for his arrest that morning.",
+       "answer": "warrant",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Police found the stolen goods while carrying out a search warrant.",
+       "blank_sentence": "Police found the stolen goods while carrying out a search ____.",
        "answer": "warrant",
        "accepted_answers": []
       }
@@ -1272,36 +1429,55 @@
     {
      "meaning_vi": "Giấy chứng nhận.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "government",
       "law",
+      "government",
       "business"
      ],
      "examples": [
       {
-       "sentence": "Studying warrant helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "The sheriff presented his warrant of appointment to the new deputies.",
+       "blank_sentence": "The sheriff presented his ____ of appointment to the new deputies.",
        "answer": "warrant",
        "accepted_answers": []
+      },
+      {
+       "sentence": "Every taxi in the city must display a current warrant of fitness.",
+       "blank_sentence": "Every taxi in the city must display a current ____ of fitness.",
+       "answer": "warrant",
+       "accepted_answers": [
+        "certificate"
+       ]
+      },
+      {
+       "sentence": "The bank kept the old share warrant in its records office.",
+       "blank_sentence": "The bank kept the old share ____ in its records office.",
+       "answer": "warrant",
+       "accepted_answers": [
+        "certificate"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Lệnh (trả tiền).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "money",
       "finance",
-      "law",
-      "business"
+      "money"
      ],
      "examples": [
       {
-       "sentence": "Managing warrant is important.",
-       "blank_sentence": "Managing ____ is important.",
+       "sentence": "The company sent a dividend warrant to every shareholder.",
+       "blank_sentence": "The company sent a dividend ____ to every shareholder.",
+       "answer": "warrant",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The treasurer signed a warrant to pay the supplier.",
+       "blank_sentence": "The treasurer signed a ____ to pay the supplier.",
        "answer": "warrant",
        "accepted_answers": []
       }
@@ -1310,15 +1486,14 @@
     {
      "meaning_vi": "Bằng phong chuẩn uý.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "history"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember warrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He was promoted to warrant officer after ten years of service.",
+       "blank_sentence": "He was promoted to ____ officer after ten years of service.",
        "answer": "warrant",
        "accepted_answers": []
       }
@@ -1327,53 +1502,72 @@
     {
      "meaning_vi": "Biện hộ cho.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "communication",
-      "formal"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember warrant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Nothing can warrant such rude behaviour in a meeting.",
+       "blank_sentence": "Nothing can ____ such rude behaviour in a meeting.",
        "answer": "warrant",
-       "accepted_answers": []
+       "accepted_answers": [
+        "justify"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Đảm bảo, chứng thực.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "formal",
-      "law"
+      "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember warrant.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "warrant",
-       "accepted_answers": []
+       "sentence": "The seller warrants that the roof was replaced last year.",
+       "blank_sentence": "The seller ____ that the roof was replaced last year.",
+       "answer": "warrants",
+       "accepted_answers": [
+        "guarantees"
+       ]
+      },
+      {
+       "sentence": "The manufacturer warrants the motor for five years.",
+       "blank_sentence": "The manufacturer ____ the motor for five years.",
+       "answer": "warrants",
+       "accepted_answers": [
+        "guarantees"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Cho quyền.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
       "government"
      ],
      "examples": [
       {
-       "sentence": "Please remember warrant.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "warrant",
-       "accepted_answers": []
+       "sentence": "The law warrants the officer to enter the building without notice.",
+       "blank_sentence": "The law ____ the officer to enter the building without notice.",
+       "answer": "warrants",
+       "accepted_answers": [
+        "authorizes"
+       ]
+      },
+      {
+       "sentence": "Nothing in the contract warrants you to change the price later.",
+       "blank_sentence": "Nothing in the contract ____ you to change the price later.",
+       "answer": "warrants",
+       "accepted_answers": [
+        "allows"
+       ]
       }
      ]
     }
@@ -1381,8 +1575,8 @@
   },
   {
    "word": "willingness",
-   "pronunciation": "/ˈwɪ.lɪŋ.nəs/",
-   "cefr": null,
+   "pronunciation": "ˈwɪ.lɪŋ.nəs",
+   "cefr": "C1",
    "part_of_speech": [
     "N"
    ],
@@ -1390,16 +1584,14 @@
     {
      "meaning_vi": "Sự bằng lòng, sự vui lòng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "social",
-      "emotions"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember willingness.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Her willingness to help surprised everyone in the office.",
+       "blank_sentence": "Her ____ to help surprised everyone in the office.",
        "answer": "willingness",
        "accepted_answers": []
       }
@@ -1408,34 +1600,32 @@
     {
      "meaning_vi": "Sự sẵn sàng, sự sốt sắng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "feelings",
-      "teamwork"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "willingness is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The manager praised his willingness to learn new skills.",
+       "blank_sentence": "The manager praised his ____ to learn new skills.",
        "answer": "willingness",
-       "accepted_answers": []
+       "accepted_answers": [
+        "eagerness"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự tự nguyện.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "general",
-      "personality"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through willingness.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "The project depends on the willingness of local volunteers.",
+       "blank_sentence": "The project depends on the ____ of local volunteers.",
        "answer": "willingness",
        "accepted_answers": []
       }
@@ -1444,18 +1634,27 @@
     {
      "meaning_vi": "Thiện ý.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "social",
-      "feelings",
-      "business"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through willingness.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "They met with warmth and a genuine willingness to listen.",
+       "blank_sentence": "They met with warmth and a genuine ____ to listen.",
        "answer": "willingness",
-       "accepted_answers": []
+       "accepted_answers": [
+        "readiness"
+       ]
+      },
+      {
+       "sentence": "There was a willingness on both sides to end the dispute.",
+       "blank_sentence": "There was a ____ on both sides to end the dispute.",
+       "answer": "willingness",
+       "accepted_answers": [
+        "readiness"
+       ]
       }
      ]
     }
