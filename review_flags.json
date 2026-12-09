@@ -27,7 +27,819 @@
    "word": "widow",
    "meaning_vi": "Là vợ goá của (ai).",
    "reason": "Vietnamese gloss 'là vợ goá của (ai)' has no matching transitive English verb use; 'widow' as a verb means 'make someone a widow', needs a human decision"
+  },
+  {
+   "batch": 41,
+   "key": "accent|3",
+   "word": "accent",
+   "meaning_vi": "Lời nói, lời lẽ.",
+   "reason": "archaic sense 'lời nói, lời lẽ' (manner of speech / words); modern English 'accent' never means 'words' or 'way of speaking' in this general sense, so a natural sentence would be wrong"
+  },
+  {
+   "batch": 41,
+   "key": "accessible|1",
+   "word": "accessible",
+   "meaning_vi": "Dễ bị ảnh hưởng.",
+   "reason": "gloss 'dễ bị ảnh hưởng' (susceptible to influence) only survives in the archaic construction 'accessible to flattery'; modern English uses 'susceptible' or 'open to', so any natural sentence would need a different word"
+  },
+  {
+   "batch": 41,
+   "key": "accomplish|2",
+   "word": "accomplish",
+   "meaning_vi": "Làm (ai) hoàn hảo, làm (ai) đạt tới sự hoàn mỹ (về nhạc, hoạ, nữ công... ).",
+   "reason": "archaic 'to accomplish someone' (= to make them perfect or highly skilled) survives only in the adjective 'accomplished'; the verb is never used this way in modern English"
+  },
+  {
+   "batch": 41,
+   "key": "accountable|1",
+   "word": "accountable",
+   "meaning_vi": "Có thể nói rõ được, có thể giải thích được.",
+   "reason": "gloss 'có thể nói rõ được, có thể giải thích được' (explicable) is not a sense of 'accountable' in English; the word only means 'responsible/answerable', so a matching natural sentence would be false"
+  },
+  {
+   "batch": 41,
+   "key": "adaptation|0",
+   "word": "adaptation",
+   "meaning_vi": "Sự tra vào, sự lắp vào.",
+   "reason": "rare engineering sense 'sự tra vào, sự lắp vào' (fitting one part into another) is not expressed by 'adaptation' in modern English; the noun now means a modified version or the process of adjusting, covered by senses 1-3"
+  },
+  {
+   "batch": 41,
+   "key": "adjustment|1",
+   "word": "adjustment",
+   "meaning_vi": "Sự hoà giải, sự dàn xếp (mối bất hoà, cuộc phân tranh... ).",
+   "reason": "archaic legal sense 'sự hoà giải, sự dàn xếp' (settlement of a quarrel); modern English uses 'settlement' or 'resolution', so 'adjustment' here would read as a technical change (sense 0)"
+  },
+  {
+   "batch": 41,
+   "key": "adjust|3",
+   "word": "adjust",
+   "meaning_vi": "Hoà giải, dàn xếp (mối bất hoà, cuộc phân tranh... ).",
+   "reason": "archaic legal sense 'hoà giải, dàn xếp mối bất hoà' (to settle a quarrel); modern English says 'settle' or 'resolve' a dispute, not 'adjust' it"
+  },
+  {
+   "batch": 41,
+   "key": "allegation|0",
+   "word": "allegation",
+   "meaning_vi": "Sự viện lý, sự viện lẽ.",
+   "reason": "duplicate of allegation|1: both glosses ('sự viện lý, sự viện lẽ' and 'lý để vin vào, cớ để vin vào') describe the same single modern sense of 'allegation' (an unproven claim), so no sentence can distinguish them"
+  },
+  {
+   "batch": 41,
+   "key": "allege|1",
+   "word": "allege",
+   "meaning_vi": "Viện lý, dẫn chứng, viện ra, vin vào; đưa ra luận điệu rằng.",
+   "reason": "duplicate of allege|0: 'viện lý, dẫn chứng, vin vào' is not a separate sense in modern English - 'allege' only means to state something as true without proof, so no distinguishable natural sentence exists"
+  },
+  {
+   "batch": 41,
+   "key": "alliance|2",
+   "word": "alliance",
+   "meaning_vi": "Quan hệ họ hàng; sự cùng chung một tính chất, sự cùng chung những đức tính.",
+   "reason": "gloss mixes 'quan hệ họ hàng' (kinship) and 'shared qualities'; English 'alliance' has no family or character sense separate from alliance|0 and alliance|1, so no distinguishable sentence is possible"
+  },
+  {
+   "batch": 41,
+   "key": "allowance|1",
+   "word": "allowance",
+   "meaning_vi": "Sự thừa nhận, sự công nhận, sự thú nhận.",
+   "reason": "'sự thừa nhận, sự công nhận, sự thú nhận' (acknowledgement/admission) is an archaic legal use of 'allowance' that no modern speaker would produce; English says 'acknowledgement' or 'admission'"
+  },
+  {
+   "batch": 41,
+   "key": "allowance|7",
+   "word": "allowance",
+   "meaning_vi": "Chia phần ăn cho.",
+   "reason": "the verb 'to allowance' (chia phần ăn cho) does not exist in modern English; speakers say 'to give someone a ration/portion', so no natural sentence is possible"
+  },
+  {
+   "batch": 41,
+   "key": "allowance|8",
+   "word": "allowance",
+   "meaning_vi": "Cấp một số tiền cho (ai), trợ cấp.",
+   "reason": "the verb 'to allowance' (cấp tiền cho ai) is archaic dictionary-only; modern English says 'to give someone an allowance', so the verb form cannot be illustrated naturally"
+  },
+  {
+   "batch": 41,
+   "key": "altogether|3",
+   "word": "altogether",
+   "meaning_vi": "Toàn thể, toàn bộ.",
+   "reason": "'toàn thể, toàn bộ' as a noun does not exist in modern English; 'altogether' is an adverb, and the only noun use is the informal idiom 'in the altogether' (= naked)"
+  },
+  {
+   "batch": 41,
+   "key": "altogether|5",
+   "word": "altogether",
+   "meaning_vi": "Người trần truồng.",
+   "reason": "duplicate of altogether|4: both glosses describe the same fixed idiom 'in the altogether' (= naked), which cannot be split into 'nude model' and 'naked person'"
+  },
+  {
+   "batch": 41,
+   "key": "amendment|4",
+   "word": "amendment",
+   "meaning_vi": "Sự bình phục, sự hồi phục sức khỏe.",
+   "reason": "archaic medical sense 'sự bình phục, sự hồi phục sức khỏe' (recovery of health) is no longer used for 'amendment' in English; speakers say 'recovery'"
+  },
+  {
+   "batch": 41,
+   "key": "amend|4",
+   "word": "amend",
+   "meaning_vi": "Bình phục, hồi phục sức khoẻ.",
+   "reason": "archaic medical sense 'bình phục, hồi phục sức khoẻ' (to recover one's health) has no modern English use; speakers say 'recover' or 'recuperate'"
+  },
+  {
+   "batch": 41,
+   "key": "animation|4",
+   "word": "animation",
+   "meaning_vi": "Sự cỗ vũ.",
+   "reason": "gloss 'sự cỗ vũ' (cheering someone on) is not a modern English sense of 'animation'; sport usage means liveliness of the crowd, which is already covered by sense 2"
+  },
+  {
+   "batch": 41,
+   "key": "anticipate|4",
+   "word": "anticipate",
+   "meaning_vi": "Thảo luận trước, xem xét trước.",
+   "reason": "archaic formal sense 'thảo luận trước' (discuss a matter beforehand) no longer occurs in modern English; the verb now means expect or act in advance, which the other senses cover"
+  },
+  {
+   "batch": 41,
+   "key": "apparel|2",
+   "word": "apparel",
+   "meaning_vi": "Đồ trang sức, đồ trang điểm.",
+   "reason": "archaic sense 'đồ trang sức, đồ trang điểm' (jewellery and cosmetics); modern 'apparel' only means clothing, so a sentence would be indistinguishable from sense 1"
+  },
+  {
+   "batch": 41,
+   "key": "apparel|4",
+   "word": "apparel",
+   "meaning_vi": "Trang điểm (cho ai).",
+   "reason": "archaic verb sense 'trang điểm cho ai' (to adorn someone with cosmetics); the verb 'apparel' is only literary today and never means applying make-up"
+  },
+  {
+   "batch": 42,
+   "key": "adverse|0",
+   "word": "adverse",
+   "meaning_vi": "Đối địch, thù địch, nghịch lại, chống đối.",
+   "reason": "'đối địch, thù địch' (hostile, antagonistic) is archaic for 'adverse'; modern English uses 'adverse' only for unfavourable/harmful (adverse|1), so no natural sentence can isolate this sense"
+  },
+  {
+   "batch": 42,
+   "key": "adverse|3",
+   "word": "adverse",
+   "meaning_vi": "Bên kia, đối diện.",
+   "reason": "'bên kia, đối diện' (on the opposite side, used of a riverbank or slope) is obsolete in English; no natural modern usage of 'adverse' with this meaning"
+  },
+  {
+   "batch": 42,
+   "key": "affection|0",
+   "word": "affection",
+   "meaning_vi": "Sự làm ảnh hưởng đến, sự làm tác động đến.",
+   "reason": "'sự làm ảnh hưởng đến' (the act of affecting something) is an obsolete scientific meaning of 'affection'; no natural modern English sentence uses it"
+  },
+  {
+   "batch": 42,
+   "key": "affection|4",
+   "word": "affection",
+   "meaning_vi": "Khuynh hướng, thiện ý về.",
+   "reason": "gloss 'khuynh hướng, thiện ý về' is the same fondness already covered by affection|2; 'affection for/towards' cannot express a separate sense"
+  },
+  {
+   "batch": 42,
+   "key": "affection|5",
+   "word": "affection",
+   "meaning_vi": "Tính chất, thuộc tính.",
+   "reason": "'tính chất, thuộc tính' (property, quality) is an obsolete philosophical sense of 'affection'; no modern usage"
+  },
+  {
+   "batch": 42,
+   "key": "affection|6",
+   "word": "affection",
+   "meaning_vi": "Trạng thái cơ thể (do bị một cái gì tác động vào...).",
+   "reason": "'trạng thái cơ thể do bị tác động' is obsolete medical wording that duplicates affection|3 'bệnh tật'; no distinct natural sentence"
+  },
+  {
+   "batch": 42,
+   "key": "affection|7",
+   "word": "affection",
+   "meaning_vi": "Lối sống.",
+   "reason": "'lối sống' (way of life) is not a recorded modern English sense of 'affection'; impossible to illustrate naturally"
+  },
+  {
+   "batch": 42,
+   "key": "arbitrary|2",
+   "word": "arbitrary",
+   "meaning_vi": "Không bị bó buộc.",
+   "reason": "'không bị bó buộc' (unrestrained/unbound) is not a distinct modern English sense of 'arbitrary'; it is indistinguishable from arbitrary|0 'despotic' and arbitrary|1 'at one's own whim'"
+  },
+  {
+   "batch": 42,
+   "key": "arbitrary|5",
+   "word": "arbitrary",
+   "meaning_vi": "Tuỳ ý.",
+   "reason": "gloss 'tuỳ ý' is identical to arbitrary|1 'tuỳ ý, tự ý'; no separate sense or usage to illustrate"
+  },
+  {
+   "batch": 42,
+   "key": "asset|0",
+   "word": "asset",
+   "meaning_vi": "tích sản",
+   "reason": "gloss 'tích sản' (accumulated property) is the same concept as asset|3 'của cải, tài sản'; no distinct English usage to illustrate"
+  },
+  {
+   "batch": 42,
+   "key": "assumption|2",
+   "word": "assumption",
+   "meaning_vi": "Sự làm ra vẻ, sự giả bộ.",
+   "reason": "archaic 'assumption' = pretence or affectation; modern English uses 'pretence' and the sense is no longer understood"
+  },
+  {
+   "batch": 42,
+   "key": "assumption|5",
+   "word": "assumption",
+   "meaning_vi": "Tính kiêu căng, tính kiêu ngạo, tính ngạo mạn.",
+   "reason": "archaic 'assumption' = arrogance or haughtiness; in modern English the word is read only as a belief taken for granted"
+  },
+  {
+   "batch": 42,
+   "key": "assurance|3",
+   "word": "assurance",
+   "meaning_vi": "Sự trơ tráo, sự vô liêm sỉ.",
+   "reason": "dated 'assurance' = impudence or effrontery; modern readers take it as confidence, so the sense cannot be shown unambiguously"
+  },
+  {
+   "batch": 42,
+   "key": "attribute|2",
+   "word": "attribute",
+   "meaning_vi": "Thuộc ngữ.",
+   "reason": "gloss 'thuộc ngữ' is a grammar label English does not express with the noun 'attribute' (English says attributive adjective); no natural learner sentence exists"
+  },
+  {
+   "batch": 42,
+   "key": "bias|6",
+   "word": "bias",
+   "meaning_vi": "Chéo theo đường chéo.",
+   "reason": "adverbial gloss 'chéo theo đường chéo' duplicates bias|5 'xiên, nghiêng'; the adverbial use is obsolete in modern English"
+  },
+  {
+   "batch": 42,
+   "key": "bid|2",
+   "word": "bid",
+   "meaning_vi": "Sự mời.",
+   "reason": "archaic noun use 'bid' = an invitation; modern English only uses the noun for auction offers, tenders, attempts and card calls"
+  },
+  {
+   "batch": 42,
+   "key": "bid|7",
+   "word": "bid",
+   "meaning_vi": "Công bố.",
+   "reason": "archaic 'bid' = to announce or proclaim; no natural modern usage (modern 'bid' covers offers, tenders, attempts and card calls)"
+  },
+  {
+   "batch": 42,
+   "key": "bind|10",
+   "word": "bind",
+   "meaning_vi": "Bire.",
+   "reason": "gloss 'bire' is not a recognisable English word or sense of 'bind'; the food/drink sense cannot be illustrated"
+  },
+  {
+   "batch": 42,
+   "key": "bind|3",
+   "word": "bind",
+   "meaning_vi": "Chấp nhận, thừa nhận (một giao kèo, giá cả mua bán... ).",
+   "reason": "archaic 'bind a bargain' = to clinch an agreement; modern English says close or confirm a deal, so no natural example exists"
+  },
+  {
+   "batch": 42,
+   "key": "blanket|8",
+   "word": "blanket",
+   "meaning_vi": "Phạt tung chăn (trừng phạt bằng cách cho vào chăn rồi tung lên tung xuống).",
+   "reason": "historical punishment 'to blanket' someone (tossing them in a blanket); not used in modern English and would be read as 'to cover with a blanket'"
+  },
+  {
+   "batch": 42,
+   "key": "boast|1",
+   "word": "boast",
+   "meaning_vi": "Sự khoe khoang.",
+   "reason": "the noun 'boast' is not used for the act of boasting in modern English (only 'a boast that...' or 'the boast of the town'); this gloss duplicates the other noun senses"
+  },
+  {
+   "batch": 42,
+   "key": "boast|3",
+   "word": "boast",
+   "meaning_vi": "Khoe khoang, khoác lác.",
+   "reason": "gloss 'khoe khoang, khoác lác' is the verb sense recorded under noun pos; there is no separate nominal sense to illustrate"
+  },
+  {
+   "batch": 42,
+   "key": "boast|4",
+   "word": "boast",
+   "meaning_vi": "Tự kiêu, lấy làm kiêu hãnh (về cái gì).",
+   "reason": "gloss 'tự kiêu, lấy làm kiêu hãnh' is the verb sense recorded under noun pos; no distinct nominal sense exists"
+  },
+  {
+   "batch": 44,
+   "key": "carbon|3",
+   "word": "carbon",
+   "meaning_vi": "Kim cương đen (để khoan đá).",
+   "reason": "gloss 'kim cương đen' (carbonado) is never called plain 'carbon' in modern English; in drilling 'carbon' always means the element, so no distinguishing sentence exists"
+  },
+  {
+   "batch": 44,
+   "key": "carriage|4",
+   "word": "carriage",
+   "meaning_vi": "Sườn xe (gồm khung và bánh.",
+   "reason": "gloss 'sườn xe (khung và bánh)' has no modern English sense 'carriage'; the frame of a vehicle is the 'chassis' or 'undercarriage'"
+  },
+  {
+   "batch": 44,
+   "key": "carriage|8",
+   "word": "carriage",
+   "meaning_vi": "Sự điều khiển, sự quản lý; sự thi hành, sự thực hiện (một công việc... ).",
+   "reason": "archaic 'carriage' = conduct/management of affairs (e.g. 'the carriage of business'); no natural modern English sentence uses it"
+  },
+  {
+   "batch": 44,
+   "key": "carve|3",
+   "word": "carve",
+   "meaning_vi": "Cắt (vải... ) thành (hình cái gì); trang trí (vải... ) bằng hình cắt khoét.",
+   "reason": "gloss about cutting fabric into shapes / decorating fabric is not an English sense of 'carve'; fabric work is 'cut out' or 'appliqué'"
+  },
+  {
+   "batch": 44,
+   "key": "casino|0",
+   "word": "casino",
+   "meaning_vi": "Câu lạc bộ, nhà chơi.",
+   "reason": "gloss 'câu lạc bộ, nhà chơi' is the same concept as sense 1 'sòng bạc'; English 'casino' has no separate club/playhouse sense"
+  },
+  {
+   "batch": 44,
+   "key": "casual|5",
+   "word": "casual",
+   "meaning_vi": "Người nghèo túng thường phải nhận tiền cứu tế ((cũng) casual poor).",
+   "reason": "archaic British poor-law term 'casual poor' (poor people on relief); no modern English usage"
+  },
+  {
+   "batch": 44,
+   "key": "cattle|1",
+   "word": "cattle",
+   "meaning_vi": "Ngựa.",
+   "reason": "archaic sense of 'cattle' meaning horses; modern 'cattle' only means cows/bulls"
+  },
+  {
+   "batch": 44,
+   "key": "cattle|2",
+   "word": "cattle",
+   "meaning_vi": "Những kẻ đáng khinh, những kẻ thô lỗ, vũ phu.",
+   "reason": "the contemptuous use of 'cattle' for people is archaic/dialectal and cannot be written as natural modern English"
+  },
+  {
+   "batch": 44,
+   "key": "caution|3",
+   "word": "caution",
+   "meaning_vi": "Người xấu như quỷ.",
+   "reason": "gloss 'người xấu như quỷ' is not a meaning of English 'caution'; looks like a mistranslation"
+  },
+  {
+   "batch": 44,
+   "key": "cave|2",
+   "word": "cave",
+   "meaning_vi": "Sự chia rẽ, sự phân liệt (trong một đảng); nhóm ly khai.",
+   "reason": "the political 'cave' (party split / splinter group) is obscure jargon with no natural modern English usage"
+  },
+  {
+   "batch": 44,
+   "key": "cave|3",
+   "word": "cave",
+   "meaning_vi": "Hố tro, máng tro, hộp tro (ở xe lửa...).",
+   "reason": "English has no sense 'cave' = ashpit/ash box; the railway part is an 'ashpan'"
+  },
+  {
+   "batch": 44,
+   "key": "cave|6",
+   "word": "cave",
+   "meaning_vi": "Tổ chức nhom người ly khai (vì một vấn đề bất đồng).",
+   "reason": "no English verb 'cave' meaning to form a splinter group; the gloss describes an obscure political usage"
+  },
+  {
+   "batch": 44,
+   "key": "cave|7",
+   "word": "cave",
+   "meaning_vi": "Đào thành hang, xoi thành hang.",
+   "reason": "transitive 'cave' = to hollow out rock is archaic; modern English uses 'hollow out' or 'dig'"
+  },
+  {
+   "batch": 44,
+   "key": "cave|8",
+   "word": "cave",
+   "meaning_vi": "Chú ý! (thầy giáo đến kia...).",
+   "reason": "'Cave!' as a warning shout is Latin school slang, not usable in modern English"
+  },
+  {
+   "batch": 44,
+   "key": "certificate|3",
+   "word": "certificate",
+   "meaning_vi": "Cấp văn bằng.",
+   "reason": "duplicate of sense 2 (verb 'certificate'): English has no separate 'award a diploma' verb sense, so no distinct sentence exists"
+  },
+  {
+   "batch": 44,
+   "key": "chamber|1",
+   "word": "chamber",
+   "meaning_vi": "Nhà có sẵn đồ đạc cho đàn ông chưa vợ.",
+   "reason": "archaic 'chamber' = furnished lodging for an unmarried man; no modern English usage"
+  },
+  {
+   "batch": 44,
+   "key": "chamber|4",
+   "word": "chamber",
+   "meaning_vi": "Bỏ vào phòng, nhốt vào phòng.",
+   "reason": "rare transitive verb 'chamber' (to shut someone in a room); no natural modern English usage"
+  },
+  {
+   "batch": 44,
+   "key": "charm|2",
+   "word": "charm",
+   "meaning_vi": "Nhan sắc, sắc đẹp, duyên.",
+   "reason": "gloss 'nhan sắc, sắc đẹp, duyên' cannot be separated from sense 3 'sức hấp dẫn'; 'charm' is not used to mean physical beauty in modern English"
+  },
+  {
+   "batch": 44,
+   "key": "chase|10",
+   "word": "chase",
+   "meaning_vi": "Gắn, đính.",
+   "reason": "no natural modern sense 'chase' = to attach or fasten; looks like a dictionary ghost sense"
+  },
+  {
+   "batch": 44,
+   "key": "chase|2",
+   "word": "chase",
+   "meaning_vi": "Khu vực săn bắn ((cũng) chace).",
+   "reason": "archaic 'chase' = private hunting ground; no natural modern English usage"
+  },
+  {
+   "batch": 44,
+   "key": "chase|3",
+   "word": "chase",
+   "meaning_vi": "Thú bị săn đuổi; tàu bị đuổi bắt.",
+   "reason": "archaic 'chase' = the animal being hunted; modern English says 'quarry' or 'prey'"
+  },
+  {
+   "batch": 44,
+   "key": "chase|4",
+   "word": "chase",
+   "meaning_vi": "Khuôn.",
+   "reason": "obscure technical 'chase' = a frame or groove (printing/metalwork); no natural modern usage"
+  },
+  {
+   "batch": 44,
+   "key": "chase|6",
+   "word": "chase",
+   "meaning_vi": "Phần đầu đại bác (bao gồm nòng súng).",
+   "reason": "obsolete artillery sense 'chase' = the front part of a cannon; not used in modern English"
+  },
+  {
+   "batch": 44,
+   "key": "cheer|10",
+   "word": "cheer",
+   "meaning_vi": "Hoan hô, vỗ tay hoan hô.",
+   "reason": "duplicate of cheer|7 (to shout in praise); the glosses 'hoan hô, tung hô' and 'hoan hô, vỗ tay hoan hô' describe the same modern sense"
+  },
+  {
+   "batch": 44,
+   "key": "cheer|4",
+   "word": "cheer",
+   "meaning_vi": "Khí sắc; thể trạng.",
+   "reason": "archaic 'cheer' = state of mind or body ('of good cheer'); no distinct modern English sense separate from cheer|0"
+  },
+  {
+   "batch": 44,
+   "key": "cheer|8",
+   "word": "cheer",
+   "meaning_vi": "Vui, mừng, khoái, thích.",
+   "reason": "archaic intransitive 'cheer' = to rejoice; modern English uses 'rejoice' or 'be glad', no natural sentence with this verb form"
+  },
+  {
+   "batch": 44,
+   "key": "choir|4",
+   "word": "choir",
+   "meaning_vi": "Hợp xướng, đồng ca.",
+   "reason": "the verb 'choir' (= sing in a choir) is obsolete; modern English says 'sing in a choir'"
+  },
+  {
+   "batch": 44,
+   "key": "chop|0",
+   "word": "chop",
+   "meaning_vi": "Chap.",
+   "reason": "the Vietnamese gloss 'chap' is a smacking sound; English 'chop' has no such sound sense"
+  },
+  {
+   "batch": 44,
+   "key": "chop|1",
+   "word": "chop",
+   "meaning_vi": "Vật bổ ra, miếng chặt ra.",
+   "reason": "no modern English noun 'chop' meaning a chopped-off piece; speakers say 'chunk' or 'piece'"
+  },
+  {
+   "batch": 44,
+   "key": "chop|10",
+   "word": "chop",
+   "meaning_vi": "Bổ, chặt.",
+   "reason": "duplicate of chop|7 (to cut with an axe or knife); glosses 'chặt, đốn, bổ, chẻ' and 'bổ, chặt' are the same sense"
+  },
+  {
+   "batch": 44,
+   "key": "chop|11",
+   "word": "chop",
+   "meaning_vi": "Gió trở thình lình.",
+   "reason": "no English noun 'chop' means a sudden change of wind"
+  },
+  {
+   "batch": 44,
+   "key": "chop|12",
+   "word": "chop",
+   "meaning_vi": "Sóng vỗ bập bềnh.",
+   "reason": "duplicate of chop|6 (short rough waves); 'sóng vỗ bập bềnh' describes the same water surface"
+  },
+  {
+   "batch": 44,
+   "key": "chop|13",
+   "word": "chop",
+   "meaning_vi": "Phay.",
+   "reason": "no English noun 'chop' means a milling cutter or punch; the gloss 'phay' has no matching English sense"
+  },
+  {
+   "batch": 44,
+   "key": "chop|15",
+   "word": "chop",
+   "meaning_vi": "Đổi chiều thình lình, trở thình lình (gió).",
+   "reason": "no modern English verb 'chop' means to veer suddenly (of wind)"
+  },
+  {
+   "batch": 44,
+   "key": "chop|16",
+   "word": "chop",
+   "meaning_vi": "Vỗ bập bềnh (sóng biển).",
+   "reason": "no modern English verb 'chop' means to slap against waves"
+  },
+  {
+   "batch": 44,
+   "key": "chop|18",
+   "word": "chop",
+   "meaning_vi": "Anh-Ân, (thông tục) of the first chop hạng nhất.",
+   "reason": "archaic Anglo-Indian 'of the first chop' (= first rate) is obsolete; no natural modern sentence"
+  },
+  {
+   "batch": 44,
+   "key": "chop|5",
+   "word": "chop",
+   "meaning_vi": "Rơm băm nhỏ.",
+   "reason": "no English noun 'chop' means chopped straw; the farm term is 'chaff' or 'chopped straw'"
+  },
+  {
+   "batch": 44,
+   "key": "chop|8",
+   "word": "chop",
+   "meaning_vi": "Nói đứt đoạn, nói nhát gừng.",
+   "reason": "no English verb 'chop' means to speak in broken phrases; the Vietnamese gloss describes a figurative use not found in English"
+  },
+  {
+   "batch": 44,
+   "key": "circulation|4",
+   "word": "circulation",
+   "meaning_vi": "Tiền, đồng tiền.",
+   "reason": "gloss 'tiền, đồng tiền' is not a separate English sense of 'circulation'; it duplicates the money-in-circulation sense (circulation|2), so no distinct natural sentence is possible"
+  },
+  {
+   "batch": 44,
+   "key": "clip|10",
+   "word": "clip",
+   "meaning_vi": "Đấm mạnh, đánh, nện.",
+   "reason": "gloss 'đấm mạnh, nện' duplicates the informal 'hit' sense already covered by clip|4 and is not current usage"
+  },
+  {
+   "batch": 44,
+   "key": "clip|12",
+   "word": "clip",
+   "meaning_vi": "Đứa bé láo xược, ranh con hỗn xược.",
+   "reason": "obsolete slang 'a rude little child'; no current English sense of 'clip' means a person"
+  },
+  {
+   "batch": 44,
+   "key": "clip|13",
+   "word": "clip",
+   "meaning_vi": "Đi nhanh; chạy.",
+   "reason": "dialectal/obsolete verb 'to go quickly'; modern English does not use 'clip' for running or travelling fast"
+  },
+  {
+   "batch": 44,
+   "key": "clip|3",
+   "word": "clip",
+   "meaning_vi": "Mớ lông (cừu... ) xén ra.",
+   "reason": "gloss 'mớ lông cừu xén ra' is a noun (a clip of wool) but the entry's pos is V, and no natural verb usage with that meaning exists"
+  },
+  {
+   "batch": 44,
+   "key": "clip|9",
+   "word": "clip",
+   "meaning_vi": "Nuốt, bỏ bớt, đọc không rõ.",
+   "reason": "archaic sense 'to swallow sounds / read indistinctly'; modern English expresses this with 'mumble' or 'slur', not 'clip'"
+  },
+  {
+   "batch": 44,
+   "key": "closure|3",
+   "word": "closure",
+   "meaning_vi": "Kết thúc (cuộc thảo luận) bằng cách cho biểu quyết.",
+   "reason": "'closure' has no verb use in English; the parliamentary action is the noun 'closure' or the verb 'to cloture', so the pos V label cannot be illustrated"
+  },
+  {
+   "batch": 44,
+   "key": "cocktail|3",
+   "word": "cocktail",
+   "meaning_vi": "Ngựa đua bị cắt cộc đuôi.",
+   "reason": "obsolete racing term for a horse with a docked tail; the sense is not used in modern English outside old dictionaries"
+  },
+  {
+   "batch": 44,
+   "key": "cocktail|4",
+   "word": "cocktail",
+   "meaning_vi": "Kẻ mới phất; kẻ ngu dốt mà giữ địa vị cao.",
+   "reason": "obsolete informal slang for a newly rich or foolish person in high office; no current English usage"
+  },
+  {
+   "batch": 44,
+   "key": "commander|1",
+   "word": "commander",
+   "meaning_vi": "Cái vồ lớn.",
+   "reason": "obsolete shipbuilding term for a large wooden mallet; 'commander' has no current tool sense in English"
+  },
+  {
+   "batch": 44,
+   "key": "commence|1",
+   "word": "commence",
+   "meaning_vi": "Trúng tuyển, đỗ.",
+   "reason": "no English sense of 'commence' means to pass an exam or be admitted; the gloss looks like a dictionary error for 'commencement', so no natural sentence exists"
+  },
+  {
+   "batch": 45,
+   "key": "commerce|1",
+   "word": "commerce",
+   "meaning_vi": "Sự quan hệ, sự giao thiệp.",
+   "reason": "dated literary 'commerce' = social dealings/intercourse; not natural in modern English (normal word is 'interaction')"
+  },
+  {
+   "batch": 45,
+   "key": "commerce|2",
+   "word": "commerce",
+   "meaning_vi": "Sự giao cấu, sự ăn nằm với nhau.",
+   "reason": "archaic euphemism 'commerce' = sexual intercourse; unusable in a modern learner sentence"
+  },
+  {
+   "batch": 45,
+   "key": "companion|4",
+   "word": "companion",
+   "meaning_vi": "Làm bạn với.",
+   "reason": "verb 'companion' (= to accompany) is archaic/literary; modern English uses 'accompany'"
+  },
+  {
+   "batch": 45,
+   "key": "competence|1",
+   "word": "competence",
+   "meaning_vi": "Tiền thu nhập đủ để sống sung túc.",
+   "reason": "archaic sense 'competence' = sufficient income to live comfortably; modern English uses 'means' or 'income', so no natural modern sentence illustrates this gloss"
+  },
+  {
+   "batch": 45,
+   "key": "compliance|1",
+   "word": "compliance",
+   "meaning_vi": "Sự phục tùng đê tiện, sự khúm núm.",
+   "reason": "archaic sense 'compliance' = servile obedience or obsequiousness; modern English uses 'subservience' or 'obsequiousness', so a natural sentence would need a different word"
+  },
+  {
+   "batch": 45,
+   "key": "composer|1",
+   "word": "composer",
+   "meaning_vi": "Người soạn, người sáng tác.",
+   "reason": "gloss 'người soạn, người sáng tác' duplicates composer|0; modern English 'composer' means a writer of music, while a writer of texts is an 'author', so no example can distinguish this sense"
+  },
+  {
+   "batch": 45,
+   "key": "compose|3",
+   "word": "compose",
+   "meaning_vi": "Giải quyết; dàn xếp; dẹp được.",
+   "reason": "archaic 'compose' = settle or resolve (a quarrel); modern English uses 'settle' or 'resolve', and this sense is effectively duplicated by compound|7"
+  },
+  {
+   "batch": 45,
+   "key": "composition|10",
+   "word": "composition",
+   "meaning_vi": "Sự thoả thuận đình chiến, sự thoả hiệp.",
+   "reason": "archaic legal-political 'composition' = settlement of a dispute or ceasefire agreement; modern English uses 'settlement', so the gloss cannot be illustrated naturally"
+  },
+  {
+   "batch": 45,
+   "key": "composition|9",
+   "word": "composition",
+   "meaning_vi": "Tư chất, bản chất, tính, tâm tính.",
+   "reason": "archaic 'composition' = temperament or nature of a person; modern English uses 'temperament' or 'disposition', so no natural sentence uses this sense"
+  },
+  {
+   "batch": 45,
+   "key": "compound|6",
+   "word": "compound",
+   "meaning_vi": "Dàn xếp (cuộc cãi lộn... ).",
+   "reason": "archaic 'compound' = settle (a quarrel or dispute); modern English uses 'settle' or 'resolve', and the surviving legal sense is covered by compound|7"
+  },
+  {
+   "batch": 45,
+   "key": "comprehensive|1",
+   "word": "comprehensive",
+   "meaning_vi": "Mau hiểu, thông minh, lĩnh hội nhanh, sáng ý.",
+   "reason": "archaic 'comprehensive' = quick to understand, of a mind; modern English uses 'quick-witted' or 'astute', and any example would be read as the ordinary 'thorough' sense instead"
+  },
+  {
+   "batch": 45,
+   "key": "conceive|1",
+   "word": "conceive",
+   "meaning_vi": "dạng bị động diễn đạt, bày tỏ.",
+   "reason": "obscure passive dictionary gloss ('conceive' = to be expressed or formulated); it duplicates conceive|2 and modern English uses 'express' or 'formulate', so no example can illustrate it distinctly"
+  },
+  {
+   "batch": 45,
+   "key": "conception|1",
+   "word": "conception",
+   "meaning_vi": "Khái niệm.",
+   "reason": "near-duplicate of conception|0 (both mean 'quan niệm'); for a single idea modern English uses 'concept', so the two senses cannot be distinguished by an example"
+  },
+  {
+   "batch": 45,
+   "key": "condemn|5",
+   "word": "condemn",
+   "meaning_vi": "Chạy, tuyên bố hết hy vọng, tuyên bố không chữa được (người bệnh).",
+   "reason": "archaic medical usage ('condemn' a patient = declare them incurable); modern English says 'pronounce terminal' or 'given no hope', so no natural sentence illustrates this gloss"
+  },
+  {
+   "batch": 45,
+   "key": "confine|2",
+   "word": "confine",
+   "meaning_vi": "(+ on, to, with) tiếp giáp với, giáp giới với.",
+   "reason": "archaic verb usage 'confine on/with' = to border on; no natural modern English sentence uses it this way"
+  },
+  {
+   "batch": 45,
+   "key": "confirmation|3",
+   "word": "confirmation",
+   "meaning_vi": "Sự làm cho nhiễm sâu thêm (một thói quen... ).",
+   "reason": "psychology sense = reinforcement of a habit; 'confirmation' is not used with this meaning in modern English"
+  },
+  {
+   "batch": 45,
+   "key": "confrontation|2",
+   "word": "confrontation",
+   "meaning_vi": "Sự đối chiếu.",
+   "reason": "archaic 'confrontation' = the comparison of documents; modern English says 'comparison', so a natural sentence cannot be written"
+  },
+  {
+   "batch": 45,
+   "key": "confront|2",
+   "word": "confront",
+   "meaning_vi": "Đối chiếu (tài liệu, bản sao... ).",
+   "reason": "archaic legal sense 'confront' = to compare a copy with the original; modern English uses 'compare', so no natural sentence is possible"
+  },
+  {
+   "batch": 45,
+   "key": "confusion|4",
+   "word": "confusion",
+   "meaning_vi": "Nhuộng confusion! ) chết tiệt!, chết toi!",
+   "reason": "garbled gloss: 'Confusion!' as an exclamation of annoyance (from 'confound it') is archaic and not used in modern English"
+  },
+  {
+   "batch": 45,
+   "key": "consensus|1",
+   "word": "consensus",
+   "meaning_vi": "Sự liên ứng.",
+   "reason": "gloss 'sự liên ứng' matches no modern English sense of 'consensus', which only means general agreement; no natural sentence exists"
+  },
+  {
+   "batch": 45,
+   "key": "considerable|1",
+   "word": "considerable",
+   "meaning_vi": "Có vai vế, có thế lực quan trọng (người).",
+   "reason": "dated sense 'considerable' = a person of standing or importance; modern English uses the word only for size or amount, so no natural sentence works"
+  },
+  {
+   "batch": 45,
+   "key": "considerable|2",
+   "word": "considerable",
+   "meaning_vi": "(thông tục) số lượng lớn, số lượng đáng kể.",
+   "reason": "no noun sense of 'considerable' exists in modern English; the gloss describes 'a considerable amount', where the word stays an adjective"
+  },
+  {
+   "batch": 45,
+   "key": "consultant|0",
+   "word": "consultant",
+   "meaning_vi": "Người hỏi ý kiến.",
+   "reason": "English 'consultant' means an adviser, never the person who asks for advice (that is 'consulter'); the gloss is a dictionary error"
   }
  ],
- "generated_at": "2026-12-08T12:47:58.313894+00:00"
+ "generated_at": "2026-12-09T11:27:04.926626+00:00"
 }
