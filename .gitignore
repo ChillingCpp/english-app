@@ -12,6 +12,12 @@ dataset/test_vocab.sqlite
 # Validator report (regenerate with `py validate_batches.py`)
 validation_report.json
 
+# Importer report (regenerate with `py import_to_db.py`)
+import_report.json
+
 # Generation scratch (regenerate with make_gen_chunks.py; final output is batch_output/)
 gen_input/
 gen_parts/
+
+# Context generation scratch (regenerate by re-running the 3 agent runs; final output is contexts_final.json)
+ctx_parts/

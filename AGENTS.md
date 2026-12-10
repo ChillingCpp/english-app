@@ -1,7 +1,7 @@
 # AGENTS.md — english-app vocabulary pipeline
 
 ## What this is
-Data-generation pipeline building `dataset/vocabulary.sqlite` from `words.txt` + `dictionary/words2.txt`, using `dataset/dictionary.db` (gitignored source of Vietnamese meanings). Not an app; `main.py` is a one-off PDF→markdown converter.
+Data-generation pipeline building `dataset/vocabulary.sqlite` from `words.txt` + `dictionary/words2.txt`, using `dataset/dictionary.db` (gitignored source of Vietnamese meanings). Not an app; the DB is consumed by the Android app (see backend phase below).
 Spec authority: `Content Generation Task Specification.md` is the guide, but user chat instructions (`prompt_history.md`, Prompt 1) override it on conflict.
 
 From 2026-10 the repo also contains the **Android backend phase** (section below); the pipeline in the rest of this file remains the authoritative generator of `dataset/vocabulary.sqlite` — this pipeline state must not be deleted when updating this file.
@@ -13,14 +13,13 @@ From 2026-10 the repo also contains the **Android backend phase** (section below
 - Status: no Android code has been written. Do not start coding without user confirmation. Unresolved design questions enumerated in `docs/backend-design.md` §10 must be resolved with the user first.
 - Pipeline ↔ app integrity rule: do not touch `dataset/vocabulary.sqlite` schema while the app design depends on it unless the change is agreed in chat (`db_metadata` table has been approved in chat 2026-11-25 and added to `create_vocabulary_db.py` + `import_to_db.py`; the 3 FK indexes on `senses`, `examples`, `accepted_answers` already exist).
 
-## Current handoff snapshot (2026-12-07) — READ `docs/PROJECT_STATUS_AND_HANDOFF.md`
-- Detailed status report & step-by-step agent handoff manual: **`docs/PROJECT_STATUS_AND_HANDOFF.md`** (note: its 2026-11-25 numbers are superseded by this section).
-- `batch_input/batch_01..67.json` is 100% clean (**4,966 words, 24,647 senses**, 0 conflicts, 0 empty contexts).
-- `batch_output/batch_01..40.json` (**40/67 batches**, 3,000 words, 17,391 senses, 32,231 natural examples, 6,408 `accepted_answers`) are **complete & verified with 0 errors and 0 templates** (batches 39–40 audited 2026-12-07: answer-in-sentence, blank/restore, no leak, no duplicate sentence → 0 errors).
-- `batch_output/batch_41..66.json` (**26/67 batches**, 1,950 words, 7,184 senses) still hold **old pre-rework fake templates** (`Please remember <word>.`, `Regular exercise helps <word> good health.`, etc.), have **sense counts that do NOT match `batch_input/`**, and must be regenerated fresh from `batch_input/batch_41..66.json` (never seed from old output).
-- `batch_output/batch_67.json` **regenerated 2026-12-08** with the new chunk workflow: 16 words, 72 senses, 102 examples, 0 validation errors; 4 senses flagged in `review_flags.json` (`warming|1`, `vibrant|1`, `vibrant|2`, `widow|3` — archaic/duplicate glosses) → those words become `needs_review` on import. This is the pilot that proves the B2 tooling; **41/67 batches now done**.
-- `dataset/vocabulary.sqlite` has **not yet been rebuilt** — wait until `batch_41..66` are regenerated, then run `py create_vocabulary_db.py && py import_to_db.py` (`VOCAB_DICT_VERSION=2`) and verify 0 errors.
-- Example generation has **no API generator**: an agent writes chunk parts (B2 tooling, see below). `prompts/GEN_EXAMPLES_BRIEF.md` is the agent instruction sheet.
+## Current handoff snapshot (2026-12-10) — PIPELINE COMPLETE
+- **All 67 batches are regenerated and clean.** `py validate_batches.py` → `67 batches | 4966 words | 24647 input senses | 24647 output senses | 42812 examples | errors=0`.
+- `dataset/vocabulary.sqlite` **has been rebuilt** (`VOCAB_DICT_VERSION=2`): 4,966 words · 24,647 senses · 42,812 examples · 12,192 `accepted_answers` · 38,820 `sense_contexts` · `db_metadata.dictionary_version = 2` · all 7 indexes present.
+- 373 words carry `status = 'needs_review'` because 592 senses were explicitly flagged in `review_flags.json` (archaic/wrong/duplicate Vietnamese glosses that cannot be illustrated honestly). Those 592 senses have 0 examples — this is **expected**, not a defect. `import_to_db.py` reports them as `invalid_count: 592` (its label for "no examples"), while `validate_batches.py` reports them as warnings.
+- `docs/PROJECT_STATUS_AND_HANDOFF.md` is the detailed handoff manual; its dated sections are archived history, the numbers in the top banner are current.
+- Cleanup ledger: **`need_remove.md`** (what is safe to delete / what must be kept).
+- Next phase is the Android backend (still planning only; see `docs/backend-design.md` §10 open questions — resolve with the user before writing Kotlin).
 
 ## Example generation workflow (chunk → part → merge → validate)
 1. `py make_gen_chunks.py --batches 41-66 --chunk-size 24` → `gen_input/batch_NN/chunk_MM.json` + `manifest.json` (gitignored).
