@@ -2546,21 +2546,16 @@
      ],
      "examples": [
       {
-       "sentence": "The news of the victory brought cheer to the whole village.",
-       "blank_sentence": "The news of the victory brought ____ to the whole village.",
+       "sentence": "The holiday season filled the little town with cheer.",
+       "blank_sentence": "The holiday season filled the little town with ____.",
        "answer": "cheer",
-       "accepted_answers": [
-        "joy",
-        "gladness"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "The children's singing filled the hall with cheer.",
-       "blank_sentence": "The children's singing filled the hall with ____.",
+       "sentence": "The children's laughter brought cheer to the whole house.",
+       "blank_sentence": "The children's laughter brought ____ to the whole house.",
        "answer": "cheer",
-       "accepted_answers": [
-        "joy"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -2574,20 +2569,16 @@
      ],
      "examples": [
       {
-       "sentence": "The crowd's cheer gave the tired runner new strength.",
-       "blank_sentence": "The crowd's ____ gave the tired runner new strength.",
+       "sentence": "The coach's words of cheer gave the tired players new energy.",
+       "blank_sentence": "The coach's words of ____ gave the tired players new energy.",
        "answer": "cheer",
-       "accepted_answers": [
-        "encouragement"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "A word of cheer from his coach helped him finish the race.",
-       "blank_sentence": "A word of ____ from his coach helped him finish the race.",
+       "sentence": "A short note of cheer from her sister helped her through the week.",
+       "blank_sentence": "A short note of ____ from her sister helped her through the week.",
        "answer": "cheer",
-       "accepted_answers": [
-        "encouragement"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -2601,20 +2592,16 @@
      ],
      "examples": [
       {
-       "sentence": "A loud cheer went up as the band walked on stage.",
-       "blank_sentence": "A loud ____ went up as the band walked on stage.",
+       "sentence": "A loud cheer went up when the band walked onto the stage.",
+       "blank_sentence": "A loud ____ went up when the band walked onto the stage.",
        "answer": "cheer",
-       "accepted_answers": [
-        "shout"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "The final goal was met with a cheer from every fan.",
-       "blank_sentence": "The final goal was met with a ____ from every fan.",
+       "sentence": "A cheer rose from the crowd as the curtain fell.",
+       "blank_sentence": "A ____ rose from the crowd as the curtain fell.",
        "answer": "cheer",
-       "accepted_answers": [
-        "shout"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -2628,14 +2615,14 @@
      ],
      "examples": [
       {
-       "sentence": "The table was set with good cheer for the winter feast.",
-       "blank_sentence": "The table was set with good ____ for the winter feast.",
+       "sentence": "The table was covered with Christmas cheer, from roast goose to plum pudding.",
+       "blank_sentence": "The table was covered with Christmas ____, from roast goose to plum pudding.",
        "answer": "cheer",
        "accepted_answers": []
       },
       {
-       "sentence": "They welcomed their guests with good cheer and a full table.",
-       "blank_sentence": "They welcomed their guests with good ____ and a full table.",
+       "sentence": "The inn welcomed every traveller with good cheer and a hot meal.",
+       "blank_sentence": "The inn welcomed every traveller with good ____ and a hot meal.",
        "answer": "cheer",
        "accepted_answers": []
       }
@@ -2661,20 +2648,16 @@
      ],
      "examples": [
       {
-       "sentence": "She tried to cheer the frightened child with a funny story.",
-       "blank_sentence": "She tried to ____ the frightened child with a funny story.",
-       "answer": "cheer",
-       "accepted_answers": [
-        "comfort"
-       ]
+       "sentence": "The good news cheered the whole family.",
+       "blank_sentence": "The good news ____ the whole family.",
+       "answer": "cheered",
+       "accepted_answers": []
       },
       {
-       "sentence": "A phone call from home cheered him during the long trip.",
-       "blank_sentence": "A phone call from home ____ him during the long trip.",
+       "sentence": "A cup of hot tea cheered him after the long walk.",
+       "blank_sentence": "A cup of hot tea ____ him after the long walk.",
        "answer": "cheered",
-       "accepted_answers": [
-        "lifted"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -2688,20 +2671,16 @@
      ],
      "examples": [
       {
-       "sentence": "The coach cheered the players from the side of the field.",
-       "blank_sentence": "The coach ____ the players from the side of the field.",
+       "sentence": "The teacher cheered her students on before the exam.",
+       "blank_sentence": "The teacher ____ her students on before the exam.",
        "answer": "cheered",
-       "accepted_answers": [
-        "encouraged"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "We cheered her on as she climbed the last part of the hill.",
-       "blank_sentence": "We ____ her on as she climbed the last part of the hill.",
-       "answer": "cheered",
-       "accepted_answers": [
-        "urged"
-       ]
+       "sentence": "The whole village came out to cheer the runners along the route.",
+       "blank_sentence": "The whole village came out to ____ the runners along the route.",
+       "answer": "cheer",
+       "accepted_answers": []
       }
      ]
     },
@@ -2715,20 +2694,16 @@
      ],
      "examples": [
       {
-       "sentence": "The audience cheered when the curtain rose.",
-       "blank_sentence": "The audience ____ when the curtain rose.",
+       "sentence": "Thousands cheered the champion as he lifted the trophy.",
+       "blank_sentence": "Thousands ____ the champion as he lifted the trophy.",
        "answer": "cheered",
-       "accepted_answers": [
-        "applauded"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "Fans cheered the team as it entered the stadium.",
-       "blank_sentence": "Fans ____ the team as it entered the stadium.",
+       "sentence": "The crowd cheered the singer back onto the stage.",
+       "blank_sentence": "The crowd ____ the singer back onto the stage.",
        "answer": "cheered",
-       "accepted_answers": [
-        "applauded"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -2740,7 +2715,20 @@
       "feelings",
       "emotions"
      ],
-     "examples": []
+     "examples": [
+      {
+       "sentence": "We all cheered at the news that the trip was back on.",
+       "blank_sentence": "We all ____ at the news that the trip was back on.",
+       "answer": "cheered",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The children cheered at the sight of the first snow.",
+       "blank_sentence": "The children ____ at the sight of the first snow.",
+       "answer": "cheered",
+       "accepted_answers": []
+      }
+     ]
     },
     {
      "meaning_vi": "Phấn khởi, phấn chấn, hớn hở, vui vẻ lên, hăng hái lên.",
@@ -2752,15 +2740,15 @@
      ],
      "examples": [
       {
-       "sentence": "Cheer up! The exam is only one part of the year.",
-       "blank_sentence": "____ up! The exam is only one part of the year.",
+       "sentence": "Cheer up, the worst part of the journey is over.",
+       "blank_sentence": "____ up, the worst part of the journey is over.",
        "answer": "Cheer",
        "accepted_answers": []
       },
       {
-       "sentence": "He cheered up quickly once the rain stopped.",
-       "blank_sentence": "He ____ up quickly once the rain stopped.",
-       "answer": "cheered",
+       "sentence": "The children began to cheer up when the sun came out.",
+       "blank_sentence": "The children began to ____ up when the sun came out.",
+       "answer": "cheer",
        "accepted_answers": []
       }
      ]
@@ -2773,7 +2761,20 @@
       "sports",
       "social"
      ],
-     "examples": []
+     "examples": [
+      {
+       "sentence": "The fans cheered every save the goalkeeper made.",
+       "blank_sentence": "The fans ____ every save the goalkeeper made.",
+       "answer": "cheered",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Everyone stood and cheered as the bride walked in.",
+       "blank_sentence": "Everyone stood and ____ as the bride walked in.",
+       "answer": "cheered",
+       "accepted_answers": []
+      }
+     ]
     }
    ]
   },
@@ -2796,14 +2797,14 @@
      ],
      "examples": [
       {
-       "sentence": "The church choir sang a hymn at the morning service.",
-       "blank_sentence": "The church ____ sang a hymn at the morning service.",
+       "sentence": "The church choir sang a beautiful hymn at the morning service.",
+       "blank_sentence": "The church ____ sang a beautiful hymn at the morning service.",
        "answer": "choir",
        "accepted_answers": []
       },
       {
-       "sentence": "She joined the choir when she was twelve.",
-       "blank_sentence": "She joined the ____ when she was twelve.",
+       "sentence": "She joined the church choir when she was twelve.",
+       "blank_sentence": "She joined the church ____ when she was twelve.",
        "answer": "choir",
        "accepted_answers": []
       }
@@ -2818,8 +2819,8 @@
      ],
      "examples": [
       {
-       "sentence": "The choir stalls were filled long before the service began.",
-       "blank_sentence": "The ____ stalls were filled long before the service began.",
+       "sentence": "The choir stalls on the left of the altar are the oldest in the church.",
+       "blank_sentence": "The ____ stalls on the left of the altar are the oldest in the church.",
        "answer": "choir",
        "accepted_answers": []
       }
@@ -2835,14 +2836,14 @@
      ],
      "examples": [
       {
-       "sentence": "The school choir performed at the end of term.",
-       "blank_sentence": "The school ____ performed at the end of term.",
+       "sentence": "Our school choir performed at the winter concert.",
+       "blank_sentence": "Our school ____ performed at the winter concert.",
        "answer": "choir",
        "accepted_answers": []
       },
       {
-       "sentence": "Our choir practises every Tuesday evening.",
-       "blank_sentence": "Our ____ practises every Tuesday evening.",
+       "sentence": "He sings in a community choir every Thursday evening.",
+       "blank_sentence": "He sings in a community ____ every Thursday evening.",
        "answer": "choir",
        "accepted_answers": []
       }
@@ -2858,14 +2859,14 @@
      ],
      "examples": [
       {
-       "sentence": "The old painting shows a choir of angels around the throne.",
-       "blank_sentence": "The old painting shows a ____ of angels around the throne.",
+       "sentence": "A choir of angels appeared above the stable in the painting.",
+       "blank_sentence": "A ____ of angels appeared above the stable in the painting.",
        "answer": "choir",
        "accepted_answers": []
       },
       {
-       "sentence": "At dawn, a choir of birds sang in the garden.",
-       "blank_sentence": "At dawn, a ____ of birds sang in the garden.",
+       "sentence": "A choir of small birds sang outside my window at dawn.",
+       "blank_sentence": "A ____ of small birds sang outside my window at dawn.",
        "answer": "choir",
        "accepted_answers": []
       }
@@ -2919,13 +2920,10 @@
      ],
      "examples": [
       {
-       "sentence": "He gave the branch one clean chop with the axe.",
-       "blank_sentence": "He gave the branch one clean ____ with the axe.",
+       "sentence": "One clean chop split the log in two.",
+       "blank_sentence": "One clean ____ split the log in two.",
        "answer": "chop",
-       "accepted_answers": [
-        "blow",
-        "cut"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -2938,8 +2936,8 @@
      ],
      "examples": [
       {
-       "sentence": "She answered with a low chop that barely cleared the net.",
-       "blank_sentence": "She answered with a low ____ that barely cleared the net.",
+       "sentence": "She returned the serve with a low chop that barely cleared the net.",
+       "blank_sentence": "She returned the serve with a low ____ that barely cleared the net.",
        "answer": "chop",
        "accepted_answers": []
       }
@@ -2955,20 +2953,16 @@
      ],
      "examples": [
       {
-       "sentence": "We had pork chops and potatoes for dinner.",
-       "blank_sentence": "We had pork ____ and potatoes for dinner.",
+       "sentence": "He grilled two lamb chops for dinner.",
+       "blank_sentence": "He grilled two lamb ____ for dinner.",
        "answer": "chops",
-       "accepted_answers": [
-        "cutlets"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "The butcher cut the lamb into thick chops.",
-       "blank_sentence": "The butcher cut the lamb into thick ____.",
-       "answer": "chops",
-       "accepted_answers": [
-        "cutlets"
-       ]
+       "sentence": "The pork chop was thick and juicy.",
+       "blank_sentence": "The pork ____ was thick and juicy.",
+       "answer": "chop",
+       "accepted_answers": []
       }
      ]
     },
@@ -2991,8 +2985,8 @@
      ],
      "examples": [
       {
-       "sentence": "The chop in the harbour made the small boats bounce.",
-       "blank_sentence": "The ____ in the harbour made the small boats bounce.",
+       "sentence": "The chop near the harbour entrance made the ferry roll.",
+       "blank_sentence": "The ____ near the harbour entrance made the ferry roll.",
        "answer": "chop",
        "accepted_answers": []
       }
@@ -3009,26 +3003,22 @@
      ],
      "examples": [
       {
-       "sentence": "He chopped the logs for the winter fire.",
-       "blank_sentence": "He ____ the logs for the winter fire.",
+       "sentence": "My father chopped wood for the stove all morning.",
+       "blank_sentence": "My father ____ wood for the stove all morning.",
        "answer": "chopped",
        "accepted_answers": []
       },
       {
-       "sentence": "They chopped down the old apple tree last autumn.",
-       "blank_sentence": "They ____ down the old apple tree last autumn.",
-       "answer": "chopped",
-       "accepted_answers": [
-        "cut"
-       ]
+       "sentence": "They had to chop down the old tree before it fell.",
+       "blank_sentence": "They had to ____ down the old tree before it fell.",
+       "answer": "chop",
+       "accepted_answers": []
       },
       {
-       "sentence": "We chopped a path through the thick bushes.",
-       "blank_sentence": "We ____ a path through the thick bushes.",
+       "sentence": "He chopped the branch into short pieces for kindling.",
+       "blank_sentence": "He ____ the branch into short pieces for kindling.",
        "answer": "chopped",
-       "accepted_answers": [
-        "cut"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -3051,20 +3041,16 @@
      ],
      "examples": [
       {
-       "sentence": "Chop the garlic finely before adding it to the pan.",
-       "blank_sentence": "____ the garlic finely before adding it to the pan.",
+       "sentence": "Chop the onions finely before you add them to the pan.",
+       "blank_sentence": "____ the onions finely before you add them to the pan.",
        "answer": "Chop",
-       "accepted_answers": [
-        "Mince"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "He chopped the meat into small cubes.",
-       "blank_sentence": "He ____ the meat into small cubes.",
+       "sentence": "She chopped the herbs and mixed them into the sauce.",
+       "blank_sentence": "She ____ the herbs and mixed them into the sauce.",
        "answer": "chopped",
-       "accepted_answers": [
-        "diced"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -3075,7 +3061,14 @@
      "context_labels": [
       "daily life"
      ],
-     "examples": []
+     "examples": [
+      {
+       "sentence": "He chopped at the frozen lock with a small axe.",
+       "blank_sentence": "He ____ at the frozen lock with a small axe.",
+       "answer": "chopped",
+       "accepted_answers": []
+      }
+     ]
     },
     {
      "meaning_vi": "Gió trở thình lình.",
@@ -3094,7 +3087,14 @@
      "context_labels": [
       "nature"
      ],
-     "examples": []
+     "examples": [
+      {
+       "sentence": "The chop slapped softly against the side of the boat.",
+       "blank_sentence": "The ____ slapped softly against the side of the boat.",
+       "answer": "chop",
+       "accepted_answers": []
+      }
+     ]
     },
     {
      "meaning_vi": "Phay.",
@@ -3116,9 +3116,9 @@
      ],
      "examples": [
       {
-       "sentence": "He chops and changes his plans every single week.",
-       "blank_sentence": "He ____ and changes his plans every single week.",
-       "answer": "chops",
+       "sentence": "He keeps chopping and changing his mind about the job.",
+       "blank_sentence": "He keeps ____ and changing his mind about the job.",
+       "answer": "chopping",
        "accepted_answers": []
       }
      ]
@@ -3131,7 +3131,20 @@
       "nature",
       "weather"
      ],
-     "examples": []
+     "examples": [
+      {
+       "sentence": "The wind chopped about all afternoon, making sailing difficult.",
+       "blank_sentence": "The wind ____ about all afternoon, making sailing difficult.",
+       "answer": "chopped",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The wind chopped round to the north before the storm.",
+       "blank_sentence": "The wind ____ round to the north before the storm.",
+       "answer": "chopped",
+       "accepted_answers": []
+      }
+     ]
     },
     {
      "meaning_vi": "Vỗ bập bềnh (sóng biển).",
@@ -3140,7 +3153,14 @@
      "context_labels": [
       "nature"
      ],
-     "examples": []
+     "examples": [
+      {
+       "sentence": "The sea chopped and tossed the little boat all night.",
+       "blank_sentence": "The sea ____ and tossed the little boat all night.",
+       "answer": "chopped",
+       "accepted_answers": []
+      }
+     ]
     },
     {
      "meaning_vi": "Giấy phép, giấy đăng ký, giấy chứng nhận; giây thông hành, giấy hộ chiếu (An-độ, Trung-quốc).",
@@ -3152,22 +3172,16 @@
      ],
      "examples": [
       {
-       "sentence": "The document bore the chop of the provincial governor.",
-       "blank_sentence": "The document bore the ____ of the provincial governor.",
+       "sentence": "Every document at the port needed an official chop.",
+       "blank_sentence": "Every document at the port needed an official ____.",
        "answer": "chop",
-       "accepted_answers": [
-        "seal",
-        "stamp"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "Every page carried the red chop of the customs office.",
-       "blank_sentence": "Every page carried the red ____ of the customs office.",
+       "sentence": "The clerk stamped the passport with a red chop.",
+       "blank_sentence": "The clerk stamped the passport with a red ____.",
        "answer": "chop",
-       "accepted_answers": [
-        "seal",
-        "stamp"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -3204,17 +3218,13 @@
        "sentence": "She has suffered from chronic back pain for years.",
        "blank_sentence": "She has suffered from ____ back pain for years.",
        "answer": "chronic",
-       "accepted_answers": [
-        "persistent"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "Chronic illness kept him out of work for a long time.",
-       "blank_sentence": "____ illness kept him out of work for a long time.",
-       "answer": "Chronic",
-       "accepted_answers": [
-        "Long-term"
-       ]
+       "sentence": "The clinic treats patients with chronic illnesses.",
+       "blank_sentence": "The clinic treats patients with ____ illnesses.",
+       "answer": "chronic",
+       "accepted_answers": []
       }
      ]
     },
@@ -3228,20 +3238,16 @@
      ],
      "examples": [
       {
-       "sentence": "His chronic lateness annoyed the whole team.",
-       "blank_sentence": "His ____ lateness annoyed the whole team.",
+       "sentence": "His chronic lateness finally cost him the job.",
+       "blank_sentence": "His ____ lateness finally cost him the job.",
        "answer": "chronic",
-       "accepted_answers": [
-        "habitual"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "The country faces a chronic shortage of nurses.",
-       "blank_sentence": "The country faces a ____ shortage of nurses.",
+       "sentence": "She is a chronic worrier who can never relax.",
+       "blank_sentence": "She is a ____ worrier who can never relax.",
        "answer": "chronic",
-       "accepted_answers": [
-        "persistent"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -3254,12 +3260,10 @@
      ],
      "examples": [
       {
-       "sentence": "The school has a chronic problem with broken windows.",
-       "blank_sentence": "The school has a ____ problem with broken windows.",
+       "sentence": "There is a chronic shortage of nurses in the region.",
+       "blank_sentence": "There is a ____ shortage of nurses in the region.",
        "answer": "chronic",
-       "accepted_answers": [
-        "recurring"
-       ]
+       "accepted_answers": []
       }
      ]
     },
@@ -3273,22 +3277,16 @@
      ],
      "examples": [
       {
-       "sentence": "The traffic was chronic this morning.",
-       "blank_sentence": "The traffic was ____ this morning.",
+       "sentence": "The traffic on the ring road was chronic this morning.",
+       "blank_sentence": "The traffic on the ring road was ____ this morning.",
        "answer": "chronic",
-       "accepted_answers": [
-        "awful",
-        "terrible"
-       ]
+       "accepted_answers": []
       },
       {
-       "sentence": "The weather has been chronic all week.",
-       "blank_sentence": "The weather has been ____ all week.",
+       "sentence": "The weather was chronic all weekend.",
+       "blank_sentence": "The weather was ____ all weekend.",
        "answer": "chronic",
-       "accepted_answers": [
-        "awful",
-        "terrible"
-       ]
+       "accepted_answers": []
       }
      ]
     }

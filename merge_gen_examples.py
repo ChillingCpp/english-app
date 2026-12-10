@@ -187,7 +187,7 @@ def merge_batch(batch, input_path, parts_dir, output_dir, check_only=False):
 
     missing = [k for k in expected if k not in collected and k not in flags]
     for key in missing:
-        errors.append((key, 'missing: no part file provided examples for this sense'))
+        errors.append((key, f'missing: no part file provided examples for {key}'))
 
     # one sentence may not illustrate two senses of the same word
     seen = {}
