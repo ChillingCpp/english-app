@@ -3,7 +3,7 @@
  "words": [
   {
    "word": "dam",
-   "pronunciation": "/ˈdæm/",
+   "pronunciation": "ˈdæm",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -13,15 +13,14 @@
     {
      "meaning_vi": "Vật mẹ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "animals",
-      "nature"
+      "animals"
      ],
      "examples": [
       {
-       "sentence": "Please remember dam.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The dam stayed close to her newborn foal all night.",
+       "blank_sentence": "The ____ stayed close to her newborn foal all night.",
        "answer": "dam",
        "accepted_answers": []
       }
@@ -30,15 +29,21 @@
     {
      "meaning_vi": "Đập (ngăn nước).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "environment",
-      "construction"
+      "construction",
+      "environment"
      ],
      "examples": [
       {
-       "sentence": "Please remember dam.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The village built a stone dam across the river to store water.",
+       "blank_sentence": "The village built a stone ____ across the river to store water.",
+       "answer": "dam",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Engineers checked the dam for cracks after the flood.",
+       "blank_sentence": "Engineers checked the ____ for cracks after the flood.",
        "answer": "dam",
        "accepted_answers": []
       }
@@ -47,15 +52,21 @@
     {
      "meaning_vi": "Nước ngăn lại, bể nước.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "construction",
       "environment"
      ],
      "examples": [
       {
-       "sentence": "Please remember dam.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The dam froze solid that winter, and the children skated on it.",
+       "blank_sentence": "The ____ froze solid that winter, and the children skated on it.",
+       "answer": "dam",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "By June the dam had fallen so low that the old walls showed.",
+       "blank_sentence": "By June the ____ had fallen so low that the old walls showed.",
        "answer": "dam",
        "accepted_answers": []
       }
@@ -64,16 +75,22 @@
     {
      "meaning_vi": "Xây đập (ở nơi nào); ngăn (nước) bằng đập.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "construction",
       "engineering"
      ],
      "examples": [
       {
-       "sentence": "Please remember dam.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dam",
+       "sentence": "They dammed the stream to make a pond for the cattle.",
+       "blank_sentence": "They ____ the stream to make a pond for the cattle.",
+       "answer": "dammed",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Beavers dammed the creek with branches and mud.",
+       "blank_sentence": "Beavers ____ the creek with branches and mud.",
+       "answer": "dammed",
        "accepted_answers": []
       }
      ]
@@ -81,16 +98,15 @@
     {
      "meaning_vi": "((thường) + up) ghìm lại, kiềm chế lại.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "informal"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember dam.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dam",
+       "sentence": "She dammed up her tears and finished the speech.",
+       "blank_sentence": "She ____ up her tears and finished the speech.",
+       "answer": "dammed",
        "accepted_answers": []
       }
      ]
@@ -109,33 +125,32 @@
     {
      "meaning_vi": "Hại, có hại, gây thiệt hại.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "general",
-      "health"
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember damaging.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The scandal had a damaging effect on the company's reputation.",
+       "blank_sentence": "The scandal had a ____ effect on the company's reputation.",
        "answer": "damaging",
-       "accepted_answers": []
+       "accepted_answers": [
+        "harmful"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Dạng phân từ hiện tại và danh động từ (gerund) của damage.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "education"
      ],
      "examples": [
       {
-       "sentence": "Please remember damaging.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Heavy trucks are damaging the old bridge.",
+       "blank_sentence": "Heavy trucks are ____ the old bridge.",
        "answer": "damaging",
        "accepted_answers": []
       }
@@ -145,7 +160,7 @@
   },
   {
    "word": "dare",
-   "pronunciation": "/ˈdɛr/",
+   "pronunciation": "ˈdɛr",
    "cefr": "B2",
    "part_of_speech": [
     "N",
@@ -155,34 +170,30 @@
     {
      "meaning_vi": "Sự dám làm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "feelings",
       "personality"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember dare.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dare",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự thách thức.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
       "competition",
-      "informal"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through dare.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "On a dare, he jumped into the freezing lake.",
+       "blank_sentence": "On a ____, he jumped into the freezing lake.",
+       "answer": "dare",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She never refuses a dare, even a stupid one.",
+       "blank_sentence": "She never refuses a ____, even a stupid one.",
        "answer": "dare",
        "accepted_answers": []
       }
@@ -191,15 +202,14 @@
     {
      "meaning_vi": "Dám, dám đương đầu với.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "feelings"
+      "sports"
      ],
      "examples": [
       {
-       "sentence": "Please remember dare.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Few climbers dare to attempt that peak in winter.",
+       "blank_sentence": "Few climbers ____ to attempt that peak in winter.",
        "answer": "dare",
        "accepted_answers": []
       }
@@ -208,16 +218,22 @@
     {
      "meaning_vi": "Thách.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "informal",
       "social"
      ],
      "examples": [
       {
-       "sentence": "Please remember dare.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "I dare you to say that to his face.",
+       "blank_sentence": "I ____ you to say that to his face.",
        "answer": "dare",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He dared his brother to eat the whole pepper.",
+       "blank_sentence": "He ____ his brother to eat the whole pepper.",
+       "answer": "dared",
        "accepted_answers": []
       }
      ]
@@ -226,7 +242,7 @@
   },
   {
    "word": "darkness",
-   "pronunciation": "/ˈdɑːrk.nəs/",
+   "pronunciation": "ˈdɑːrk.nəs",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -235,15 +251,14 @@
     {
      "meaning_vi": "Bóng tối, cảnh tối tăm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
-      "daily life"
+      "nature"
      ],
      "examples": [
       {
-       "sentence": "Plants and darkness.",
-       "blank_sentence": "Plants and ____.",
+       "sentence": "We waited in the darkness until our eyes adjusted.",
+       "blank_sentence": "We waited in the ____ until our eyes adjusted.",
        "answer": "darkness",
        "accepted_answers": []
       }
@@ -252,15 +267,14 @@
     {
      "meaning_vi": "Màu sạm, màu đen sạm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "appearance",
-      "clothing"
+      "appearance"
      ],
      "examples": [
       {
-       "sentence": "Please remember darkness.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The darkness of the fabric hides stains well.",
+       "blank_sentence": "The ____ of the fabric hides stains well.",
        "answer": "darkness",
        "accepted_answers": []
       }
@@ -269,15 +283,14 @@
     {
      "meaning_vi": "Tình trạng mơ hồ, tình trạng không rõ ràng, tình trạng không minh bạch.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember darkness.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The details of the deal remain in darkness.",
+       "blank_sentence": "The details of the deal remain in ____.",
        "answer": "darkness",
        "accepted_answers": []
       }
@@ -286,15 +299,14 @@
     {
      "meaning_vi": "Sự dốt nát, sự ngu dốt; sự không hay biết gì.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "religion"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Studying darkness helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "She grew up in darkness, unable to read or write.",
+       "blank_sentence": "She grew up in ____, unable to read or write.",
        "answer": "darkness",
        "accepted_answers": []
       }
@@ -303,16 +315,21 @@
     {
      "meaning_vi": "Sự bí mật, sự kín đáo.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "crime",
       "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember darkness.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The deal was made in darkness, with no papers signed.",
+       "blank_sentence": "The deal was made in ____, with no papers signed.",
+       "answer": "darkness",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Money changed hands in the darkness of the back office.",
+       "blank_sentence": "Money changed hands in the ____ of the back office.",
        "answer": "darkness",
        "accepted_answers": []
       }
@@ -321,15 +338,14 @@
     {
      "meaning_vi": "Sự đen tối, sự ám muội; sự nham hiểm, sự cay độc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "social"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember darkness.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "There was a darkness in him that frightened his own family.",
+       "blank_sentence": "There was a ____ in him that frightened his own family.",
        "answer": "darkness",
        "accepted_answers": []
       }
@@ -348,15 +364,21 @@
     {
      "meaning_vi": "Trong khoa học máy tính. Cơ sở dữ liệu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "programming"
+      "programming",
+      "technology"
      ],
      "examples": [
       {
-       "sentence": "Please remember database.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The hospital keeps every patient record in a secure database.",
+       "blank_sentence": "The hospital keeps every patient record in a secure ____.",
+       "answer": "database",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She searched the database for articles about the same species.",
+       "blank_sentence": "She searched the ____ for articles about the same species.",
        "answer": "database",
        "accepted_answers": []
       }
@@ -366,7 +388,7 @@
   },
   {
    "word": "dawn",
-   "pronunciation": "/ˈdɔn/",
+   "pronunciation": "ˈdɔn",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -376,15 +398,21 @@
     {
      "meaning_vi": "Bình minh, rạng đông, lúc sáng tinh mơ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
-      "nature"
+      "nature",
+      "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember dawn.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "We left the camp at dawn and reached the river by noon.",
+       "blank_sentence": "We left the camp at ____ and reached the river by noon.",
+       "answer": "dawn",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The birds begin to sing before dawn.",
+       "blank_sentence": "The birds begin to sing before ____.",
        "answer": "dawn",
        "accepted_answers": []
       }
@@ -393,15 +421,14 @@
     {
      "meaning_vi": "Buổi đầu; sự hé rạng; tia sáng đầu tiên (của hy vọng...).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "general"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember dawn.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "After the war, the country saw the dawn of a new era.",
+       "blank_sentence": "After the war, the country saw the ____ of a new era.",
        "answer": "dawn",
        "accepted_answers": []
       }
@@ -410,16 +437,15 @@
     {
      "meaning_vi": "Bắt đầu rạng, bắt đầu lộ ra, bắt đầu nở ra, hé nở.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
-      "time"
+      "nature"
      ],
      "examples": [
       {
-       "sentence": "Plants and dawn.",
-       "blank_sentence": "Plants and ____.",
-       "answer": "dawn",
+       "sentence": "The morning dawned cold and grey, with frost on the windows.",
+       "blank_sentence": "The morning ____ cold and grey, with frost on the windows.",
+       "answer": "dawned",
        "accepted_answers": []
       }
      ]
@@ -427,16 +453,15 @@
     {
      "meaning_vi": "Bắt đầu hiện ra trong trí, loé ra trong trí.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "psychology",
-      "feelings"
+      "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember dawn.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dawn",
+       "sentence": "It suddenly dawned on me that I had left the keys inside.",
+       "blank_sentence": "It suddenly ____ on me that I had left the keys inside.",
+       "answer": "dawned",
        "accepted_answers": []
       }
      ]
@@ -444,15 +469,14 @@
     {
      "meaning_vi": "Trở nên rõ ràng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "education"
      ],
      "examples": [
       {
-       "sentence": "Please remember dawn.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "As she read on, the meaning of the letter began to dawn.",
+       "blank_sentence": "As she read on, the meaning of the letter began to ____.",
        "answer": "dawn",
        "accepted_answers": []
       }
@@ -471,33 +495,30 @@
     {
      "meaning_vi": "Đường giới hạn không được vượt qua.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "work"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember deadline.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadline",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Hạn cuối cùng (trả tiền, rút quân... ); thời điểm phải làm xong cái gì, thời hạn cuối cùng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "work",
-      "time",
       "business"
      ],
      "examples": [
       {
-       "sentence": "deadline is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The deadline for applications is Friday at noon.",
+       "blank_sentence": "The ____ for applications is Friday at noon.",
+       "answer": "deadline",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "We worked all night to meet the deadline.",
+       "blank_sentence": "We worked all night to meet the ____.",
        "answer": "deadline",
        "accepted_answers": []
       }
@@ -506,15 +527,21 @@
     {
      "meaning_vi": "Đường giới hạn trong sân nhà tù (người tù bước qua có thể bị bắn ngay tại chỗ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "crime"
+      "crime",
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember deadline.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Guards at the old prison shot any inmate who crossed the deadline.",
+       "blank_sentence": "Guards at the old prison shot any inmate who crossed the ____.",
+       "answer": "deadline",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "A low wooden rail marked the deadline around the prison yard.",
+       "blank_sentence": "A low wooden rail marked the ____ around the prison yard.",
        "answer": "deadline",
        "accepted_answers": []
       }
@@ -524,240 +551,12 @@
   },
   {
    "word": "deadly",
-   "pronunciation": "/ˈdɛd/",
+   "pronunciation": null,
    "cefr": "B2",
    "part_of_speech": [
-    "A",
-    "D",
-    "N"
+    "A"
    ],
    "senses": [
-    {
-     "meaning_vi": "Chết (người, vật, cây cối).",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "safety",
-      "general"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Tắt, tắt ngấm.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "technology",
-      "daily life"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Chết, không hoạt động; không sinh sản; hết hiệu lực; không dùng được nữa.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "technology",
-      "general"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Tê cóng, tê bại, tê liệt.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "health",
-      "body",
-      "medicine"
-     ],
-     "examples": [
-      {
-       "sentence": "Regular exercise helps deadly good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Xỉn, không bóng (màu, vàng... ); đục, không vang (âm thanh... ).",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "arts",
-      "appearance",
-      "design"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Không màng đến, không biết đến, chai điếng, điếc đặc không chịu nghe.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "health",
-      "body"
-     ],
-     "examples": [
-      {
-       "sentence": "Regular exercise helps deadly good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Thình lình, hoàn toàn.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "informal",
-      "social"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Không có thế hiệu.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "sports",
-      "formal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Những người đã chết, những người đã khuất.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "religion",
-      "formal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Giữa.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "formal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Đúng vào, ngay vào, thẳng vào.",
-     "pos": "D",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "formal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Hoàn toàn.",
-     "pos": "D",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "social",
-      "informal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Hằn lại, sững lại.",
-     "pos": "D",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "formal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deadly",
-       "accepted_answers": []
-      }
-     ]
-    },
     {
      "meaning_vi": "Chết chóc, gây chết người; dữ dội, cực kỳ",
      "pos": "A",
@@ -768,10 +567,20 @@
      ],
      "examples": [
       {
-       "sentence": "Please remember deadly.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The snake's bite can be deadly to small children.",
+       "blank_sentence": "The snake's bite can be ____ to small children.",
        "answer": "deadly",
-       "accepted_answers": []
+       "accepted_answers": [
+        "fatal"
+       ]
+      },
+      {
+       "sentence": "The poison is deadly even in tiny amounts.",
+       "blank_sentence": "The poison is ____ even in tiny amounts.",
+       "answer": "deadly",
+       "accepted_answers": [
+        "fatal"
+       ]
       }
      ]
     }
@@ -779,7 +588,7 @@
   },
   {
    "word": "dealer",
-   "pronunciation": "/ˈdi.lɜː/",
+   "pronunciation": "ˈdi.lɜː",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -788,15 +597,21 @@
     {
      "meaning_vi": "Người buôn bán.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "shopping",
-      "business"
+      "business",
+      "shopping"
      ],
      "examples": [
       {
-       "sentence": "Please remember dealer.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The dealer offered us a good price for the old car.",
+       "blank_sentence": "The ____ offered us a good price for the old car.",
+       "answer": "dealer",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He has been a dealer in antique furniture for thirty years.",
+       "blank_sentence": "He has been a ____ in antique furniture for thirty years.",
        "answer": "dealer",
        "accepted_answers": []
       }
@@ -805,15 +620,14 @@
     {
      "meaning_vi": "Người chia bài.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "entertainment",
-      "leisure"
+      "entertainment"
      ],
      "examples": [
       {
-       "sentence": "Please remember dealer.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The dealer shuffled the cards and dealt them one by one.",
+       "blank_sentence": "The ____ shuffled the cards and dealt them one by one.",
        "answer": "dealer",
        "accepted_answers": []
       }
@@ -822,15 +636,14 @@
     {
      "meaning_vi": "Người đối xử, người ăn ở, người xử sự.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "informal"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through dealer.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "The old farmer was a plain dealer who never cheated anyone.",
+       "blank_sentence": "The old farmer was a plain ____ who never cheated anyone.",
        "answer": "dealer",
        "accepted_answers": []
       }
@@ -849,15 +662,14 @@
     {
      "meaning_vi": "Mảnh vỡ, mảnh vụn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "construction"
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember debris.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Rescue teams searched the debris for survivors.",
+       "blank_sentence": "Rescue teams searched the ____ for survivors.",
        "answer": "debris",
        "accepted_answers": []
       }
@@ -866,15 +678,14 @@
     {
      "meaning_vi": "Vôi gạch đổ nát.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "construction",
-      "safety"
+      "construction"
      ],
      "examples": [
       {
-       "sentence": "Please remember debris.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Builders cleared the debris of the old wall before laying new bricks.",
+       "blank_sentence": "Builders cleared the ____ of the old wall before laying new bricks.",
        "answer": "debris",
        "accepted_answers": []
       }
@@ -893,15 +704,21 @@
     {
      "meaning_vi": "Lần trình diễn đầu tiên (của diễn viên).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "entertainment",
       "arts"
      ],
      "examples": [
       {
-       "sentence": "Please remember debut.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The young actress made her debut in a small theatre in Leeds.",
+       "blank_sentence": "The young actress made her ____ in a small theatre in Leeds.",
+       "answer": "debut",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "His debut as Hamlet won warm reviews.",
+       "blank_sentence": "His ____ as Hamlet won warm reviews.",
        "answer": "debut",
        "accepted_answers": []
       }
@@ -910,15 +727,21 @@
     {
      "meaning_vi": "Sự xuất hiện đầu tiên trước công chúng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "media",
       "entertainment"
      ],
      "examples": [
       {
-       "sentence": "Please remember debut.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The phone made its debut at a trade fair in Berlin.",
+       "blank_sentence": "The phone made its ____ at a trade fair in Berlin.",
+       "answer": "debut",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The band's debut album sold a million copies.",
+       "blank_sentence": "The band's ____ album sold a million copies.",
        "answer": "debut",
        "accepted_answers": []
       }
@@ -930,20 +753,28 @@
    "word": "decision-making",
    "pronunciation": null,
    "cefr": "C1",
-   "part_of_speech": [],
+   "part_of_speech": [
+    "N"
+   ],
    "senses": [
     {
      "meaning_vi": "Ra quyết định; việc đưa ra quyết định",
      "pos": "N",
      "source": "manual review",
      "context_labels": [
-      "work",
-      "management"
+      "management",
+      "work"
      ],
      "examples": [
       {
-       "sentence": "decision-making is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "Good decision-making requires clear information and enough time.",
+       "blank_sentence": "Good ____ requires clear information and enough time.",
+       "answer": "decision-making",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She was left out of the decision-making at work.",
+       "blank_sentence": "She was left out of the ____ at work.",
        "answer": "decision-making",
        "accepted_answers": []
       }
@@ -962,15 +793,14 @@
     {
      "meaning_vi": "Quyết định.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember decisive.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Cost was the decisive factor in their choice of supplier.",
+       "blank_sentence": "Cost was the ____ factor in their choice of supplier.",
        "answer": "decisive",
        "accepted_answers": []
       }
@@ -979,15 +809,21 @@
     {
      "meaning_vi": "Kiên quyết, quả quyết, dứt khoát.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "personality",
       "management"
      ],
      "examples": [
       {
-       "sentence": "Please remember decisive.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She is a decisive manager who hates long meetings.",
+       "blank_sentence": "She is a ____ manager who hates long meetings.",
+       "answer": "decisive",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He gave a decisive answer, leaving no room for doubt.",
+       "blank_sentence": "He gave a ____ answer, leaving no room for doubt.",
        "answer": "decisive",
        "accepted_answers": []
       }
@@ -997,7 +833,7 @@
   },
   {
    "word": "deck",
-   "pronunciation": "/ˈdɛk/",
+   "pronunciation": "ˈdɛk",
    "cefr": "B2",
    "part_of_speech": [
     "N",
@@ -1007,15 +843,14 @@
     {
      "meaning_vi": "Boong tàu, sàn tàu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "travel"
+      "transportation"
      ],
      "examples": [
       {
-       "sentence": "Please remember deck.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Passengers gathered on the deck to watch the sunset.",
+       "blank_sentence": "Passengers gathered on the ____ to watch the sunset.",
        "answer": "deck",
        "accepted_answers": []
       }
@@ -1024,32 +859,30 @@
     {
      "meaning_vi": "Tầng trên, tầng nóc (xe buýt hai tầng).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "transportation",
-      "urban"
+      "transportation"
      ],
      "examples": [
       {
-       "sentence": "Please remember deck.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "We sat on the upper deck of the bus to see the city.",
+       "blank_sentence": "We sat on the upper ____ of the bus to see the city.",
        "answer": "deck",
        "accepted_answers": []
       }
      ]
     },
     {
-     "meaning_vi": ", (từ lóng) đất, mặt đất.",
+     "meaning_vi": "(từ lóng) đất, mặt đất.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "informal",
-      "daily life"
+      "informal"
      ],
      "examples": [
       {
-       "sentence": "Please remember deck.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The soldier hit the deck when the shooting started.",
+       "blank_sentence": "The soldier hit the ____ when the shooting started.",
        "answer": "deck",
        "accepted_answers": []
       }
@@ -1058,16 +891,21 @@
     {
      "meaning_vi": "Cỗ bài.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "leisure",
       "entertainment",
-      "hobby"
+      "leisure"
      ],
      "examples": [
       {
-       "sentence": "Please remember deck.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He shuffled the deck and began to deal.",
+       "blank_sentence": "He shuffled the ____ and began to deal.",
+       "answer": "deck",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She kept a deck of cards in her bag for long journeys.",
+       "blank_sentence": "She kept a ____ of cards in her bag for long journeys.",
        "answer": "deck",
        "accepted_answers": []
       }
@@ -1076,33 +914,32 @@
     {
      "meaning_vi": "số lệnh mà 1 nhân viên môi giới xử lý ở một thời điểm bất kỳ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "finance",
       "business"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember deck.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deck",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Trang hoàng, tô điểm.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "home",
-      "design"
+      "design",
+      "home"
      ],
      "examples": [
       {
-       "sentence": "Please remember deck.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deck",
+       "sentence": "The hall was decked with flowers for the wedding.",
+       "blank_sentence": "The hall was ____ with flowers for the wedding.",
+       "answer": "decked",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "They decked the tree with paper stars and candles.",
+       "blank_sentence": "They ____ the tree with paper stars and candles.",
+       "answer": "decked",
        "accepted_answers": []
       }
      ]
@@ -1110,16 +947,22 @@
     {
      "meaning_vi": "Đóng dàn (tàu).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "industry",
       "transportation"
      ],
      "examples": [
       {
-       "sentence": "Please remember deck.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deck",
+       "sentence": "The hull was decked with oak planks from the Baltic.",
+       "blank_sentence": "The hull was ____ with oak planks from the Baltic.",
+       "answer": "decked",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Workers decked the new ferry before it entered service.",
+       "blank_sentence": "Workers ____ the new ferry before it entered service.",
+       "answer": "decked",
        "accepted_answers": []
       }
      ]
@@ -1137,15 +980,21 @@
     {
      "meaning_vi": "Sự tuyên bố; lời tuyên bố.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "politics",
       "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember declaration.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "In a short declaration, the minister denied the rumours.",
+       "blank_sentence": "In a short ____, the minister denied the rumours.",
+       "answer": "declaration",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Her declaration of support surprised the whole committee.",
+       "blank_sentence": "Her ____ of support surprised the whole committee.",
        "answer": "declaration",
        "accepted_answers": []
       }
@@ -1154,16 +1003,22 @@
     {
      "meaning_vi": "Bản tuyên ngôn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "history",
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember declaration.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "declaration",
+       "sentence": "The Declaration of Independence was adopted in 1776.",
+       "blank_sentence": "The ____ of Independence was adopted in 1776.",
+       "answer": "Declaration",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The Universal Declaration of Human Rights was adopted in 1948.",
+       "blank_sentence": "The Universal ____ of Human Rights was adopted in 1948.",
+       "answer": "Declaration",
        "accepted_answers": []
       }
      ]
@@ -1171,15 +1026,21 @@
     {
      "meaning_vi": "Sự công bố.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
       "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember declaration.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The declaration of the election results was delayed until midnight.",
+       "blank_sentence": "The ____ of the election results was delayed until midnight.",
+       "answer": "declaration",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The company's declaration of profits pleased the shareholders.",
+       "blank_sentence": "The company's ____ of profits pleased the shareholders.",
        "answer": "declaration",
        "accepted_answers": []
       }
@@ -1188,16 +1049,14 @@
     {
      "meaning_vi": "Sự khai, lời khai; tờ khai.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "business",
-      "finance"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember declaration.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "You must fill in a customs declaration before you land.",
+       "blank_sentence": "You must fill in a customs ____ before you land.",
        "answer": "declaration",
        "accepted_answers": []
       }
@@ -1206,16 +1065,14 @@
     {
      "meaning_vi": "Sự xướng lên.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "entertainment",
-      "arts",
-      "formal"
+      "entertainment"
      ],
      "examples": [
       {
-       "sentence": "Please remember declaration.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The herald's declaration of the king's arrival silenced the hall.",
+       "blank_sentence": "The herald's ____ of the king's arrival silenced the hall.",
        "answer": "declaration",
        "accepted_answers": []
       }
@@ -1224,15 +1081,14 @@
     {
      "meaning_vi": "Câu lệnh khai báo.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "programming",
-      "education"
+      "programming"
      ],
      "examples": [
       {
-       "sentence": "Please remember declaration.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Every variable declaration must come before the line that uses it.",
+       "blank_sentence": "Every variable ____ must come before the line that uses it.",
        "answer": "declaration",
        "accepted_answers": []
       }
@@ -1242,7 +1098,7 @@
   },
   {
    "word": "dedicated",
-   "pronunciation": "/ˈdɛ.dɪ.kə.təd/",
+   "pronunciation": "ˈdɛ.dɪ.kə.təd",
    "cefr": "C1",
    "part_of_speech": [
     "A",
@@ -1252,14 +1108,14 @@
     {
      "meaning_vi": "Quá khứ và phân từ quá khứ của dedicate",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember dedicated.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She dedicated her first novel to her grandmother.",
+       "blank_sentence": "She ____ her first novel to her grandmother.",
        "answer": "dedicated",
        "accepted_answers": []
       }
@@ -1268,15 +1124,21 @@
     {
      "meaning_vi": "Tận tụy, tận tâm.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "personality"
+      "personality",
+      "work"
      ],
      "examples": [
       {
-       "sentence": "dedicated is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "He is a dedicated teacher who stays late to help his students.",
+       "blank_sentence": "He is a ____ teacher who stays late to help his students.",
+       "answer": "dedicated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The nurses were dedicated to caring for the poorest families.",
+       "blank_sentence": "The nurses were ____ to caring for the poorest families.",
        "answer": "dedicated",
        "accepted_answers": []
       }
@@ -1285,16 +1147,14 @@
     {
      "meaning_vi": "Chuyên biệt, riêng biệt.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "general",
-      "work"
+      "technology"
      ],
      "examples": [
       {
-       "sentence": "Please remember dedicated.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The lab has a dedicated computer for analysing blood samples.",
+       "blank_sentence": "The lab has a ____ computer for analysing blood samples.",
        "answer": "dedicated",
        "accepted_answers": []
       }
@@ -1313,17 +1173,23 @@
     {
      "meaning_vi": "Sự cống hiến, sự hiến dâng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
       "personality",
-      "religion",
-      "success"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "dedication is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "Her dedication to the job impressed even her critics.",
+       "blank_sentence": "Her ____ to the job impressed even her critics.",
+       "answer": "dedication",
+       "accepted_answers": [
+        "commitment"
+       ]
+      },
+      {
+       "sentence": "Learning a language takes years of patience and dedication.",
+       "blank_sentence": "Learning a language takes years of patience and ____.",
        "answer": "dedication",
        "accepted_answers": []
       }
@@ -1332,15 +1198,14 @@
     {
      "meaning_vi": "Lời đề tặng (sách... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "literature",
-      "arts"
+      "literature"
      ],
      "examples": [
       {
-       "sentence": "Please remember dedication.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The dedication on the first page read 'For my parents'.",
+       "blank_sentence": "The ____ on the first page read 'For my parents'.",
        "answer": "dedication",
        "accepted_answers": []
       }
@@ -1360,14 +1225,14 @@
     {
      "meaning_vi": "Việc làm, hành động, hành vi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember deed.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Saving the drowning boy was a brave deed.",
+       "blank_sentence": "Saving the drowning boy was a brave ____.",
        "answer": "deed",
        "accepted_answers": []
       }
@@ -1376,17 +1241,14 @@
     {
      "meaning_vi": "Kỳ công, chiến công, thành tích lớn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "success",
-      "sports",
-      "history",
-      "military"
+      "success"
      ],
      "examples": [
       {
-       "sentence": "Please remember deed.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The rescue of the whole crew was a deed long remembered.",
+       "blank_sentence": "The rescue of the whole crew was a ____ long remembered.",
        "answer": "deed",
        "accepted_answers": []
       }
@@ -1395,15 +1257,14 @@
     {
      "meaning_vi": "Văn bản, chứng thư.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "finance"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember deed.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The deed to the house is kept in a bank vault.",
+       "blank_sentence": "The ____ to the house is kept in a bank vault.",
        "answer": "deed",
        "accepted_answers": []
       }
@@ -1412,17 +1273,22 @@
     {
      "meaning_vi": "Chuyển nhượng bằng chứng thư.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
-      "finance",
-      "business"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember deed.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deed",
+       "sentence": "They deeded the farm to their son when he married.",
+       "blank_sentence": "They ____ the farm to their son when he married.",
+       "answer": "deeded",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The old man deeded half his land to the village school.",
+       "blank_sentence": "The old man ____ half his land to the village school.",
+       "answer": "deeded",
        "accepted_answers": []
       }
      ]
@@ -1440,15 +1306,15 @@
     {
      "meaning_vi": "Tưởng rằng, nghĩ rằng, cho rằng, thấy rằng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember deem.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deem",
+       "sentence": "The court deemed the evidence too weak to convict him.",
+       "blank_sentence": "The court ____ the evidence too weak to convict him.",
+       "answer": "deemed",
        "accepted_answers": []
       }
      ]
@@ -1467,30 +1333,23 @@
     {
      "meaning_vi": "Sự thiếu, sự không có, sự không đủ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember default.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "default",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự vắng mặt (không ra hầu toà).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember default.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The court entered judgment by default when he failed to appear.",
+       "blank_sentence": "The court entered judgment by ____ when he failed to appear.",
        "answer": "default",
        "accepted_answers": []
       }
@@ -1499,15 +1358,21 @@
     {
      "meaning_vi": "Sự bỏ cuộc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "competition"
+      "competition",
+      "sports"
      ],
      "examples": [
       {
-       "sentence": "Please remember default.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He lost the match by default after missing his flight.",
+       "blank_sentence": "He lost the match by ____ after missing his flight.",
+       "answer": "default",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The rules say a default in the first round means instant elimination.",
+       "blank_sentence": "The rules say a ____ in the first round means instant elimination.",
        "answer": "default",
        "accepted_answers": []
       }
@@ -1516,15 +1381,15 @@
     {
      "meaning_vi": "Không ra hầu kiện, vắng mặt (tại toà).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember default.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "default",
+       "sentence": "The defendant defaulted, and the court ruled against him.",
+       "blank_sentence": "The defendant ____, and the court ruled against him.",
+       "answer": "defaulted",
        "accepted_answers": []
       }
      ]
@@ -1532,17 +1397,22 @@
     {
      "meaning_vi": "Không trả nợ được, vỡ nợ; không trả nợ đúng kỳ hạn.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "finance",
-      "money",
-      "law"
+      "money"
      ],
      "examples": [
       {
-       "sentence": "Please remember default.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "default",
+       "sentence": "The company defaulted on its loan after sales collapsed.",
+       "blank_sentence": "The company ____ on its loan after sales collapsed.",
+       "answer": "defaulted",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Many farmers defaulted on their mortgages during the drought.",
+       "blank_sentence": "Many farmers ____ on their mortgages during the drought.",
+       "answer": "defaulted",
        "accepted_answers": []
       }
      ]
@@ -1550,16 +1420,22 @@
     {
      "meaning_vi": "Bỏ cuộc.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "sports",
       "competition"
      ],
      "examples": [
       {
-       "sentence": "Please remember default.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "default",
+       "sentence": "The champion defaulted in the third set because of a knee injury.",
+       "blank_sentence": "The champion ____ in the third set because of a knee injury.",
+       "answer": "defaulted",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Two players defaulted before the tournament had even begun.",
+       "blank_sentence": "Two players ____ before the tournament had even begun.",
+       "answer": "defaulted",
        "accepted_answers": []
       }
      ]
@@ -1567,24 +1443,17 @@
     {
      "meaning_vi": "Xử vắng mặt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember default.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "default",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
   {
    "word": "defect",
-   "pronunciation": "/ˈdi.ˌfɛkt/",
+   "pronunciation": "ˈdi.ˌfɛkt",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -1594,68 +1463,58 @@
     {
      "meaning_vi": "Thiếu sót, sai sót, nhược điểm; tật xấu, khuyết điểm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember defect.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Her only real defect is that she never listens to advice.",
+       "blank_sentence": "Her only real ____ is that she never listens to advice.",
        "answer": "defect",
-       "accepted_answers": []
+       "accepted_answers": [
+        "flaw"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự hụt; độ hụt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "engineering"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember defect.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "defect",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Số khuyết, góc khuyết.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "engineering",
-      "mathematics"
+      "science"
      ],
-     "examples": [
-      {
-       "sentence": "Research on defect.",
-       "blank_sentence": "Research on ____.",
-       "answer": "defect",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Đào ngũ; bỏ đi theo địch; bỏ đảng; (tôn giáo) bỏ đạo, bội giáo.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military",
-      "religion",
-      "politics"
+      "religion"
      ],
      "examples": [
       {
-       "sentence": "Please remember defect.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "defect",
+       "sentence": "The soldier defected to the enemy during the night.",
+       "blank_sentence": "The soldier ____ to the enemy during the night.",
+       "answer": "defected",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Two officers defected and took the plans with them.",
+       "blank_sentence": "Two officers ____ and took the plans with them.",
+       "answer": "defected",
        "accepted_answers": []
       }
      ]
@@ -1673,16 +1532,14 @@
     {
      "meaning_vi": "Người che chở, người bảo vệ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "general",
-      "social"
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember defender.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The dog was a fierce defender of the family home.",
+       "blank_sentence": "The dog was a fierce ____ of the family home.",
        "answer": "defender",
        "accepted_answers": []
       }
@@ -1691,14 +1548,14 @@
     {
      "meaning_vi": "Hậu vệ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "sports"
      ],
      "examples": [
       {
-       "sentence": "Please remember defender.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The defender blocked the shot with his knee.",
+       "blank_sentence": "The ____ blocked the shot with his knee.",
        "answer": "defender",
        "accepted_answers": []
       }
@@ -1707,14 +1564,14 @@
     {
      "meaning_vi": "Người cãi, người biện hộ, người bào chữa; luật sư.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember defender.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A public defender was appointed to represent the young man.",
+       "blank_sentence": "A public ____ was appointed to represent the young man.",
        "answer": "defender",
        "accepted_answers": []
       }
@@ -1734,15 +1591,21 @@
     {
      "meaning_vi": "Có tính chất bảo vệ, có tính chất phòng thủ, có tính chất chống giữ; để che chở, để bảo vệ, để phòng thủ.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "military"
+      "military",
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember defensive.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The soldiers built a defensive wall around the camp.",
+       "blank_sentence": "The soldiers built a ____ wall around the camp.",
+       "answer": "defensive",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The team switched to a defensive formation after scoring.",
+       "blank_sentence": "The team switched to a ____ formation after scoring.",
        "answer": "defensive",
        "accepted_answers": []
       }
@@ -1751,15 +1614,21 @@
     {
      "meaning_vi": "Thế thủ, thế phòng ngự.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "sports",
-      "military"
+      "military",
+      "sports"
      ],
      "examples": [
       {
-       "sentence": "Please remember defensive.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The army was on the defensive after the first attack.",
+       "blank_sentence": "The army was on the ____ after the first attack.",
+       "answer": "defensive",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The home side stayed on the defensive for most of the second half.",
+       "blank_sentence": "The home side stayed on the ____ for most of the second half.",
        "answer": "defensive",
        "accepted_answers": []
       }
@@ -1778,64 +1647,68 @@
     {
      "meaning_vi": "Sự thiếu hụt, sự không đầy đủ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "health"
      ],
      "examples": [
       {
-       "sentence": "Please remember deficiency.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A deficiency of vitamin D can weaken your bones.",
+       "blank_sentence": "A ____ of vitamin D can weaken your bones.",
        "answer": "deficiency",
-       "accepted_answers": []
+       "accepted_answers": [
+        "lack"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Số tiền thiếu hụt; lượng thiếu hụt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember deficiency.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The city faced a deficiency of two million dollars in its budget.",
+       "blank_sentence": "The city faced a ____ of two million dollars in its budget.",
        "answer": "deficiency",
-       "accepted_answers": []
+       "accepted_answers": [
+        "shortfall"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự thiếu sót, sự kém cỏi, sự bất tài.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember deficiency.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deficiency",
-       "accepted_answers": []
+       "sentence": "The report pointed out serious deficiencies in the training programme.",
+       "blank_sentence": "The report pointed out serious ____ in the training programme.",
+       "answer": "deficiencies",
+       "accepted_answers": [
+        "weaknesses"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Số khuyết.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "mathematics"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on deficiency.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "An electron deficiency makes this molecule unusually reactive.",
+       "blank_sentence": "An electron ____ makes this molecule unusually reactive.",
        "answer": "deficiency",
        "accepted_answers": []
       }
@@ -1854,15 +1727,21 @@
     {
      "meaning_vi": "Số tiền thiếu hụt (do chi lớn hơn thu).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "economy",
       "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember deficit.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The government is trying to reduce the budget deficit.",
+       "blank_sentence": "The government is trying to reduce the budget ____.",
+       "answer": "deficit",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The club ran a deficit for three years in a row.",
+       "blank_sentence": "The club ran a ____ for three years in a row.",
        "answer": "deficit",
        "accepted_answers": []
       }
@@ -1872,7 +1751,7 @@
   },
   {
    "word": "defy",
-   "pronunciation": "/dɪ.ˈfɑɪ/",
+   "pronunciation": "dɪ.ˈfɑɪ",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -1881,15 +1760,15 @@
     {
      "meaning_vi": "Thách, thách thức, thách đố.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "competition"
      ],
      "examples": [
       {
-       "sentence": "Please remember defy.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "defy",
+       "sentence": "The young knight defied the champion to a duel.",
+       "blank_sentence": "The young knight ____ the champion to a duel.",
+       "answer": "defied",
        "accepted_answers": []
       }
      ]
@@ -1897,16 +1776,15 @@
     {
      "meaning_vi": "Bất chấp, coi thường, không tuân theo.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "politics"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember defy.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "defy",
+       "sentence": "He defied his parents and left home at sixteen.",
+       "blank_sentence": "He ____ his parents and left home at sixteen.",
+       "answer": "defied",
        "accepted_answers": []
       }
      ]
@@ -1914,15 +1792,15 @@
     {
      "meaning_vi": "Gây khó khăn không thể vượt qua được; làm cho không thể được; không sợ, chấp tất cả.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember defy.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "defy",
+       "sentence": "The beauty of the lake defies description.",
+       "blank_sentence": "The beauty of the lake ____ description.",
+       "answer": "defies",
        "accepted_answers": []
       }
      ]
@@ -1941,17 +1819,15 @@
     {
      "meaning_vi": "Người đại biểu, người đại diện.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "politics",
-      "work",
-      "government"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember delegate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "delegate",
+       "sentence": "Each state sent two delegates to the national conference.",
+       "blank_sentence": "Each state sent two ____ to the national conference.",
+       "answer": "delegates",
        "accepted_answers": []
       }
      ]
@@ -1959,16 +1835,21 @@
     {
      "meaning_vi": "Người được uỷ nhiệm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
       "management",
-      "business"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "delegate is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "He attended the summit as a delegate from the health ministry.",
+       "blank_sentence": "He attended the summit as a ____ from the health ministry.",
+       "answer": "delegate",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The manager briefed her delegate before the talks began.",
+       "blank_sentence": "The manager briefed her ____ before the talks began.",
        "answer": "delegate",
        "accepted_answers": []
       }
@@ -1977,33 +1858,24 @@
     {
      "meaning_vi": "Phái đoàn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "politics",
-      "travel",
-      "government"
+      "politics"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember delegate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "delegate",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Cử làm đại biểu.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember delegate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "delegate",
+       "sentence": "The union delegated three members to speak at the hearing.",
+       "blank_sentence": "The union ____ three members to speak at the hearing.",
+       "answer": "delegated",
        "accepted_answers": []
       }
      ]
@@ -2011,16 +1883,22 @@
     {
      "meaning_vi": "Uỷ quyền, uỷ thác, giao phó.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "management"
+      "management",
+      "work"
      ],
      "examples": [
       {
-       "sentence": "delegate is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "A good manager knows how to delegate routine tasks.",
+       "blank_sentence": "A good manager knows how to ____ routine tasks.",
        "answer": "delegate",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She delegated the paperwork to her assistant for the week.",
+       "blank_sentence": "She ____ the paperwork to her assistant for the week.",
+       "answer": "delegated",
        "accepted_answers": []
       }
      ]
@@ -2038,16 +1916,14 @@
     {
      "meaning_vi": "Phái đoàn, đoàn đại biểu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "politics",
-      "travel",
-      "government"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember delegation.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A delegation of teachers visited the school in Hanoi.",
+       "blank_sentence": "A ____ of teachers visited the school in Hanoi.",
        "answer": "delegation",
        "accepted_answers": []
       }
@@ -2056,14 +1932,14 @@
     {
      "meaning_vi": "Sự cử đại biểu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember delegation.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The delegation of members to the conference was left to the regional office.",
+       "blank_sentence": "The ____ of members to the conference was left to the regional office.",
        "answer": "delegation",
        "accepted_answers": []
       }
@@ -2072,15 +1948,21 @@
     {
      "meaning_vi": "Sự uỷ quyền, sự uỷ thác.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "management",
       "work"
      ],
      "examples": [
       {
-       "sentence": "Please remember delegation.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Good managers understand the value of delegation.",
+       "blank_sentence": "Good managers understand the value of ____.",
+       "answer": "delegation",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Effective delegation frees up time for planning.",
+       "blank_sentence": "Effective ____ frees up time for planning.",
        "answer": "delegation",
        "accepted_answers": []
       }
@@ -2099,16 +1981,14 @@
     {
      "meaning_vi": "Gạch đi, xoá đi, bỏ đi.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "general",
-      "computing"
+      "technology"
      ],
      "examples": [
       {
-       "sentence": "Please remember delete.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Please delete that file before you shut down the computer.",
+       "blank_sentence": "Please ____ that file before you shut down the computer.",
        "answer": "delete",
        "accepted_answers": []
       }
@@ -2118,7 +1998,7 @@
   },
   {
    "word": "delicate",
-   "pronunciation": "/ˈdɛ.lɪ.kət/",
+   "pronunciation": "ˈdɛ.lɪ.kət",
    "cefr": "C1",
    "part_of_speech": [
     "A"
@@ -2127,14 +2007,14 @@
     {
      "meaning_vi": "Thanh nhã, thanh tú, thánh thú.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "appearance"
      ],
      "examples": [
       {
-       "sentence": "Please remember delicate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She has delicate features and a quiet smile.",
+       "blank_sentence": "She has ____ features and a quiet smile.",
        "answer": "delicate",
        "accepted_answers": []
       }
@@ -2143,32 +2023,39 @@
     {
      "meaning_vi": "Mỏng manh, mảnh khảnh, mảnh dẻ; dễ vỡ (đồ thuỷ tinh... ).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
-      "appearance"
+      "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember delicate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "These glasses are delicate, so wash them by hand.",
+       "blank_sentence": "These glasses are ____, so wash them by hand.",
        "answer": "delicate",
-       "accepted_answers": []
+       "accepted_answers": [
+        "fragile"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Tinh vi, tinh xảo, tinh tế; khéo léo, nhẹ nhàng; mềm mại.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "design",
       "arts"
      ],
      "examples": [
       {
-       "sentence": "Please remember delicate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The box was decorated with delicate patterns in gold.",
+       "blank_sentence": "The box was decorated with ____ patterns in gold.",
+       "answer": "delicate",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She does delicate work with tiny brushes and thin paint.",
+       "blank_sentence": "She does ____ work with tiny brushes and thin paint.",
        "answer": "delicate",
        "accepted_answers": []
       }
@@ -2177,15 +2064,23 @@
     {
      "meaning_vi": "Tế nhị, khó xử.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "social",
       "relationships"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through delicate.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "Sex education is a delicate subject in some families.",
+       "blank_sentence": "Sex education is a ____ subject in some families.",
+       "answer": "delicate",
+       "accepted_answers": [
+        "sensitive"
+       ]
+      },
+      {
+       "sentence": "The negotiations reached a delicate stage last night.",
+       "blank_sentence": "The negotiations reached a ____ stage last night.",
        "answer": "delicate",
        "accepted_answers": []
       }
@@ -2194,14 +2089,14 @@
     {
      "meaning_vi": "Lịch thiệp, khéo (trong cách đối xử), nhã nhặn, tế nhị, ý tứ.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through delicate.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "He found a delicate way to refuse the invitation.",
+       "blank_sentence": "He found a ____ way to refuse the invitation.",
        "answer": "delicate",
        "accepted_answers": []
       }
@@ -2210,15 +2105,14 @@
     {
      "meaning_vi": "Nhẹ, nhạt, phơn phớt (màu).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "design",
-      "arts"
+      "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember delicate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The walls were painted a delicate shade of pink.",
+       "blank_sentence": "The walls were painted a ____ shade of pink.",
        "answer": "delicate",
        "accepted_answers": []
       }
@@ -2227,15 +2121,14 @@
     {
      "meaning_vi": "Nhạy cảm, thính, nhạy.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "body",
-      "feelings"
+      "body"
      ],
      "examples": [
       {
-       "sentence": "Please remember delicate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Dogs have a delicate sense of smell.",
+       "blank_sentence": "Dogs have a ____ sense of smell.",
        "answer": "delicate",
        "accepted_answers": []
       }
@@ -2244,16 +2137,14 @@
     {
      "meaning_vi": "Ngon; thanh cảnh.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "food",
-      "restaurant",
-      "cooking"
+      "food"
      ],
      "examples": [
       {
-       "sentence": "Please remember delicate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The soup had a delicate flavour of ginger.",
+       "blank_sentence": "The soup had a ____ flavour of ginger.",
        "answer": "delicate",
        "accepted_answers": []
       }
@@ -2262,15 +2153,14 @@
     {
      "meaning_vi": "Nâng niu chiều chuộng, cảnh vẻ, yểu điệu, ẻo lả mềm yếu.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "appearance",
-      "feelings"
+      "appearance"
      ],
      "examples": [
       {
-       "sentence": "Please remember delicate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He treated her like a delicate flower that might break.",
+       "blank_sentence": "He treated her like a ____ flower that might break.",
        "answer": "delicate",
        "accepted_answers": []
       }
@@ -2279,26 +2169,17 @@
     {
      "meaning_vi": "Vui sướng, vui thích, khoái trí.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "emotions",
-      "leisure"
+      "feelings"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember delicate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "delicate",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
   {
    "word": "delighted",
-   "pronunciation": "/dɪ.ˈlɑɪ.təd/",
+   "pronunciation": "dɪ.ˈlɑɪ.təd",
    "cefr": "B2",
    "part_of_speech": [
     "A",
@@ -2308,14 +2189,14 @@
     {
      "meaning_vi": "Quá khứ và phân từ quá khứ của delight",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember delighted.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The magic show delighted the children.",
+       "blank_sentence": "The magic show ____ the children.",
        "answer": "delighted",
        "accepted_answers": []
       }
@@ -2324,15 +2205,23 @@
     {
      "meaning_vi": "Vui mừng, hài lòng.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "emotions"
+      "emotions",
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember delighted.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She was delighted with her exam results.",
+       "blank_sentence": "She was ____ with her exam results.",
+       "answer": "delighted",
+       "accepted_answers": [
+        "thrilled"
+       ]
+      },
+      {
+       "sentence": "We are delighted to welcome you to our home.",
+       "blank_sentence": "We are ____ to welcome you to our home.",
        "answer": "delighted",
        "accepted_answers": []
       }
@@ -2351,15 +2240,21 @@
     {
      "meaning_vi": "Nền dân chủ, chế độ dân chủ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember democracy.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Democracy depends on free elections and a free press.",
+       "blank_sentence": "____ depends on free elections and a free press.",
+       "answer": "Democracy",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The country moved towards democracy after years of military rule.",
+       "blank_sentence": "The country moved towards ____ after years of military rule.",
        "answer": "democracy",
        "accepted_answers": []
       }
@@ -2368,15 +2263,14 @@
     {
      "meaning_vi": "Nước (theo chế độ) dân chủ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "politics",
-      "government"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember democracy.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "India is the largest democracy in the world.",
+       "blank_sentence": "India is the largest ____ in the world.",
        "answer": "democracy",
        "accepted_answers": []
       }
@@ -2385,24 +2279,17 @@
     {
      "meaning_vi": "(Democracy) cương lĩnh đảng Dân chủ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "politics"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember democracy.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "democracy",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
   {
    "word": "democratic",
-   "pronunciation": "/ˌdɛ.mə.ˈkræ.tɪk/",
+   "pronunciation": "ˌdɛ.mə.ˈkræ.tɪk",
    "cefr": "B2",
    "part_of_speech": [
     "A"
@@ -2411,15 +2298,21 @@
     {
      "meaning_vi": "Dân chủ.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember democratic.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The club makes decisions in a democratic way.",
+       "blank_sentence": "The club makes decisions in a ____ way.",
+       "answer": "democratic",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "They demanded free and democratic elections.",
+       "blank_sentence": "They demanded free and ____ elections.",
        "answer": "democratic",
        "accepted_answers": []
       }
@@ -2438,15 +2331,14 @@
     {
      "meaning_vi": "Ma quỷ, yêu ma, ma quái.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "religion",
-      "folklore"
+      "religion"
      ],
      "examples": [
       {
-       "sentence": "Please remember demon.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The villagers believed a demon lived in the cave.",
+       "blank_sentence": "The villagers believed a ____ lived in the cave.",
        "answer": "demon",
        "accepted_answers": []
       }
@@ -2455,16 +2347,21 @@
     {
      "meaning_vi": "Người độc ác, người ác hiểm, người hung ác.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "social",
-      "personality"
+      "personality",
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Please remember demon.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "In the story, the king is a demon who enjoys causing pain.",
+       "blank_sentence": "In the story, the king is a ____ who enjoys causing pain.",
+       "answer": "demon",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Her old boss was a demon who shouted at everyone.",
+       "blank_sentence": "Her old boss was a ____ who shouted at everyone.",
        "answer": "demon",
        "accepted_answers": []
       }
@@ -2473,15 +2370,14 @@
     {
      "meaning_vi": "Thằng bé tinh khôn quỷ quái.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
-      "family"
+      "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember demon.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "That little demon has hidden my keys again.",
+       "blank_sentence": "That little ____ has hidden my keys again.",
        "answer": "demon",
        "accepted_answers": []
       }
@@ -2491,7 +2387,7 @@
   },
   {
    "word": "demonstration",
-   "pronunciation": "/ˌdɛ.mən.ˈstreɪ.ʃən/",
+   "pronunciation": "ˌdɛ.mən.ˈstreɪ.ʃən",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -2500,31 +2396,39 @@
     {
      "meaning_vi": "Sự thể hiện, sự biểu hiện.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember demonstration.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The vote was a clear demonstration of public anger.",
+       "blank_sentence": "The vote was a clear ____ of public anger.",
        "answer": "demonstration",
-       "accepted_answers": []
+       "accepted_answers": [
+        "show"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự chứng minh, sự thuyết minh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
       "science"
      ],
      "examples": [
       {
-       "sentence": "Studying demonstration helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "The teacher gave a demonstration of the experiment.",
+       "blank_sentence": "The teacher gave a ____ of the experiment.",
+       "answer": "demonstration",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She watched a demonstration of the new printing machine.",
+       "blank_sentence": "She watched a ____ of the new printing machine.",
        "answer": "demonstration",
        "accepted_answers": []
       }
@@ -2533,16 +2437,14 @@
     {
      "meaning_vi": "Luận chứng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "science",
-      "law"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Studying demonstration helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "The lawyer gave a convincing demonstration that the contract had been broken.",
+       "blank_sentence": "The lawyer gave a convincing ____ that the contract had been broken.",
        "answer": "demonstration",
        "accepted_answers": []
       }
@@ -2551,31 +2453,32 @@
     {
      "meaning_vi": "Cuộc biểu tình, cuộc biểu tình tuần hành, cuộc biểu dương lực lượng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "politics",
-      "social"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember demonstration.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Thousands joined a peaceful demonstration against the new law.",
+       "blank_sentence": "Thousands joined a peaceful ____ against the new law.",
        "answer": "demonstration",
-       "accepted_answers": []
+       "accepted_answers": [
+        "protest"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Cuộc thao diễn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember demonstration.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The troops held a demonstration of their new weapons near the border.",
+       "blank_sentence": "The troops held a ____ of their new weapons near the border.",
        "answer": "demonstration",
        "accepted_answers": []
       }
@@ -2585,7 +2488,7 @@
   },
   {
    "word": "denial",
-   "pronunciation": "/dɪ.ˈnɑɪ.əl/",
+   "pronunciation": "dɪ.ˈnɑɪ.əl",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -2594,15 +2497,14 @@
     {
      "meaning_vi": "Sự từ chối, sự khước từ; sự phủ nhận.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember denial.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "His denial of the charges surprised no one.",
+       "blank_sentence": "His ____ of the charges surprised no one.",
        "answer": "denial",
        "accepted_answers": []
       }
@@ -2611,30 +2513,32 @@
     {
      "meaning_vi": "Sự từ chối không cho (ai cái gì).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember denial.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The denial of a visa ruined her plans.",
+       "blank_sentence": "The ____ of a visa ruined her plans.",
        "answer": "denial",
-       "accepted_answers": []
+       "accepted_answers": [
+        "refusal"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự chối, sự không nhận.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember denial.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She is still in denial about her son's death.",
+       "blank_sentence": "She is still in ____ about her son's death.",
        "answer": "denial",
        "accepted_answers": []
       }
@@ -2653,16 +2557,22 @@
     {
      "meaning_vi": "Tố cáo, tố giác, vạch mặt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "crime"
+      "crime",
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember denounce.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "denounce",
+       "sentence": "A former employee denounced the manager to the tax office.",
+       "blank_sentence": "A former employee ____ the manager to the tax office.",
+       "answer": "denounced",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Two neighbours denounced him to the police.",
+       "blank_sentence": "Two neighbours ____ him to the police.",
+       "answer": "denounced",
        "accepted_answers": []
       }
      ]
@@ -2670,34 +2580,49 @@
     {
      "meaning_vi": "Lên án; phản đối kịch liệt; lăng mạ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "politics"
+      "politics",
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through denounce.",
-       "blank_sentence": "Meeting friends through ____.",
-       "answer": "denounce",
-       "accepted_answers": []
+       "sentence": "World leaders denounced the attack on the hospital.",
+       "blank_sentence": "World leaders ____ the attack on the hospital.",
+       "answer": "denounced",
+       "accepted_answers": [
+        "condemned"
+       ]
+      },
+      {
+       "sentence": "The bishop denounced the sale of the ancient church.",
+       "blank_sentence": "The bishop ____ the sale of the ancient church.",
+       "answer": "denounced",
+       "accepted_answers": [
+        "condemned"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Tuyên bố bãi ước.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
-      "politics",
-      "military"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember denounce.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "denounce",
+       "sentence": "The two countries denounced the treaty in 1938.",
+       "blank_sentence": "The two countries ____ the treaty in 1938.",
+       "answer": "denounced",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The government denounced the trade agreement after the talks failed.",
+       "blank_sentence": "The government ____ the trade agreement after the talks failed.",
+       "answer": "denounced",
        "accepted_answers": []
       }
      ]
@@ -2705,42 +2630,26 @@
     {
      "meaning_vi": "Báo trước (tai họa); đe dọa, hăm dọa (trả thù).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember denounce.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "denounce",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Công bố, tuyên bố.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "formal",
-      "communication",
-      "media"
+      "formal"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember denounce.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "denounce",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
   {
    "word": "dense",
-   "pronunciation": "/ˈdɛnts/",
+   "pronunciation": "ˈdɛnts",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -2749,49 +2658,57 @@
     {
      "meaning_vi": "Dày đặc, chặt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "nature",
-      "general"
+      "nature"
      ],
      "examples": [
       {
-       "sentence": "Plants and dense.",
-       "blank_sentence": "Plants and ____.",
+       "sentence": "The forest was so dense that we lost the path.",
+       "blank_sentence": "The forest was so ____ that we lost the path.",
        "answer": "dense",
-       "accepted_answers": []
+       "accepted_answers": [
+        "thick"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Đông đúc; rậm rạp.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "nature",
       "urban"
      ],
      "examples": [
       {
-       "sentence": "Plants and dense.",
-       "blank_sentence": "Plants and ____.",
+       "sentence": "Traffic is heavy in this dense part of the city.",
+       "blank_sentence": "Traffic is heavy in this ____ part of the city.",
        "answer": "dense",
        "accepted_answers": []
+      },
+      {
+       "sentence": "Reeds grew dense along the bank of the river.",
+       "blank_sentence": "Reeds grew ____ along the bank of the river.",
+       "answer": "dense",
+       "accepted_answers": [
+        "thick"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Đần độn, ngu đần.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "informal"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember dense.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He can be a bit dense when it comes to money.",
+       "blank_sentence": "He can be a bit ____ when it comes to money.",
        "answer": "dense",
        "accepted_answers": []
       }
@@ -2808,34 +2725,16 @@
    ],
    "senses": [
     {
-     "meaning_vi": "Răng.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "body"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember density.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "density",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
      "meaning_vi": "Mật độ, độ dày đặc",
      "pos": "N",
      "source": "manual review",
      "context_labels": [
-      "science",
-      "physics"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on density.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "Water has a higher density than ice.",
+       "blank_sentence": "Water has a higher ____ than ice.",
        "answer": "density",
        "accepted_answers": []
       }
@@ -2845,7 +2744,7 @@
   },
   {
    "word": "depart",
-   "pronunciation": "/dɪ.ˈpɑːrt/",
+   "pronunciation": "dɪ.ˈpɑːrt",
    "cefr": "B2",
    "part_of_speech": [
     "V"
@@ -2854,16 +2753,22 @@
     {
      "meaning_vi": "Rời khỏi, ra đi, khởi hành.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "travel",
-      "transportation"
+      "transportation",
+      "travel"
      ],
      "examples": [
       {
-       "sentence": "depart is needed for trips.",
-       "blank_sentence": "____ is needed for trips.",
-       "answer": "depart",
+       "sentence": "The train departs from platform three at noon.",
+       "blank_sentence": "The train ____ from platform three at noon.",
+       "answer": "departs",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "We departed early to avoid the traffic.",
+       "blank_sentence": "We ____ early to avoid the traffic.",
+       "answer": "departed",
        "accepted_answers": []
       }
      ]
@@ -2871,17 +2776,15 @@
     {
      "meaning_vi": "Chết.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "formal",
-      "health",
-      "death"
+      "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember depart.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "depart",
+       "sentence": "The old king departed peacefully in his sleep.",
+       "blank_sentence": "The old king ____ peacefully in his sleep.",
+       "answer": "departed",
        "accepted_answers": []
       }
      ]
@@ -2889,15 +2792,14 @@
     {
      "meaning_vi": "Sao lãng; đi trệch, lạc (đề).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "education"
      ],
      "examples": [
       {
-       "sentence": "Please remember depart.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Let us not depart from the main point.",
+       "blank_sentence": "Let us not ____ from the main point.",
        "answer": "depart",
        "accepted_answers": []
       }
@@ -2906,35 +2808,24 @@
     {
      "meaning_vi": "; (từ cổ, nghĩa cổ) rời khỏi, cáo biệt, ra về.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "formal",
-      "general",
-      "literature"
+      "formal"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember depart.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "depart",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Từ giã (cõi đời).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "formal",
-      "health",
-      "death"
+      "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember depart.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "depart",
+       "sentence": "She departed this world at the age of ninety.",
+       "blank_sentence": "She ____ this world at the age of ninety.",
+       "answer": "departed",
        "accepted_answers": []
       }
      ]
@@ -2952,15 +2843,14 @@
     {
      "meaning_vi": "Sự phụ thuộc, sự tuỳ thuộc, sự tuỳ theo; tính phụ thuộc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember dependence.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Doctors warn that long-term dependence on sleeping pills can be dangerous.",
+       "blank_sentence": "Doctors warn that long-term ____ on sleeping pills can be dangerous.",
        "answer": "dependence",
        "accepted_answers": []
       }
@@ -2969,16 +2859,28 @@
     {
      "meaning_vi": "Sự dựa vào, sự ỷ vào; sự nương tựa; chỗ dựa, chỗ nương tựa (để sống).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "family",
+      "relationships",
       "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember dependence.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "As she grew older, her dependence on her parents slowly decreased.",
+       "blank_sentence": "As she grew older, her ____ on her parents slowly decreased.",
+       "answer": "dependence",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Financial dependence on a partner can make it hard to leave an unhappy relationship.",
+       "blank_sentence": "Financial ____ on a partner can make it hard to leave an unhappy relationship.",
+       "answer": "dependence",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "His illness left him with a complete dependence on his sister for daily care.",
+       "blank_sentence": "His illness left him with a complete ____ on his sister for daily care.",
        "answer": "dependence",
        "accepted_answers": []
       }
@@ -2987,25 +2889,17 @@
     {
      "meaning_vi": "Sự tin, sự tin cậy.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "relationships",
-      "feelings"
+      "relationships"
      ],
-     "examples": [
-      {
-       "sentence": "dependence affects family life.",
-       "blank_sentence": "____ affects family life.",
-       "answer": "dependence",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
   {
    "word": "dependent",
-   "pronunciation": "/dɪ.ˈpɛn.dənt/",
+   "pronunciation": "dɪ.ˈpɛn.dənt",
    "cefr": "B2",
    "part_of_speech": [
     "A",
@@ -3015,15 +2909,15 @@
     {
      "meaning_vi": "Người phụ thuộc, người tuỳ thuộc (vào người khác).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "family"
      ],
      "examples": [
       {
-       "sentence": "dependent is useful at home.",
-       "blank_sentence": "____ is useful at home.",
-       "answer": "dependent",
+       "sentence": "She has two young dependents and cannot work full-time.",
+       "blank_sentence": "She has two young ____ and cannot work full-time.",
+       "answer": "dependents",
        "accepted_answers": []
       }
      ]
@@ -3031,15 +2925,14 @@
     {
      "meaning_vi": "Người dưới, người hầu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "history"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "dependent is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The household accounts list every dependent, from the cook to the stable boy.",
+       "blank_sentence": "The household accounts list every ____, from the cook to the stable boy.",
        "answer": "dependent",
        "accepted_answers": []
       }
@@ -3048,16 +2941,15 @@
     {
      "meaning_vi": "Người sống dựa (vào người khác); người nhà (sống dựa vào lao động chính).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "family",
-      "finance"
+      "family"
      ],
      "examples": [
       {
-       "sentence": "dependent is useful at home.",
-       "blank_sentence": "____ is useful at home.",
-       "answer": "dependent",
+       "sentence": "He earns barely enough to feed his three dependents.",
+       "blank_sentence": "He earns barely enough to feed his three ____.",
+       "answer": "dependents",
        "accepted_answers": []
       }
      ]
@@ -3065,14 +2957,14 @@
     {
      "meaning_vi": "Người được bảo hộ, người được che chở.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember dependent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Under this policy, a dependent is covered by the main member's insurance.",
+       "blank_sentence": "Under this policy, a ____ is covered by the main member's insurance.",
        "answer": "dependent",
        "accepted_answers": []
       }
@@ -3081,14 +2973,14 @@
     {
      "meaning_vi": "Phụ thuộc, lệ thuộc.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember dependent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The island's economy is still dependent on tourism.",
+       "blank_sentence": "The island's economy is still ____ on tourism.",
        "answer": "dependent",
        "accepted_answers": []
       }
@@ -3097,15 +2989,14 @@
     {
      "meaning_vi": "Dựa vào, ỷ vào.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "relationships",
-      "general"
+      "relationships"
      ],
      "examples": [
       {
-       "sentence": "dependent affects family life.",
-       "blank_sentence": "____ affects family life.",
+       "sentence": "She has become dependent on her friends for emotional support.",
+       "blank_sentence": "She has become ____ on her friends for emotional support.",
        "answer": "dependent",
        "accepted_answers": []
       }
@@ -3115,7 +3006,7 @@
   },
   {
    "word": "depict",
-   "pronunciation": "/dɪ.ˈpɪkt/",
+   "pronunciation": "dɪ.ˈpɪkt",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -3124,15 +3015,15 @@
     {
      "meaning_vi": "Vẽ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "arts"
      ],
      "examples": [
       {
-       "sentence": "Please remember depict.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "depict",
+       "sentence": "The mural depicts a busy market scene at dawn.",
+       "blank_sentence": "The mural ____ a busy market scene at dawn.",
+       "answer": "depicts",
        "accepted_answers": []
       }
      ]
@@ -3140,16 +3031,15 @@
     {
      "meaning_vi": "Tả, miêu tả.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "literature",
-      "arts"
+      "literature"
      ],
      "examples": [
       {
-       "sentence": "Please remember depict.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "depict",
+       "sentence": "In the first chapter, the writer depicts the city as a cold, lonely place.",
+       "blank_sentence": "In the first chapter, the writer ____ the city as a cold, lonely place.",
+       "answer": "depicts",
        "accepted_answers": []
       }
      ]
@@ -3168,31 +3058,24 @@
     {
      "meaning_vi": "Sự dàn quân, sự dàn trận, sự triển khai.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember deploy.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deploy",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Dàn quân, dàn trận, triển khai.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember deploy.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deploy",
+       "sentence": "The government deployed troops along the northern border.",
+       "blank_sentence": "The government ____ troops along the northern border.",
+       "answer": "deployed",
        "accepted_answers": []
       }
      ]
@@ -3200,16 +3083,14 @@
     {
      "meaning_vi": "triển khai, ứng dụng, đưa vào sử dụng",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "work",
-      "business"
+      "technology"
      ],
      "examples": [
       {
-       "sentence": "Please remember deploy.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The company plans to deploy the new software next month.",
+       "blank_sentence": "The company plans to ____ the new software next month.",
        "answer": "deploy",
        "accepted_answers": []
       }
@@ -3228,15 +3109,14 @@
     {
      "meaning_vi": "Sự dàn quân, sự triển khai.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "technology"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember deployment.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The deployment of extra troops raised tensions in the region.",
+       "blank_sentence": "The ____ of extra troops raised tensions in the region.",
        "answer": "deployment",
        "accepted_answers": []
       }
@@ -3246,7 +3126,7 @@
   },
   {
    "word": "deposit",
-   "pronunciation": "/dɪ.ˈpɑː.zət/",
+   "pronunciation": "dɪ.ˈpɑː.zət",
    "cefr": "B2",
    "part_of_speech": [
     "N",
@@ -3256,17 +3136,22 @@
     {
      "meaning_vi": "Vật gửi, tiền gửi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "finance",
-      "money",
-      "banking"
+      "money"
      ],
      "examples": [
       {
-       "sentence": "Please remember deposit.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She made a deposit of two hundred dollars into her savings account.",
+       "blank_sentence": "She made a ____ of two hundred dollars into her savings account.",
        "answer": "deposit",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Bank deposits rose sharply after the new interest rate was announced.",
+       "blank_sentence": "Bank ____ rose sharply after the new interest rate was announced.",
+       "answer": "deposits",
        "accepted_answers": []
       }
      ]
@@ -3274,17 +3159,14 @@
     {
      "meaning_vi": "Tiền ký quỹ, tiền đặt cọc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "finance",
-      "money",
-      "shopping",
-      "law"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember deposit.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "We paid a deposit on the flat before signing the contract.",
+       "blank_sentence": "We paid a ____ on the flat before signing the contract.",
        "answer": "deposit",
        "accepted_answers": []
       }
@@ -3293,15 +3175,14 @@
     {
      "meaning_vi": "Chất lắng, vật lắng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "chemistry"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on deposit.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "A thick deposit of mud was left along the riverbank.",
+       "blank_sentence": "A thick ____ of mud was left along the riverbank.",
        "answer": "deposit",
        "accepted_answers": []
       }
@@ -3310,16 +3191,22 @@
     {
      "meaning_vi": "Khoáng sản; mỏ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "mining",
       "industry"
      ],
      "examples": [
       {
-       "sentence": "Please remember deposit.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Geologists found a large deposit of copper in the hills.",
+       "blank_sentence": "Geologists found a large ____ of copper in the hills.",
        "answer": "deposit",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The country's mineral deposits attract foreign mining companies.",
+       "blank_sentence": "The country's mineral ____ attract foreign mining companies.",
+       "answer": "deposits",
        "accepted_answers": []
       }
      ]
@@ -3327,17 +3214,22 @@
     {
      "meaning_vi": "Gửi (tiền, đồ vật... ), gửi (tiền) ở ngân hàng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "finance",
-      "money",
-      "banking"
+      "money"
      ],
      "examples": [
       {
-       "sentence": "Please remember deposit.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deposit",
+       "sentence": "He deposits his wages at the bank every Friday.",
+       "blank_sentence": "He ____ his wages at the bank every Friday.",
+       "answer": "deposits",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She deposited the cheque on her way to work.",
+       "blank_sentence": "She ____ the cheque on her way to work.",
+       "answer": "deposited",
        "accepted_answers": []
       }
      ]
@@ -3345,17 +3237,15 @@
     {
      "meaning_vi": "Gửi (tiền) ký quỹ, đặt cọc.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "finance",
-      "money",
-      "business"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember deposit.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deposit",
+       "sentence": "They deposited ten percent of the price to reserve the house.",
+       "blank_sentence": "They ____ ten percent of the price to reserve the house.",
+       "answer": "deposited",
        "accepted_answers": []
       }
      ]
@@ -3363,16 +3253,15 @@
     {
      "meaning_vi": "Làm lắng đọng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "chemistry"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on deposit.",
-       "blank_sentence": "Research on ____.",
-       "answer": "deposit",
+       "sentence": "The flood deposited a layer of silt across the fields.",
+       "blank_sentence": "The flood ____ a layer of silt across the fields.",
+       "answer": "deposited",
        "accepted_answers": []
       }
      ]
@@ -3380,15 +3269,15 @@
     {
      "meaning_vi": "Đặt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember deposit.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deposit",
+       "sentence": "He deposited the heavy box on the kitchen table.",
+       "blank_sentence": "He ____ the heavy box on the kitchen table.",
+       "answer": "deposited",
        "accepted_answers": []
       }
      ]
@@ -3396,16 +3285,15 @@
     {
      "meaning_vi": "Đẻ (trứng) (ở đâu).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "animals",
-      "farming"
+      "animals"
      ],
      "examples": [
       {
-       "sentence": "Please remember deposit.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deposit",
+       "sentence": "The female turtle deposits her eggs in the warm sand.",
+       "blank_sentence": "The female turtle ____ her eggs in the warm sand.",
+       "answer": "deposits",
        "accepted_answers": []
       }
      ]
@@ -3414,7 +3302,7 @@
   },
   {
    "word": "depression",
-   "pronunciation": "/dɪ.ˈprɛ.ʃən/",
+   "pronunciation": "dɪ.ˈprɛ.ʃən",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -3423,15 +3311,14 @@
     {
      "meaning_vi": "Chỗ lõm, chỗ đất lún, chỗ sụt xuống.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "geography",
-      "nature"
+      "geography"
      ],
      "examples": [
       {
-       "sentence": "Please remember depression.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The ball rolled into a shallow depression in the grass.",
+       "blank_sentence": "The ball rolled into a shallow ____ in the grass.",
        "answer": "depression",
        "accepted_answers": []
       }
@@ -3440,16 +3327,21 @@
     {
      "meaning_vi": "Sự chán nản, sự ngã lòng; sự buồn rầu, sự phiền muộn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "psychology",
-      "feelings",
-      "health"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember depression.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He sank into a deep depression after losing his job.",
+       "blank_sentence": "He sank into a deep ____ after losing his job.",
+       "answer": "depression",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Her doctor said the depression could be treated with therapy and exercise.",
+       "blank_sentence": "Her doctor said the ____ could be treated with therapy and exercise.",
        "answer": "depression",
        "accepted_answers": []
       }
@@ -3458,16 +3350,14 @@
     {
      "meaning_vi": "Tình trạng đình đốn, tình trạng trì trệ, tình trạng đình trệ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "economy",
-      "business",
-      "finance"
+      "economy"
      ],
      "examples": [
       {
-       "sentence": "Please remember depression.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The town never recovered from the depression that followed the war.",
+       "blank_sentence": "The town never recovered from the ____ that followed the war.",
        "answer": "depression",
        "accepted_answers": []
       }
@@ -3476,31 +3366,30 @@
     {
      "meaning_vi": "Sự suy yếu, sự suy nhược, sự sút kém (về thể lực).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health"
      ],
-     "examples": [
-      {
-       "sentence": "Regular exercise helps depression good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
-       "answer": "depression",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự giảm giá, sự sụt giá.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "economy",
       "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember depression.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A sharp depression in share prices wiped out many small investors.",
+       "blank_sentence": "A sharp ____ in share prices wiped out many small investors.",
+       "answer": "depression",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The depression of coffee prices forced farmers to sell their land.",
+       "blank_sentence": "The ____ of coffee prices forced farmers to sell their land.",
        "answer": "depression",
        "accepted_answers": []
       }
@@ -3509,15 +3398,14 @@
     {
      "meaning_vi": "Sự nén xuống, sự đẩy xuống, sự hạ xuống.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "general"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on depression.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "A gentle depression of the brake pedal brings the car to a stop.",
+       "blank_sentence": "A gentle ____ of the brake pedal brings the car to a stop.",
        "answer": "depression",
        "accepted_answers": []
       }
@@ -3526,49 +3414,32 @@
     {
      "meaning_vi": "Sự hạ (giọng).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "music"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember depression.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "depression",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
-     "meaning_vi": ", (toán học) sự giảm, sự hạ thấp.",
+     "meaning_vi": "(toán học) sự giảm, sự hạ thấp.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "mathematics"
+      "science"
      ],
-     "examples": [
-      {
-       "sentence": "Research on depression.",
-       "blank_sentence": "Research on ____.",
-       "answer": "depression",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Góc nổi, phù giác.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "mathematics",
-      "geometry"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on depression.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "The surveyor measured the angle of depression from the hilltop to the bridge.",
+       "blank_sentence": "The surveyor measured the angle of ____ from the hilltop to the bridge.",
        "answer": "depression",
        "accepted_answers": []
       }
@@ -3587,16 +3458,15 @@
     {
      "meaning_vi": "Lấy đi, cướp đi, tước đoạt, cướp đoạt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "crime"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember deprive.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deprive",
+       "sentence": "The new law deprives many workers of their right to a pension.",
+       "blank_sentence": "The new law ____ many workers of their right to a pension.",
+       "answer": "deprives",
        "accepted_answers": []
       }
      ]
@@ -3604,16 +3474,15 @@
     {
      "meaning_vi": "Cách chức (mục sư... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "religion",
-      "work"
+      "religion"
      ],
      "examples": [
       {
-       "sentence": "Please remember deprive.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deprive",
+       "sentence": "The bishop deprived the priest of his position after the scandal.",
+       "blank_sentence": "The bishop ____ the priest of his position after the scandal.",
+       "answer": "deprived",
        "accepted_answers": []
       }
      ]
@@ -3622,7 +3491,7 @@
   },
   {
    "word": "deputy",
-   "pronunciation": "/ˈdɛ.pjə.ti/",
+   "pronunciation": "ˈdɛ.pjə.ti",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -3631,17 +3500,14 @@
     {
      "meaning_vi": "Người được uỷ quyền, người thay quyền; người thay mặt, đại biểu, đại diện.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "management",
-      "work",
-      "government",
-      "politics"
+      "management"
      ],
      "examples": [
       {
-       "sentence": "Please remember deputy.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She sent her deputy to attend the meeting in her place.",
+       "blank_sentence": "She sent her ____ to attend the meeting in her place.",
        "answer": "deputy",
        "accepted_answers": []
       }
@@ -3650,15 +3516,21 @@
     {
      "meaning_vi": "Phó.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "work",
       "management"
      ],
      "examples": [
       {
-       "sentence": "deputy is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The deputy manager handles complaints when the manager is away.",
+       "blank_sentence": "The ____ manager handles complaints when the manager is away.",
+       "answer": "deputy",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He was promoted to deputy director after ten years in the department.",
+       "blank_sentence": "He was promoted to ____ director after ten years in the department.",
        "answer": "deputy",
        "accepted_answers": []
       }
@@ -3667,15 +3539,21 @@
     {
      "meaning_vi": "Nghị sĩ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember deputy.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Voters elected a new deputy to represent the district.",
+       "blank_sentence": "Voters elected a new ____ to represent the district.",
+       "answer": "deputy",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The deputy spoke in parliament about the housing crisis.",
+       "blank_sentence": "The ____ spoke in parliament about the housing crisis.",
        "answer": "deputy",
        "accepted_answers": []
       }
@@ -3684,16 +3562,22 @@
     {
      "meaning_vi": "Người quản lý nhà trọ (cho người nghèo ở các nước tư bản).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
+      "history",
       "social",
-      "work",
-      "history"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through deputy.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "In the old tenements, the deputy collected the rent from every family on the stairs.",
+       "blank_sentence": "In the old tenements, the ____ collected the rent from every family on the stairs.",
+       "answer": "deputy",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The deputy kept the keys to the building and decided who could move in.",
+       "blank_sentence": "The ____ kept the keys to the building and decided who could move in.",
        "answer": "deputy",
        "accepted_answers": []
       }
@@ -3703,7 +3587,7 @@
   },
   {
    "word": "derive",
-   "pronunciation": "/dɪ.ˈrɑɪv/",
+   "pronunciation": "dɪ.ˈrɑɪv",
    "cefr": "B2",
    "part_of_speech": [
     "V"
@@ -3712,17 +3596,22 @@
     {
      "meaning_vi": "Nhận được từ, lấy được từ, tìm thấy nguồn gốc từ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "education",
-      "science"
+      "science",
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Please remember derive.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "derive",
+       "sentence": "The company derives most of its income from exports.",
+       "blank_sentence": "The company ____ most of its income from exports.",
+       "answer": "derives",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She derives great pleasure from working in her garden.",
+       "blank_sentence": "She ____ great pleasure from working in her garden.",
+       "answer": "derives",
        "accepted_answers": []
       }
      ]
@@ -3730,16 +3619,15 @@
     {
      "meaning_vi": "Từ (đâu mà ra), chuyển hoá từ, bắt nguồn từ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "history"
      ],
      "examples": [
       {
-       "sentence": "Please remember derive.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "derive",
+       "sentence": "The word \"salary\" derives from the Latin word for salt.",
+       "blank_sentence": "The word \"salary\" ____ from the Latin word for salt.",
+       "answer": "derives",
        "accepted_answers": []
       }
      ]
@@ -3748,7 +3636,7 @@
   },
   {
    "word": "descend",
-   "pronunciation": "/dɪ.ˈsɛnd/",
+   "pronunciation": "dɪ.ˈsɛnd",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -3757,15 +3645,15 @@
     {
      "meaning_vi": "Xuống (cầu thang... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember descend.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "descend",
+       "sentence": "She descended the stairs slowly in the dark.",
+       "blank_sentence": "She ____ the stairs slowly in the dark.",
+       "answer": "descended",
        "accepted_answers": []
       }
      ]
@@ -3773,17 +3661,29 @@
     {
      "meaning_vi": "Xuống, dốc xuống, rơi xuống, lăn xuống, đi xuống, tụt xuống...",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "travel",
-      "nature"
+      "nature",
+      "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember descend.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The plane began to descend towards the runway.",
+       "blank_sentence": "The plane began to ____ towards the runway.",
        "answer": "descend",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Thick fog descended on the valley by evening.",
+       "blank_sentence": "Thick fog ____ on the valley by evening.",
+       "answer": "descended",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The path descends steeply to the beach.",
+       "blank_sentence": "The path ____ steeply to the beach.",
+       "answer": "descends",
        "accepted_answers": []
       }
      ]
@@ -3791,17 +3691,15 @@
     {
      "meaning_vi": "bắt nguồn từ, xuất thân từ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "family",
-      "general",
-      "history"
+      "family"
      ],
      "examples": [
       {
-       "sentence": "descend is useful at home.",
-       "blank_sentence": "____ is useful at home.",
-       "answer": "descend",
+       "sentence": "She is descended from a long line of farmers.",
+       "blank_sentence": "She is ____ from a long line of farmers.",
+       "answer": "descended",
        "accepted_answers": []
       }
      ]
@@ -3809,16 +3707,15 @@
     {
      "meaning_vi": "Truyền (từ đời cha xuống đời con, từ đời này sang đời khác).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "family",
-      "history"
+      "family"
      ],
      "examples": [
       {
-       "sentence": "descend is useful at home.",
-       "blank_sentence": "____ is useful at home.",
-       "answer": "descend",
+       "sentence": "In those days the farm descended to the eldest son.",
+       "blank_sentence": "In those days the farm ____ to the eldest son.",
+       "answer": "descended",
        "accepted_answers": []
       }
      ]
@@ -3826,15 +3723,15 @@
     {
      "meaning_vi": "Tấn công bất ngờ, đánh bất ngờ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember descend.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "descend",
+       "sentence": "Enemy troops descended on the village at dawn.",
+       "blank_sentence": "Enemy troops ____ on the village at dawn.",
+       "answer": "descended",
        "accepted_answers": []
       }
      ]
@@ -3842,16 +3739,15 @@
     {
      "meaning_vi": "Hạ mình, hạ cố.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "formal",
-      "social"
+      "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember descend.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "descend",
+       "sentence": "The old lord rarely descended to speak with his tenants.",
+       "blank_sentence": "The old lord rarely ____ to speak with his tenants.",
+       "answer": "descended",
        "accepted_answers": []
       }
      ]
@@ -3859,15 +3755,15 @@
     {
      "meaning_vi": "Sa sút, xuống dốc, sa đoạ; tự làm mình thấp hèn, tự hạ mình.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember descend.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "descend",
+       "sentence": "After the election, the country descended into chaos.",
+       "blank_sentence": "After the election, the country ____ into chaos.",
+       "answer": "descended",
        "accepted_answers": []
       }
      ]
@@ -3876,7 +3772,7 @@
   },
   {
    "word": "descent",
-   "pronunciation": "/dɪ.ˈsɛnt/",
+   "pronunciation": "dɪ.ˈsɛnt",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -3885,14 +3781,14 @@
     {
      "meaning_vi": "Sự xuống.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember descent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The climbers' descent took longer than the climb itself.",
+       "blank_sentence": "The climbers' ____ took longer than the climb itself.",
        "answer": "descent",
        "accepted_answers": []
       }
@@ -3901,15 +3797,14 @@
     {
      "meaning_vi": "Sự hạ thấp xuống (độ nhiệt... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "weather",
-      "science"
+      "weather"
      ],
      "examples": [
       {
-       "sentence": "Please remember descent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Weather stations recorded a sudden descent in temperature after the storm.",
+       "blank_sentence": "Weather stations recorded a sudden ____ in temperature after the storm.",
        "answer": "descent",
        "accepted_answers": []
       }
@@ -3918,15 +3813,21 @@
     {
      "meaning_vi": "Sự dốc xuống; con đường dốc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "geography",
       "transportation"
      ],
      "examples": [
       {
-       "sentence": "Please remember descent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The road has a steep descent into the valley.",
+       "blank_sentence": "The road has a steep ____ into the valley.",
+       "answer": "descent",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Cyclists must brake carefully on the long descent.",
+       "blank_sentence": "Cyclists must brake carefully on the long ____.",
        "answer": "descent",
        "accepted_answers": []
       }
@@ -3935,15 +3836,21 @@
     {
      "meaning_vi": "Nguồn gốc, dòng dõi; thế hệ, đời.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "family",
       "history"
      ],
      "examples": [
       {
-       "sentence": "descent is useful at home.",
-       "blank_sentence": "____ is useful at home.",
+       "sentence": "She is of Irish descent on her mother's side.",
+       "blank_sentence": "She is of Irish ____ on her mother's side.",
+       "answer": "descent",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Many people in the city claim descent from the first settlers.",
+       "blank_sentence": "Many people in the city claim ____ from the first settlers.",
        "answer": "descent",
        "accepted_answers": []
       }
@@ -3952,15 +3859,14 @@
     {
      "meaning_vi": "Sự truyền lại; sự để lại (tài sản... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "finance"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember descent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The farm passed by descent to his nephew.",
+       "blank_sentence": "The farm passed by ____ to his nephew.",
        "answer": "descent",
        "accepted_answers": []
       }
@@ -3969,14 +3875,14 @@
     {
      "meaning_vi": "Cuộc tấn công bất ngờ, cuộc đột kích (từ đường biển vào).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember descent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The pirates made a sudden descent on the coastal village.",
+       "blank_sentence": "The pirates made a sudden ____ on the coastal village.",
        "answer": "descent",
        "accepted_answers": []
       }
@@ -3985,14 +3891,14 @@
     {
      "meaning_vi": "Sự sa sút, sự suy sụp, sự xuống dốc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember descent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "His descent into addiction worried his whole family.",
+       "blank_sentence": "His ____ into addiction worried his whole family.",
        "answer": "descent",
        "accepted_answers": []
       }
@@ -4012,16 +3918,14 @@
     {
      "meaning_vi": "Được chỉ định, được bổ nhiệm (nhưng chưa chính thức nhận chức).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "politics",
-      "management"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "designate is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The ambassador designate will meet the president next week.",
+       "blank_sentence": "The ambassador ____ will meet the president next week.",
        "answer": "designate",
        "accepted_answers": []
       }
@@ -4030,15 +3934,15 @@
     {
      "meaning_vi": "Chỉ rõ, định rõ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember designate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "designate",
+       "sentence": "The map designates the areas at risk of flooding.",
+       "blank_sentence": "The map ____ the areas at risk of flooding.",
+       "answer": "designates",
        "accepted_answers": []
       }
      ]
@@ -4046,16 +3950,22 @@
     {
      "meaning_vi": "Chọn lựa, chỉ định, bổ nhiệm.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "work",
       "management"
      ],
      "examples": [
       {
-       "sentence": "designate is important for career success.",
-       "blank_sentence": "____ is important for career success.",
-       "answer": "designate",
+       "sentence": "The board designated her as the new finance director.",
+       "blank_sentence": "The board ____ her as the new finance director.",
+       "answer": "designated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "This area has been designated a nature reserve.",
+       "blank_sentence": "This area has been ____ a nature reserve.",
+       "answer": "designated",
        "accepted_answers": []
       }
      ]
@@ -4063,15 +3973,15 @@
     {
      "meaning_vi": "Đặt tên, gọi tên, mệnh danh.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember designate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "designate",
+       "sentence": "The children designated the biggest tree as their meeting place.",
+       "blank_sentence": "The children ____ the biggest tree as their meeting place.",
+       "answer": "designated",
        "accepted_answers": []
       }
      ]
@@ -4080,7 +3990,7 @@
   },
   {
    "word": "desirable",
-   "pronunciation": "/dɪ.ˈzɑɪ.rə.bəl/",
+   "pronunciation": "dɪ.ˈzɑɪ.rə.bəl",
    "cefr": "C1",
    "part_of_speech": [
     "A"
@@ -4089,14 +3999,14 @@
     {
      "meaning_vi": "Đáng thèm muốn; đáng ao ước, đáng khát khao.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember desirable.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A quiet neighbourhood is highly desirable for young families.",
+       "blank_sentence": "A quiet neighbourhood is highly ____ for young families.",
        "answer": "desirable",
        "accepted_answers": []
       }
@@ -4105,15 +4015,14 @@
     {
      "meaning_vi": "Khêu gợi (dục vọng).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "relationships",
-      "feelings"
+      "relationships"
      ],
      "examples": [
       {
-       "sentence": "desirable affects family life.",
-       "blank_sentence": "____ affects family life.",
+       "sentence": "In the novel, she is described as the most desirable woman in Paris.",
+       "blank_sentence": "In the novel, she is described as the most ____ woman in Paris.",
        "answer": "desirable",
        "accepted_answers": []
       }
@@ -4133,16 +4042,14 @@
     {
      "meaning_vi": "Mặt bàn",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "home",
-      "work",
-      "furniture"
+      "home"
      ],
      "examples": [
       {
-       "sentence": "Please remember desktop.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The keys were lying on the desktop beside the lamp.",
+       "blank_sentence": "The keys were lying on the ____ beside the lamp.",
        "answer": "desktop",
        "accepted_answers": []
       }
@@ -4151,15 +4058,14 @@
     {
      "meaning_vi": "Trong giao diện cửa sổ đồ họa trên máy tính. Một nơi trên màn hình máy tính chứa các biểu tượng và thực đơn giúp ích cho làm việc với máy tính, tương tự như bề mặt bàn làm việc. Đây là đặc điểm thường có của các môi trường màn hình nền như Windows, Apple Macintosh, KDE, GNOME. Người dùng có thể di chuyển các biểu tượng, tượng trưng cho tập tin và liên kết, như di chuyển đồ vật trên mặt bàn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "computing"
+      "technology"
      ],
      "examples": [
       {
-       "sentence": "Please remember desktop.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She saved the photo to her desktop so she could find it easily.",
+       "blank_sentence": "She saved the photo to her ____ so she could find it easily.",
        "answer": "desktop",
        "accepted_answers": []
       }
@@ -4168,15 +4074,14 @@
     {
      "meaning_vi": "Tính chất để trên bàn được. Ví dụ: desktop computer là máy tính để bàn.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "computing"
+      "technology"
      ],
      "examples": [
       {
-       "sentence": "Please remember desktop.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "My old desktop computer is too slow for video editing.",
+       "blank_sentence": "My old ____ computer is too slow for video editing.",
        "answer": "desktop",
        "accepted_answers": []
       }
@@ -4185,17 +4090,22 @@
     {
      "meaning_vi": "Tính chất của máy tính cá nhân hay môi trường màn hình nền. Ví dụ: desktop publication là xuất bản với máy tính cá nhân.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "technology",
-      "design",
-      "computing"
+      "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember desktop.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He runs a small desktop publishing business from home.",
+       "blank_sentence": "He runs a small ____ publishing business from home.",
        "answer": "desktop",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Desktop publishing made book design much cheaper.",
+       "blank_sentence": "____ publishing made book design much cheaper.",
+       "answer": "Desktop",
        "accepted_answers": []
       }
      ]
@@ -4204,60 +4114,37 @@
   },
   {
    "word": "desperately",
-   "pronunciation": "/ˈdɛs.pə.rət/",
+   "pronunciation": null,
    "cefr": "B2",
    "part_of_speech": [
-    "A"
+    "ADV"
    ],
    "senses": [
     {
-     "meaning_vi": "Liều mạng, liều lĩnh.",
-     "pos": "A",
-     "source": "dictionary",
+     "meaning_vi": "một cách tuyệt vọng, liều lĩnh; vô cùng, hết sức (cần thiết)",
+     "pos": "ADV",
+     "source": "manual review",
      "context_labels": [
-      "general",
+      "daily life",
+      "emotions",
       "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember desperately.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She desperately wanted to see her children again.",
+       "blank_sentence": "She ____ wanted to see her children again.",
        "answer": "desperately",
        "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Không còn hy vọng, tuyệt vọng.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "feelings",
-      "emotions",
-      "psychology"
-     ],
-     "examples": [
+      },
       {
-       "sentence": "Please remember desperately.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He searched desperately for his passport before the flight.",
+       "blank_sentence": "He searched ____ for his passport before the flight.",
        "answer": "desperately",
        "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Dữ dội, kinh khủng, ghê gớm.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "feelings",
-      "emotions"
-     ],
-     "examples": [
+      },
       {
-       "sentence": "Please remember desperately.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The family desperately needs money for the operation.",
+       "blank_sentence": "The family ____ needs money for the operation.",
        "answer": "desperately",
        "accepted_answers": []
       }
@@ -4276,16 +4163,21 @@
     {
      "meaning_vi": "Sự phá hoại, sự phá huỷ, sự tiêu diệt, sự diệt tận; tình trạng bị tàn phá, tình trạng bị tiêu diệt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "environment",
-      "safety",
-      "military"
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember destruction.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The storm caused widespread destruction along the coast.",
+       "blank_sentence": "The storm caused widespread ____ along the coast.",
+       "answer": "destruction",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Logging has led to the destruction of large areas of forest.",
+       "blank_sentence": "Logging has led to the ____ of large areas of forest.",
        "answer": "destruction",
        "accepted_answers": []
       }
@@ -4294,14 +4186,14 @@
     {
      "meaning_vi": "Nguyên nhân huỷ diệt, nguyên nhân suy vi; nguyên nhân gây ra cái chết.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember destruction.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Gambling proved the destruction of many families in the town.",
+       "blank_sentence": "Gambling proved the ____ of many families in the town.",
        "answer": "destruction",
        "accepted_answers": []
       }
@@ -4320,16 +4212,14 @@
     {
      "meaning_vi": "Phá hoại, phá huỷ, tàn phá, huỷ diệt.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "environment",
-      "military"
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember destructive.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The fire was so destructive that the whole street was lost.",
+       "blank_sentence": "The fire was so ____ that the whole street was lost.",
        "answer": "destructive",
        "accepted_answers": []
       }
@@ -4338,15 +4228,14 @@
     {
      "meaning_vi": "Tiêu cực, không xây dựng (chính sách, lời bình... ).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "general"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through destructive.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "His constant criticism had a destructive effect on team morale.",
+       "blank_sentence": "His constant criticism had a ____ effect on team morale.",
        "answer": "destructive",
        "accepted_answers": []
       }
@@ -4365,15 +4254,15 @@
     {
      "meaning_vi": "Ngăn cản, cản trở.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember detain.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "detain",
+       "sentence": "A fallen tree detained traffic on the main road for two hours.",
+       "blank_sentence": "A fallen tree ____ traffic on the main road for two hours.",
+       "answer": "detained",
        "accepted_answers": []
       }
      ]
@@ -4381,15 +4270,14 @@
     {
      "meaning_vi": "Cầm giữ (tiền lương, tiền nợ, đồ vật... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "finance"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember detain.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Customs officers may detain goods that have no import papers.",
+       "blank_sentence": "Customs officers may ____ goods that have no import papers.",
        "answer": "detain",
        "accepted_answers": []
       }
@@ -4398,16 +4286,14 @@
     {
      "meaning_vi": "Giữ (ai) lại; bắt đợi chờ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "daily life",
-      "crime"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember detain.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "I'm sorry to detain you, but I have one more question.",
+       "blank_sentence": "I'm sorry to ____ you, but I have one more question.",
        "answer": "detain",
        "accepted_answers": []
       }
@@ -4416,16 +4302,22 @@
     {
      "meaning_vi": "Giam giữ, cầm tù.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
       "crime"
      ],
      "examples": [
       {
-       "sentence": "Please remember detain.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "detain",
+       "sentence": "The soldiers were detained as prisoners for six months.",
+       "blank_sentence": "The soldiers were ____ as prisoners for six months.",
+       "answer": "detained",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He was detained in custody until the trial.",
+       "blank_sentence": "He was ____ in custody until the trial.",
+       "answer": "detained",
        "accepted_answers": []
       }
      ]
@@ -4443,15 +4335,14 @@
     {
      "meaning_vi": "Sự dò ra, sự tìm ra, sự khám phá ra, sự phát hiện ra.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "crime"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on detection.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "Early detection of the disease greatly improves the chances of recovery.",
+       "blank_sentence": "Early ____ of the disease greatly improves the chances of recovery.",
        "answer": "detection",
        "accepted_answers": []
       }
@@ -4460,14 +4351,14 @@
     {
      "meaning_vi": "Sự nhận thấy, sự nhận ra.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember detection.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Her detection of the mistake saved the company a lot of money.",
+       "blank_sentence": "Her ____ of the mistake saved the company a lot of money.",
        "answer": "detection",
        "accepted_answers": []
       }
@@ -4476,15 +4367,14 @@
     {
      "meaning_vi": "Sự tách sóng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "telecommunications"
+      "technology"
      ],
      "examples": [
       {
-       "sentence": "Please remember detection.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The old receiver uses a diode for detection of the radio signal.",
+       "blank_sentence": "The old receiver uses a diode for ____ of the radio signal.",
        "answer": "detection",
        "accepted_answers": []
       }
@@ -4503,15 +4393,21 @@
     {
      "meaning_vi": "Sự giam cầm, sự cầm tù; tình trạng bị giam cầm, tình trạng bị cầm tù.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
       "crime"
      ],
      "examples": [
       {
-       "sentence": "Please remember detention.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He was held in detention for three weeks without a charge.",
+       "blank_sentence": "He was held in ____ for three weeks without a charge.",
+       "answer": "detention",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The government faced criticism over the detention of journalists.",
+       "blank_sentence": "The government faced criticism over the ____ of journalists.",
        "answer": "detention",
        "accepted_answers": []
       }
@@ -4520,14 +4416,14 @@
     {
      "meaning_vi": "Sự phạt ở lại phòng học.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education"
      ],
      "examples": [
       {
-       "sentence": "Studying detention helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "She got detention for talking in class.",
+       "blank_sentence": "She got ____ for talking in class.",
        "answer": "detention",
        "accepted_answers": []
       }
@@ -4536,14 +4432,14 @@
     {
      "meaning_vi": "Sự cầm giữ (tài sản, đồ vật... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember detention.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Customs ordered the detention of the shipment until the papers arrived.",
+       "blank_sentence": "Customs ordered the ____ of the shipment until the papers arrived.",
        "answer": "detention",
        "accepted_answers": []
       }
@@ -4552,17 +4448,22 @@
     {
      "meaning_vi": "Sự chậm trễ bắt buộc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "business",
-      "transportation"
+      "transportation",
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember detention.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The shipping company charges detention when containers are returned late.",
+       "blank_sentence": "The shipping company charges ____ when containers are returned late.",
        "answer": "detention",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Detention fees added hundreds of dollars to the transport bill.",
+       "blank_sentence": "____ fees added hundreds of dollars to the transport bill.",
+       "answer": "Detention",
        "accepted_answers": []
       }
      ]
@@ -4580,15 +4481,15 @@
     {
      "meaning_vi": "Làm hư hỏng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember deteriorate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deteriorate",
+       "sentence": "Salt water deteriorates the metal parts very quickly.",
+       "blank_sentence": "Salt water ____ the metal parts very quickly.",
+       "answer": "deteriorates",
        "accepted_answers": []
       }
      ]
@@ -4596,17 +4497,29 @@
     {
      "meaning_vi": "Làm giảm giá trị, làm cho xấu hơn.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
+      "finance",
       "business",
-      "finance"
+      "economy"
      ],
      "examples": [
       {
-       "sentence": "Please remember deteriorate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deteriorate",
+       "sentence": "The company's finances deteriorated rapidly after the factory closed.",
+       "blank_sentence": "The company's finances ____ rapidly after the factory closed.",
+       "answer": "deteriorated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The housing market deteriorated in the second half of the year.",
+       "blank_sentence": "The housing market ____ in the second half of the year.",
+       "answer": "deteriorated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Trade relations between the two countries deteriorated after the new tariffs.",
+       "blank_sentence": "Trade relations between the two countries ____ after the new tariffs.",
+       "answer": "deteriorated",
        "accepted_answers": []
       }
      ]
@@ -4614,16 +4527,15 @@
     {
      "meaning_vi": "Hư hỏng đi, giảm giá trị.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "health"
      ],
      "examples": [
       {
-       "sentence": "Please remember deteriorate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deteriorate",
+       "sentence": "Her eyesight deteriorated quickly in her sixties.",
+       "blank_sentence": "Her eyesight ____ quickly in her sixties.",
+       "answer": "deteriorated",
        "accepted_answers": []
       }
      ]
@@ -4631,16 +4543,15 @@
     {
      "meaning_vi": "Thành sa đoạ, trở nên xấu hơn.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "psychology",
-      "general"
+      "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember deteriorate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "deteriorate",
+       "sentence": "After losing his job, his behaviour deteriorated and he began drinking.",
+       "blank_sentence": "After losing his job, his behaviour ____ and he began drinking.",
+       "answer": "deteriorated",
        "accepted_answers": []
       }
      ]
@@ -4649,7 +4560,7 @@
   },
   {
    "word": "determination",
-   "pronunciation": "/dɪ.ˌtɜː.mə.ˈneɪ.ʃən/",
+   "pronunciation": "dɪ.ˌtɜː.mə.ˈneɪ.ʃən",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -4658,14 +4569,14 @@
     {
      "meaning_vi": "Sự xác định, sự định rõ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember determination.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The determination of the ship's position took the navigator several minutes.",
+       "blank_sentence": "The ____ of the ship's position took the navigator several minutes.",
        "answer": "determination",
        "accepted_answers": []
       }
@@ -4674,16 +4585,14 @@
     {
      "meaning_vi": "Sự quyết định.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "management",
-      "general",
-      "work"
+      "management"
      ],
      "examples": [
       {
-       "sentence": "Please remember determination.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The final determination of the budget rests with the board.",
+       "blank_sentence": "The final ____ of the budget rests with the board.",
        "answer": "determination",
        "accepted_answers": []
       }
@@ -4692,15 +4601,21 @@
     {
      "meaning_vi": "Tính quả quyết; quyết tâm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "personality",
       "success"
      ],
      "examples": [
       {
-       "sentence": "Please remember determination.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Her determination to finish the race impressed everyone.",
+       "blank_sentence": "Her ____ to finish the race impressed everyone.",
+       "answer": "determination",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He showed great determination in learning to walk again.",
+       "blank_sentence": "He showed great ____ in learning to walk again.",
        "answer": "determination",
        "accepted_answers": []
       }
@@ -4709,15 +4624,14 @@
     {
      "meaning_vi": "Quyết nghị (của một cuộc thảo luận).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "politics",
-      "general"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember determination.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The council's determination was published after a long debate.",
+       "blank_sentence": "The council's ____ was published after a long debate.",
        "answer": "determination",
        "accepted_answers": []
       }
@@ -4726,14 +4640,14 @@
     {
      "meaning_vi": "Sự phán quyết (của quan toà).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember determination.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The judge's determination will be announced on Friday.",
+       "blank_sentence": "The judge's ____ will be announced on Friday.",
        "answer": "determination",
        "accepted_answers": []
       }
@@ -4742,32 +4656,24 @@
     {
      "meaning_vi": "Sự cương máu, sự xung huyết.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
       "medicine"
      ],
-     "examples": [
-      {
-       "sentence": "Regular exercise helps determination good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
-       "answer": "determination",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự hết hạn, sự mãn hạn (giao kèo, khế ước... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "finance"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember determination.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The determination of the lease requires three months' notice.",
+       "blank_sentence": "The ____ of the lease requires three months' notice.",
        "answer": "determination",
        "accepted_answers": []
       }
@@ -4786,17 +4692,22 @@
     {
      "meaning_vi": "Tàn phá, phá hủy, phá phách.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "environment",
-      "safety",
-      "military"
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember devastate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "devastate",
+       "sentence": "The flood devastated villages along the river.",
+       "blank_sentence": "The flood ____ villages along the river.",
+       "answer": "devastated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "A single fire devastated the whole market.",
+       "blank_sentence": "A single fire ____ the whole market.",
+       "answer": "devastated",
        "accepted_answers": []
       }
      ]
@@ -4815,14 +4726,14 @@
     {
      "meaning_vi": "Ma, quỷ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "religion"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "In the story, a young man sells his soul to the devil.",
+       "blank_sentence": "In the story, a young man sells his soul to the ____.",
        "answer": "devil",
        "accepted_answers": []
       }
@@ -4831,14 +4742,14 @@
     {
      "meaning_vi": "Điều quái gỡ, điều ghê gớm, điều khủng khiếp.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "There'll be the devil to pay when she sees the mess.",
+       "blank_sentence": "There'll be the ____ to pay when she sees the mess.",
        "answer": "devil",
        "accepted_answers": []
       }
@@ -4847,15 +4758,14 @@
     {
      "meaning_vi": "Sự giận dữ, sự tức giận.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "emotions"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "My father raised the devil when he saw the broken window.",
+       "blank_sentence": "My father raised the ____ when he saw the broken window.",
        "answer": "devil",
        "accepted_answers": []
       }
@@ -4864,15 +4774,14 @@
     {
      "meaning_vi": "Người hung ác, người nanh ác, người ác độc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "general"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Only a devil would treat a child like that.",
+       "blank_sentence": "Only a ____ would treat a child like that.",
        "answer": "devil",
        "accepted_answers": []
       }
@@ -4881,15 +4790,14 @@
     {
      "meaning_vi": "Người quỷ quyệt, người xảo quyệt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "general"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The dealer was a clever devil who knew every trick.",
+       "blank_sentence": "The dealer was a clever ____ who knew every trick.",
        "answer": "devil",
        "accepted_answers": []
       }
@@ -4898,15 +4806,14 @@
     {
      "meaning_vi": "Người khốn khổ; người bất hạnh, người vô phúc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "informal",
-      "general"
+      "informal"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The poor devil lost everything in the fire.",
+       "blank_sentence": "The poor ____ lost everything in the fire.",
        "answer": "devil",
        "accepted_answers": []
       }
@@ -4915,14 +4822,14 @@
     {
      "meaning_vi": "Thư ký riêng (của luật sư, của nhà văn); người học việc (ở xưởng in).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "work"
      ],
      "examples": [
       {
-       "sentence": "devil is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "As a boy he worked as a printer's devil in the local newspaper office.",
+       "blank_sentence": "As a boy he worked as a printer's ____ in the local newspaper office.",
        "answer": "devil",
        "accepted_answers": []
       }
@@ -4931,16 +4838,22 @@
     {
      "meaning_vi": "Thịt nướng tẩm nhiều tiêu ớt.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "food",
-      "cooking"
+      "cooking",
+      "food"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "devil",
+       "sentence": "For breakfast they served devilled kidneys with toast.",
+       "blank_sentence": "For breakfast they served ____ kidneys with toast.",
+       "answer": "devilled",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She made devilled eggs for the party.",
+       "blank_sentence": "She made ____ eggs for the party.",
+       "answer": "devilled",
        "accepted_answers": []
       }
      ]
@@ -4948,30 +4861,23 @@
     {
      "meaning_vi": "Lò than, lò nung.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "industry"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "devil",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Máy xé (vải vụn, giẻ rách).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "industry"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The old mill used a devil to tear rags into fibres.",
+       "blank_sentence": "The old mill used a ____ to tear rags into fibres.",
        "answer": "devil",
        "accepted_answers": []
       }
@@ -4980,16 +4886,15 @@
     {
      "meaning_vi": "Làm thư ký riêng (cho một luật sư); viết văn thuê (cho nhà văn).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "literature"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "devil is important for career success.",
-       "blank_sentence": "____ is important for career success.",
-       "answer": "devil",
+       "sentence": "As a young lawyer, he devilled for a senior barrister in London.",
+       "blank_sentence": "As a young lawyer, he ____ for a senior barrister in London.",
+       "answer": "devilled",
        "accepted_answers": []
       }
      ]
@@ -4997,16 +4902,15 @@
     {
      "meaning_vi": "Nướng (thịt... ) sau khi tẩm tiêu ớt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "cooking",
-      "food"
+      "cooking"
      ],
      "examples": [
       {
-       "sentence": "Please remember devil.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "devil",
+       "sentence": "She devilled the chicken with mustard and chilli before roasting it.",
+       "blank_sentence": "She ____ the chicken with mustard and chilli before roasting it.",
+       "answer": "devilled",
        "accepted_answers": []
       }
      ]
@@ -5015,7 +4919,7 @@
   },
   {
    "word": "devise",
-   "pronunciation": "/dɪ.ˈvɑɪz/",
+   "pronunciation": "dɪ.ˈvɑɪz",
    "cefr": "C1",
    "part_of_speech": [
     "N",
@@ -5025,14 +4929,14 @@
     {
      "meaning_vi": "Sự để lại (bằng chúc thư).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember devise.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The will included a devise of the farm to his youngest son.",
+       "blank_sentence": "The will included a ____ of the farm to his youngest son.",
        "answer": "devise",
        "accepted_answers": []
       }
@@ -5041,15 +4945,21 @@
     {
      "meaning_vi": "Di sản (bất động sản).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
       "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember devise.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The lawyer explained that the land was a devise, not a cash legacy.",
+       "blank_sentence": "The lawyer explained that the land was a ____, not a cash legacy.",
+       "answer": "devise",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She inherited the orchard as a devise under her uncle's will.",
+       "blank_sentence": "She inherited the orchard as a ____ under her uncle's will.",
        "answer": "devise",
        "accepted_answers": []
       }
@@ -5058,17 +4968,15 @@
     {
      "meaning_vi": "Nghĩ ra, đặt (kế hoạch), sáng chế, phát minh.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "technology",
-      "management"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "devise is important for career success.",
-       "blank_sentence": "____ is important for career success.",
-       "answer": "devise",
+       "sentence": "The engineers devised a cheaper way to purify water.",
+       "blank_sentence": "The engineers ____ a cheaper way to purify water.",
+       "answer": "devised",
        "accepted_answers": []
       }
      ]
@@ -5076,16 +4984,15 @@
     {
      "meaning_vi": "Bày mưu, bày kế, âm mưu, mưu đồ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "crime",
-      "general"
+      "crime"
      ],
      "examples": [
       {
-       "sentence": "Please remember devise.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "devise",
+       "sentence": "The two men devised a plan to cheat the bank.",
+       "blank_sentence": "The two men ____ a plan to cheat the bank.",
+       "answer": "devised",
        "accepted_answers": []
       }
      ]
@@ -5093,15 +5000,15 @@
     {
      "meaning_vi": "Để lại (bằng chúc thư).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember devise.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "devise",
+       "sentence": "He devised his house to his sister in his will.",
+       "blank_sentence": "He ____ his house to his sister in his will.",
+       "answer": "devised",
        "accepted_answers": []
       }
      ]
@@ -5110,7 +5017,7 @@
   },
   {
    "word": "devote",
-   "pronunciation": "/dɪ.ˈvoʊt/",
+   "pronunciation": "dɪ.ˈvoʊt",
    "cefr": "B2",
    "part_of_speech": [
     "V"
@@ -5119,18 +5026,15 @@
     {
      "meaning_vi": "Hiến dâng, dành hết cho.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "general",
-      "work",
-      "success"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember devote.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "devote",
+       "sentence": "She devoted her life to teaching village children.",
+       "blank_sentence": "She ____ her life to teaching village children.",
+       "answer": "devoted",
        "accepted_answers": []
       }
      ]
@@ -5148,16 +5052,22 @@
     {
      "meaning_vi": "Chẩn đoán (bệnh).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "medicine",
       "health"
      ],
      "examples": [
       {
-       "sentence": "Please remember diagnose.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "diagnose",
+       "sentence": "The doctor diagnosed a mild infection in his ear.",
+       "blank_sentence": "The doctor ____ a mild infection in his ear.",
+       "answer": "diagnosed",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She was diagnosed with diabetes last year.",
+       "blank_sentence": "She was ____ with diabetes last year.",
+       "answer": "diagnosed",
        "accepted_answers": []
       }
      ]
@@ -5175,15 +5085,21 @@
     {
      "meaning_vi": "Phép chẩn đoán; sự chẩn đoán; lời chẩn đoán.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "medicine",
       "health"
      ],
      "examples": [
       {
-       "sentence": "Please remember diagnosis.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The diagnosis was made after a series of blood tests.",
+       "blank_sentence": "The ____ was made after a series of blood tests.",
+       "answer": "diagnosis",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "His diagnosis came as a shock to the whole family.",
+       "blank_sentence": "His ____ came as a shock to the whole family.",
        "answer": "diagnosis",
        "accepted_answers": []
       }
@@ -5192,15 +5108,14 @@
     {
      "meaning_vi": "Sự miêu tả đặc trưng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "general"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on diagnosis.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "The biologist added a short diagnosis describing the new species.",
+       "blank_sentence": "The biologist added a short ____ describing the new species.",
        "answer": "diagnosis",
        "accepted_answers": []
       }
@@ -5220,16 +5135,15 @@
     {
      "meaning_vi": "mệnh lệnh, tiếng gọi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember dictate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dictate",
+       "sentence": "She followed the dictates of her heart rather than her family's wishes.",
+       "blank_sentence": "She followed the ____ of her heart rather than her family's wishes.",
+       "answer": "dictates",
        "accepted_answers": []
       }
      ]
@@ -5237,14 +5151,14 @@
     {
      "meaning_vi": "Sự bức chế.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember dictate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The closure was a dictate from head office, not a local decision.",
+       "blank_sentence": "The closure was a ____ from head office, not a local decision.",
        "answer": "dictate",
        "accepted_answers": []
       }
@@ -5253,15 +5167,15 @@
     {
      "meaning_vi": "Đọc cho viết, đọc chính tả.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education"
      ],
      "examples": [
       {
-       "sentence": "Studying dictate helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
-       "answer": "dictate",
+       "sentence": "The teacher dictated a short passage to the class.",
+       "blank_sentence": "The teacher ____ a short passage to the class.",
+       "answer": "dictated",
        "accepted_answers": []
       }
      ]
@@ -5269,17 +5183,29 @@
     {
      "meaning_vi": "Ra (lệnh, điều kiện... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
+      "management",
       "business",
-      "management"
+      "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember dictate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dictate",
+       "sentence": "The buyer dictated the price and the delivery date.",
+       "blank_sentence": "The buyer ____ the price and the delivery date.",
+       "answer": "dictated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The schedule for the crossing is dictated by the tide.",
+       "blank_sentence": "The schedule for the crossing is ____ by the tide.",
+       "answer": "dictated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The terms of the loan were dictated by the bank.",
+       "blank_sentence": "The terms of the loan were ____ by the bank.",
+       "answer": "dictated",
        "accepted_answers": []
       }
      ]
@@ -5287,16 +5213,15 @@
     {
      "meaning_vi": "Sai khiến, ra lệnh.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "management"
      ],
      "examples": [
       {
-       "sentence": "Please remember dictate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dictate",
+       "sentence": "He is always dictating what everyone should wear.",
+       "blank_sentence": "He is always ____ what everyone should wear.",
+       "answer": "dictating",
        "accepted_answers": []
       }
      ]
@@ -5304,15 +5229,15 @@
     {
      "meaning_vi": "Bức chế.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember dictate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dictate",
+       "sentence": "The weather dictated that we cancel the trip.",
+       "blank_sentence": "The weather ____ that we cancel the trip.",
+       "answer": "dictated",
        "accepted_answers": []
       }
      ]
@@ -5321,7 +5246,7 @@
   },
   {
    "word": "dictator",
-   "pronunciation": "/ˈdɪk.ˌteɪ.tɜː/",
+   "pronunciation": "ˈdɪk.ˌteɪ.tɜː",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -5330,15 +5255,21 @@
     {
      "meaning_vi": "Kẻ độc tài; người có quyền hành tuyệt đối (ở một lĩnh vực nào).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "government",
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember dictator.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The dictator ruled the country for thirty years.",
+       "blank_sentence": "The ____ ruled the country for thirty years.",
+       "answer": "dictator",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The company's founder behaved like a dictator, ignoring every warning.",
+       "blank_sentence": "The company's founder behaved like a ____, ignoring every warning.",
        "answer": "dictator",
        "accepted_answers": []
       }
@@ -5347,25 +5278,17 @@
     {
      "meaning_vi": "Người đọc cho (người khác) viết, người đọc chính tả.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "work"
+      "education"
      ],
-     "examples": [
-      {
-       "sentence": "Studying dictator helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
-       "answer": "dictator",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
   {
    "word": "differ",
-   "pronunciation": "/ˈdɪ.fɜː/",
+   "pronunciation": "ˈdɪ.fɜː",
    "cefr": "B2",
    "part_of_speech": [
     "V"
@@ -5374,14 +5297,14 @@
     {
      "meaning_vi": "+ from) khác, không giống.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember differ.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The two plans differ only in cost.",
+       "blank_sentence": "The two plans ____ only in cost.",
        "answer": "differ",
        "accepted_answers": []
       }
@@ -5390,15 +5313,14 @@
     {
      "meaning_vi": "Không đồng ý, không tán thành, bất đồng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "general"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through differ.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "The two sides still differ over how the money should be spent.",
+       "blank_sentence": "The two sides still ____ over how the money should be spent.",
        "answer": "differ",
        "accepted_answers": []
       }
@@ -5408,7 +5330,7 @@
   },
   {
    "word": "differentiate",
-   "pronunciation": "/ˌdɪf.ə.ˈrɛnt.ʃi.ˌeɪt/",
+   "pronunciation": "ˌdɪf.ə.ˈrɛnt.ʃi.ˌeɪt",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -5417,15 +5339,14 @@
     {
      "meaning_vi": "Phân biệt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "general"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Studying differentiate helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "Young children cannot always differentiate between a joke and a lie.",
+       "blank_sentence": "Young children cannot always ____ between a joke and a lie.",
        "answer": "differentiate",
        "accepted_answers": []
       }
@@ -5434,15 +5355,14 @@
     {
      "meaning_vi": "Lấy vi phân.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "mathematics"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on differentiate.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "Students learn to differentiate simple functions in calculus.",
+       "blank_sentence": "Students learn to ____ simple functions in calculus.",
        "answer": "differentiate",
        "accepted_answers": []
       }
@@ -5451,14 +5371,14 @@
     {
      "meaning_vi": "Trở thành khác biệt, khác biệt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember differentiate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The brand tries to differentiate itself through better service.",
+       "blank_sentence": "The brand tries to ____ itself through better service.",
        "answer": "differentiate",
        "accepted_answers": []
       }
@@ -5468,73 +5388,23 @@
   },
   {
    "word": "dignity",
-   "pronunciation": "/diɲ/",
+   "pronunciation": null,
    "cefr": "C1",
    "part_of_speech": [
-    "A"
+    "N"
    ],
    "senses": [
-    {
-     "meaning_vi": "Đáng, xứng đáng.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "formal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember dignity.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dignity",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Đáng trọng, đáng kính; có phẩm cách.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "personality"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember dignity.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dignity",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Trang nghiêm; đúng mực.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "formal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember dignity.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dignity",
-       "accepted_answers": []
-      }
-     ]
-    },
     {
      "meaning_vi": "Sự trang trọng, phẩm giá; lòng tự trọng",
      "pos": "N",
      "source": "manual review",
      "context_labels": [
-      "personality",
-      "psychology"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember dignity.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He lost his job but never lost his dignity.",
+       "blank_sentence": "He lost his job but never lost his ____.",
        "answer": "dignity",
        "accepted_answers": []
       }
@@ -5544,7 +5414,7 @@
   },
   {
    "word": "dilemma",
-   "pronunciation": "/də.ˈlɛ.mə/",
+   "pronunciation": "də.ˈlɛ.mə",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -5553,32 +5423,23 @@
     {
      "meaning_vi": "Song đề.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "philosophy",
-      "general"
+      "philosophy"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember dilemma.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "dilemma",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Thế tiến lui đều khó, thế tiến thoái lưỡng nan, tình trạng khó xử.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember dilemma.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She faced the dilemma of choosing between her career and her family.",
+       "blank_sentence": "She faced the ____ of choosing between her career and her family.",
        "answer": "dilemma",
        "accepted_answers": []
       }

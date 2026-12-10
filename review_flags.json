@@ -1315,7 +1315,161 @@
    "word": "dairy",
    "meaning_vi": "Bầy bò sữa (trong trại sản xuất sữa).",
    "reason": "'dairy' is not used as a collective noun for a herd of cows in English; the standard form is 'dairy herd'"
+  },
+  {
+   "batch": 47,
+   "key": "dare|0",
+   "word": "dare",
+   "meaning_vi": "Sự dám làm.",
+   "reason": "noun 'dare' never means courage ('sự dám làm') in modern English; the only noun sense is 'a challenge', which is dare|1"
+  },
+  {
+   "batch": 47,
+   "key": "deadline|0",
+   "word": "deadline",
+   "meaning_vi": "Đường giới hạn không được vượt qua.",
+   "reason": "physical 'deadline' = a boundary line you must not cross is obsolete; modern English only has the time-limit sense (deadline|1) and the historical prison line (deadline|2)"
+  },
+  {
+   "batch": 47,
+   "key": "deck|4",
+   "word": "deck",
+   "meaning_vi": "số lệnh mà 1 nhân viên môi giới xử lý ở một thời điểm bất kỳ.",
+   "reason": "finance jargon: 'deck' as the set of orders a broker is handling at one time has no natural learner-level usage in modern English"
+  },
+  {
+   "batch": 47,
+   "key": "default|0",
+   "word": "default",
+   "meaning_vi": "Sự thiếu, sự không có, sự không đủ.",
+   "reason": "'default' in the sense of a lack or absence ('sự thiếu, sự không có') is obsolete; modern English only knows default = failure to act and the computing preset"
+  },
+  {
+   "batch": 47,
+   "key": "default|6",
+   "word": "default",
+   "meaning_vi": "Xử vắng mặt.",
+   "reason": "transitive 'to default a defendant' (to rule in someone's absence) is obsolete legal usage and cannot be told apart from default|3 in a learner sentence"
+  },
+  {
+   "batch": 47,
+   "key": "defect|1",
+   "word": "defect",
+   "meaning_vi": "Sự hụt; độ hụt.",
+   "reason": "'defect' is not used for a shortfall or amount lacking ('sự hụt, độ hụt') in modern English; only the flaw sense is current"
+  },
+  {
+   "batch": 47,
+   "key": "defect|2",
+   "word": "defect",
+   "meaning_vi": "Số khuyết, góc khuyết.",
+   "reason": "'số khuyết' (a geometric deficiency) is an obsolete gloss; no natural sentence can separate it from the ordinary flaw sense"
+  },
+  {
+   "batch": 47,
+   "key": "delegate|2",
+   "word": "delegate",
+   "meaning_vi": "Phái đoàn.",
+   "reason": "collective 'delegate' meaning a whole delegation ('phái đoàn') is obsolete; modern English uses 'delegation' for the group"
+  },
+  {
+   "batch": 47,
+   "key": "delicate|9",
+   "word": "delicate",
+   "meaning_vi": "Vui sướng, vui thích, khoái trí.",
+   "reason": "archaic 'delicate' = delightful, pleasing ('vui sướng, khoái trí') is no longer used in modern English"
+  },
+  {
+   "batch": 47,
+   "key": "democracy|2",
+   "word": "democracy",
+   "meaning_vi": "(Democracy) cương lĩnh đảng Dân chủ.",
+   "reason": "'Democracy' as the platform of the Democratic Party ('cương lĩnh đảng Dân chủ') is dated, dictionary-only US usage with no natural modern sentence"
+  },
+  {
+   "batch": 47,
+   "key": "denounce|3",
+   "word": "denounce",
+   "meaning_vi": "Báo trước (tai họa); đe dọa, hăm dọa (trả thù).",
+   "reason": "archaic 'denounce' = to announce or threaten a coming disaster; no current natural usage outside history books"
+  },
+  {
+   "batch": 47,
+   "key": "denounce|4",
+   "word": "denounce",
+   "meaning_vi": "Công bố, tuyên bố.",
+   "reason": "archaic 'denounce' = to proclaim or publicly declare; modern English only has the accuse/condemn senses"
+  },
+  {
+   "batch": 47,
+   "key": "depart|3",
+   "word": "depart",
+   "meaning_vi": "; (từ cổ, nghĩa cổ) rời khỏi, cáo biệt, ra về.",
+   "reason": "archaic transitive 'depart' = to leave a place ('cáo biệt, ra về'); modern English requires 'depart from'"
+  },
+  {
+   "batch": 47,
+   "key": "dependence|2",
+   "word": "dependence",
+   "meaning_vi": "Sự tin, sự tin cậy.",
+   "reason": "archaic 'dependence' = trust, confidence; modern English only uses 'dependence' for reliance, so no natural sentence can show this sense on its own"
+  },
+  {
+   "batch": 47,
+   "key": "deploy|0",
+   "word": "deploy",
+   "meaning_vi": "Sự dàn quân, sự dàn trận, sự triển khai.",
+   "reason": "'deploy' as a noun is nonstandard military jargon; the standard noun is 'deployment', so this N sense cannot be illustrated in normal English"
+  },
+  {
+   "batch": 47,
+   "key": "depression|3",
+   "word": "depression",
+   "meaning_vi": "Sự suy yếu, sự suy nhược, sự sút kém (về thể lực).",
+   "reason": "obsolete medical sense ('depression' = a lowering of bodily strength); modern English would say 'weakness', so no natural sentence shows it separately from the low-mood sense"
+  },
+  {
+   "batch": 47,
+   "key": "depression|6",
+   "word": "depression",
+   "meaning_vi": "Sự hạ (giọng).",
+   "reason": "music sense ('depression' = a lowering of pitch) is not used in modern English; the normal word is 'lowering'"
+  },
+  {
+   "batch": 47,
+   "key": "depression|7",
+   "word": "depression",
+   "meaning_vi": "(toán học) sự giảm, sự hạ thấp.",
+   "reason": "gloss claims a mathematical sense of 'depression' meaning a decrease; no such term exists in English mathematics"
+  },
+  {
+   "batch": 47,
+   "key": "determination|5",
+   "word": "determination",
+   "meaning_vi": "Sự cương máu, sự xung huyết.",
+   "reason": "obsolete medical sense ('determination' = congestion of blood in a part of the body); no natural modern English usage"
+  },
+  {
+   "batch": 47,
+   "key": "devil|8",
+   "word": "devil",
+   "meaning_vi": "Lò than, lò nung.",
+   "reason": "gloss 'lò than, lò nung' has no modern English sense of 'devil'; the word never means a furnace or kiln in current usage"
+  },
+  {
+   "batch": 47,
+   "key": "dictator|1",
+   "word": "dictator",
+   "meaning_vi": "Người đọc cho (người khác) viết, người đọc chính tả.",
+   "reason": "archaic sense ('dictator' = a person who reads aloud for others to write); in modern English the word only means an absolute ruler"
+  },
+  {
+   "batch": 47,
+   "key": "dilemma|0",
+   "word": "dilemma",
+   "meaning_vi": "Song đề.",
+   "reason": "philosophy sense ('dilemma' = a formal argument offering two alternatives) is indistinguishable in practice from the everyday 'difficult choice' sense; no natural modern sentence shows it separately"
   }
  ],
- "generated_at": "2026-12-10T03:43:59.922223+00:00"
+ "generated_at": "2026-12-10T03:50:45.539690+00:00"
 }
