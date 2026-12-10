@@ -3,7 +3,7 @@
  "words": [
   {
    "word": "editorial",
-   "pronunciation": "/ˌɛ.də.ˈtɔr.i.əl/",
+   "pronunciation": "ˌɛ.də.ˈtɔr.i.əl",
    "cefr": "B2",
    "part_of_speech": [
     "A",
@@ -13,15 +13,14 @@
     {
      "meaning_vi": "Công tác biên tập.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "media",
-      "work"
+      "media"
      ],
      "examples": [
       {
-       "sentence": "Please remember editorial.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She spent the afternoon doing editorial work on the magazine.",
+       "blank_sentence": "She spent the afternoon doing ____ work on the magazine.",
        "answer": "editorial",
        "accepted_answers": []
       }
@@ -30,16 +29,14 @@
     {
      "meaning_vi": "Công tác thu thập và xuất bản.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "media",
-      "work",
-      "literature"
+      "media"
      ],
      "examples": [
       {
-       "sentence": "Please remember editorial.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The magazine's editorial team chooses which stories are published each month.",
+       "blank_sentence": "The magazine's ____ team chooses which stories are published each month.",
        "answer": "editorial",
        "accepted_answers": []
       }
@@ -48,33 +45,23 @@
     {
      "meaning_vi": "Chủ bút (báo... ).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "media",
-      "work"
+      "media"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember editorial.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "editorial",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Bài xã luận (của một tờ báo... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "media",
-      "politics",
-      "literature"
+      "media"
      ],
      "examples": [
       {
-       "sentence": "Please remember editorial.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The newspaper published an editorial calling for lower taxes.",
+       "blank_sentence": "The newspaper published an ____ calling for lower taxes.",
        "answer": "editorial",
        "accepted_answers": []
       }
@@ -93,14 +80,14 @@
     {
      "meaning_vi": "Thầy dạy.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education"
      ],
      "examples": [
       {
-       "sentence": "Studying educator helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "The educator handed out worksheets to every student in the class.",
+       "blank_sentence": "The ____ handed out worksheets to every student in the class.",
        "answer": "educator",
        "accepted_answers": []
       }
@@ -109,14 +96,14 @@
     {
      "meaning_vi": "Nhà sư phạm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education"
      ],
      "examples": [
       {
-       "sentence": "Studying educator helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "As an educator, he has spent his career studying how children learn to read.",
+       "blank_sentence": "As an ____, he has spent his career studying how children learn to read.",
        "answer": "educator",
        "accepted_answers": []
       }
@@ -126,7 +113,7 @@
   },
   {
    "word": "effectiveness",
-   "pronunciation": "/ɪ.ˈfɛk.tɪv.nəs/",
+   "pronunciation": "ɪ.ˈfɛk.tɪv.nəs",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -135,15 +122,14 @@
     {
      "meaning_vi": "Sự có hiệu lực.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "management",
-      "general"
+      "management"
      ],
      "examples": [
       {
-       "sentence": "Please remember effectiveness.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The report questions the effectiveness of the current tax rules.",
+       "blank_sentence": "The report questions the ____ of the current tax rules.",
        "answer": "effectiveness",
        "accepted_answers": []
       }
@@ -152,26 +138,18 @@
     {
      "meaning_vi": "Ấn tượng sâu sắc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "feelings",
-      "arts"
+      "arts",
+      "feelings"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember effectiveness.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "effectiveness",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
   {
    "word": "efficiency",
-   "pronunciation": "/ɪ.ˈfɪ.ʃən.si/",
+   "pronunciation": "ɪ.ˈfɪ.ʃən.si",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -180,15 +158,14 @@
     {
      "meaning_vi": "Hiệu lực, hiệu quả.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "management",
-      "general"
+      "management"
      ],
      "examples": [
       {
-       "sentence": "Please remember efficiency.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The new booking system improved the efficiency of the hotel office.",
+       "blank_sentence": "The new booking system improved the ____ of the hotel office.",
        "answer": "efficiency",
        "accepted_answers": []
       }
@@ -197,15 +174,14 @@
     {
      "meaning_vi": "Năng lực, khả năng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "general"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "efficiency is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The manager admired his efficiency in dealing with customer complaints.",
+       "blank_sentence": "The manager admired his ____ in dealing with customer complaints.",
        "answer": "efficiency",
        "accepted_answers": []
       }
@@ -214,16 +190,14 @@
     {
      "meaning_vi": "Năng suất, hiệu suất.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "industry",
-      "work",
-      "business"
+      "industry"
      ],
      "examples": [
       {
-       "sentence": "Please remember efficiency.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The factory raised its efficiency by replacing the old machines.",
+       "blank_sentence": "The factory raised its ____ by replacing the old machines.",
        "answer": "efficiency",
        "accepted_answers": []
       }
@@ -233,59 +207,30 @@
   },
   {
    "word": "efficiently",
-   "pronunciation": "/ɪ.ˈfɪ.ʃənt/",
+   "pronunciation": null,
    "cefr": "B2",
    "part_of_speech": [
-    "A"
+    "ADV"
    ],
    "senses": [
     {
-     "meaning_vi": "Có hiệu lực, có hiệu quả.",
-     "pos": "A",
-     "source": "dictionary",
+     "meaning_vi": "một cách hiệu quả, năng suất (ít tốn thời gian, công sức)",
+     "pos": "ADV",
+     "source": "manual review",
      "context_labels": [
       "management",
-      "general"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "Please remember efficiently.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The team completed the project efficiently and well under budget.",
+       "blank_sentence": "The team completed the project ____ and well under budget.",
        "answer": "efficiently",
        "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Có năng lực, có khả năng.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "work",
-      "general"
-     ],
-     "examples": [
+      },
       {
-       "sentence": "efficiently is important for career success.",
-       "blank_sentence": "____ is important for career success.",
-       "answer": "efficiently",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Có năng suất cao, có hiệu suất cao (máy... ).",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "industry",
-      "work",
-      "technology"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember efficiently.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She files her documents carefully so that she can find them efficiently.",
+       "blank_sentence": "She files her documents carefully so that she can find them ____.",
        "answer": "efficiently",
        "accepted_answers": []
       }
@@ -304,15 +249,14 @@
     {
      "meaning_vi": "Cái tôi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "psychology",
-      "philosophy"
+      "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember ego.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "His ego was hurt when nobody praised his speech.",
+       "blank_sentence": "His ____ was hurt when nobody praised his speech.",
        "answer": "ego",
        "accepted_answers": []
       }
@@ -322,7 +266,7 @@
   },
   {
    "word": "elaborate",
-   "pronunciation": "/ɪ.ˈlæ.bə.rət/",
+   "pronunciation": "ɪ.ˈlæ.bə.rət",
    "cefr": "C1",
    "part_of_speech": [
     "A",
@@ -332,15 +276,14 @@
     {
      "meaning_vi": "Phức tạp.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember elaborate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The instructions were so elaborate that nobody could follow them.",
+       "blank_sentence": "The instructions were so ____ that nobody could follow them.",
        "answer": "elaborate",
        "accepted_answers": []
       }
@@ -349,15 +292,21 @@
     {
      "meaning_vi": "Tỉ mỉ, kỹ lưỡng, công phu; trau chuốt, tinh vi.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "design",
       "arts"
      ],
      "examples": [
       {
-       "sentence": "Please remember elaborate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She prepared an elaborate report with charts and footnotes.",
+       "blank_sentence": "She prepared an ____ report with charts and footnotes.",
+       "answer": "elaborate",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The dress had elaborate embroidery along the sleeves.",
+       "blank_sentence": "The dress had ____ embroidery along the sleeves.",
        "answer": "elaborate",
        "accepted_answers": []
       }
@@ -366,16 +315,15 @@
     {
      "meaning_vi": "Thảo tỉ mỉ, thảo kỹ lưỡng, sửa soạn công phu; làm công phu, trau chuốt (văn); dựng lên.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "literature",
-      "work"
+      "literature"
      ],
      "examples": [
       {
-       "sentence": "Please remember elaborate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elaborate",
+       "sentence": "The committee elaborated a detailed plan for the new library.",
+       "blank_sentence": "The committee ____ a detailed plan for the new library.",
+       "answer": "elaborated",
        "accepted_answers": []
       }
      ]
@@ -383,16 +331,15 @@
     {
      "meaning_vi": "Chế tạo ra, sản ra.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "industry",
-      "work"
+      "industry"
      ],
      "examples": [
       {
-       "sentence": "Please remember elaborate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elaborate",
+       "sentence": "The company elaborates metal parts for aircraft engines.",
+       "blank_sentence": "The company ____ metal parts for aircraft engines.",
+       "answer": "elaborates",
        "accepted_answers": []
       }
      ]
@@ -400,14 +347,14 @@
     {
      "meaning_vi": "Nói thêm, cho thêm chi tiết.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "communication"
      ],
      "examples": [
       {
-       "sentence": "Please remember elaborate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Could you elaborate on your plan for the campaign?",
+       "blank_sentence": "Could you ____ on your plan for the campaign?",
        "answer": "elaborate",
        "accepted_answers": []
       }
@@ -416,16 +363,15 @@
     {
      "meaning_vi": "Trở thành tỉ mỉ; trở thành tinh vi.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember elaborate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elaborate",
+       "sentence": "The design elaborated into something far more complex than the first sketch.",
+       "blank_sentence": "The design ____ into something far more complex than the first sketch.",
+       "answer": "elaborated",
        "accepted_answers": []
       }
      ]
@@ -434,7 +380,7 @@
   },
   {
    "word": "elbow",
-   "pronunciation": "/ˈɛɫ.ˌboʊ/",
+   "pronunciation": "ˈɛɫ.ˌboʊ",
    "cefr": "B2",
    "part_of_speech": [
     "N",
@@ -444,15 +390,14 @@
     {
      "meaning_vi": "Khuỷu tay; khuỷu tay áo.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "body",
-      "clothing"
+      "body"
      ],
      "examples": [
       {
-       "sentence": "Please remember elbow.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He hurt his elbow while playing tennis on Saturday.",
+       "blank_sentence": "He hurt his ____ while playing tennis on Saturday.",
        "answer": "elbow",
        "accepted_answers": []
       }
@@ -461,16 +406,21 @@
     {
      "meaning_vi": "Góc, khuỷu (giống khuỷu tay).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "construction",
-      "engineering"
+      "engineering",
+      "construction"
      ],
      "examples": [
       {
-       "sentence": "Please remember elbow.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The plumber fitted a ninety-degree elbow to join the two pipes.",
+       "blank_sentence": "The plumber fitted a ninety-degree ____ to join the two pipes.",
+       "answer": "elbow",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Water was leaking from the elbow under the kitchen sink.",
+       "blank_sentence": "Water was leaking from the ____ under the kitchen sink.",
        "answer": "elbow",
        "accepted_answers": []
       }
@@ -479,16 +429,15 @@
     {
      "meaning_vi": "Thúc (bằng) khuỷu tay, hích.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
-      "body"
+      "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember elbow.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elbow",
+       "sentence": "She elbowed her brother to make him stop talking.",
+       "blank_sentence": "She ____ her brother to make him stop talking.",
+       "answer": "elbowed",
        "accepted_answers": []
       }
      ]
@@ -496,17 +445,22 @@
     {
      "meaning_vi": "Lượn khúc (đường đi, sông... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "geography",
-      "transportation",
-      "nature"
+      "transportation"
      ],
      "examples": [
       {
-       "sentence": "Please remember elbow.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elbow",
+       "sentence": "The road elbows sharply around the hill before reaching the coast.",
+       "blank_sentence": "The road ____ sharply around the hill before reaching the coast.",
+       "answer": "elbows",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The path elbows left just past the old bridge.",
+       "blank_sentence": "The path ____ left just past the old bridge.",
+       "answer": "elbows",
        "accepted_answers": []
       }
      ]
@@ -524,15 +478,21 @@
     {
      "meaning_vi": "Sự bầu cử; (thuộc) cử tri.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "politics",
       "government"
      ],
      "examples": [
       {
-       "sentence": "Please remember electoral.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The country is preparing for electoral reform before the next vote.",
+       "blank_sentence": "The country is preparing for ____ reform before the next vote.",
+       "answer": "electoral",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Observers described the electoral process as calm and fair.",
+       "blank_sentence": "Observers described the ____ process as calm and fair.",
        "answer": "electoral",
        "accepted_answers": []
       }
@@ -551,16 +511,14 @@
     {
      "meaning_vi": "Điện tử học.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "technology",
-      "science",
-      "engineering"
+      "technology"
      ],
      "examples": [
       {
-       "sentence": "Please remember electronics.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She studied electronics at a technical college near her home.",
+       "blank_sentence": "She studied ____ at a technical college near her home.",
        "answer": "electronics",
        "accepted_answers": []
       }
@@ -580,16 +538,21 @@
     {
      "meaning_vi": "Thanh lịch, tao nhã (người, cách ăn mặc... ); nhã (văn).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "appearance",
-      "clothing",
-      "literature"
+      "clothing"
      ],
      "examples": [
       {
-       "sentence": "Please remember elegant.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She wore an elegant black dress to the ceremony.",
+       "blank_sentence": "She wore an ____ black dress to the ceremony.",
+       "answer": "elegant",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The hotel lobby is elegant, with marble floors and tall mirrors.",
+       "blank_sentence": "The hotel lobby is ____, with marble floors and tall mirrors.",
        "answer": "elegant",
        "accepted_answers": []
       }
@@ -598,36 +561,20 @@
     {
      "meaning_vi": "Cùi lách hạng nhất, chiến, cừ.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "informal"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember elegant.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elegant",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Người thanh lịch, người tao nhã.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "appearance",
-      "social"
+      "appearance"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember elegant.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elegant",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
@@ -642,15 +589,14 @@
     {
      "meaning_vi": "Cơ bản, sơ yếu.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "general"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Studying elementary helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "The book explains elementary physics in simple language.",
+       "blank_sentence": "The book explains ____ physics in simple language.",
        "answer": "elementary",
        "accepted_answers": []
       }
@@ -659,15 +605,14 @@
     {
      "meaning_vi": "Không phân tách được.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "chemistry"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on elementary.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "Water is not an elementary substance because it can be split into hydrogen and oxygen.",
+       "blank_sentence": "Water is not an ____ substance because it can be split into hydrogen and oxygen.",
        "answer": "elementary",
        "accepted_answers": []
       }
@@ -686,16 +631,15 @@
     {
      "meaning_vi": "Nâng lên, đưa lên, giương (súng... ); ngẩng lên; ngước (mắt); cất cao (giọng nói).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember elevate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elevate",
+       "sentence": "The nurse elevated his injured leg on a soft pillow.",
+       "blank_sentence": "The nurse ____ his injured leg on a soft pillow.",
+       "answer": "elevated",
        "accepted_answers": []
       }
      ]
@@ -703,15 +647,14 @@
     {
      "meaning_vi": "Nâng cao (phẩm giá).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
-      "general"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember elevate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The ceremony was meant to elevate the dignity of the profession.",
+       "blank_sentence": "The ceremony was meant to ____ the dignity of the profession.",
        "answer": "elevate",
        "accepted_answers": []
       }
@@ -720,16 +663,15 @@
     {
      "meaning_vi": "Làm phấn khởi, làm phấn chấn; làm hân hoan, làm hoan hỉ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "emotions"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember elevate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "elevate",
+       "sentence": "The good news elevated everyone's spirits at the office.",
+       "blank_sentence": "The good news ____ everyone's spirits at the office.",
+       "answer": "elevated",
        "accepted_answers": []
       }
      ]
@@ -747,16 +689,14 @@
     {
      "meaning_vi": "Đủ điều kiện, đủ tư cách, thích hợp.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "general",
-      "law"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "eligible is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "Only students with good grades are eligible for the scholarship.",
+       "blank_sentence": "Only students with good grades are ____ for the scholarship.",
        "answer": "eligible",
        "accepted_answers": []
       }
@@ -765,15 +705,14 @@
     {
      "meaning_vi": "Có thể chọn được.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "relationships"
      ],
      "examples": [
       {
-       "sentence": "Please remember eligible.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "According to the local paper, he is still the town's most eligible bachelor.",
+       "blank_sentence": "According to the local paper, he is still the town's most ____ bachelor.",
        "answer": "eligible",
        "accepted_answers": []
       }
@@ -792,16 +731,15 @@
     {
      "meaning_vi": "Loại ra, loại trừ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "competition",
-      "general"
+      "competition"
      ],
      "examples": [
       {
-       "sentence": "Please remember eliminate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "eliminate",
+       "sentence": "Our team was eliminated in the first round of the tournament.",
+       "blank_sentence": "Our team was ____ in the first round of the tournament.",
+       "answer": "eliminated",
        "accepted_answers": []
       }
      ]
@@ -809,15 +747,21 @@
     {
      "meaning_vi": "Bài tiết.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "body"
+      "body",
+      "health"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps eliminate good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
+       "sentence": "The kidneys eliminate waste products from the blood.",
+       "blank_sentence": "The kidneys ____ waste products from the blood.",
+       "answer": "eliminate",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Drinking enough water helps your body eliminate toxins.",
+       "blank_sentence": "Drinking enough water helps your body ____ toxins.",
        "answer": "eliminate",
        "accepted_answers": []
       }
@@ -826,15 +770,14 @@
     {
      "meaning_vi": "Lờ đi (một phần của vấn đề).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "psychology",
-      "general"
+      "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember eliminate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "You cannot eliminate cost from the decision when the budget is so tight.",
+       "blank_sentence": "You cannot ____ cost from the decision when the budget is so tight.",
        "answer": "eliminate",
        "accepted_answers": []
       }
@@ -843,16 +786,15 @@
     {
      "meaning_vi": "Khử.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "general"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on eliminate.",
-       "blank_sentence": "Research on ____.",
-       "answer": "eliminate",
+       "sentence": "The treatment eliminates harmful bacteria from the water.",
+       "blank_sentence": "The treatment ____ harmful bacteria from the water.",
+       "answer": "eliminates",
        "accepted_answers": []
       }
      ]
@@ -860,15 +802,14 @@
     {
      "meaning_vi": "Rút ra (yếu tố... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "general"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Studying eliminate helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "Students learned to eliminate one variable from the pair of equations.",
+       "blank_sentence": "Students learned to ____ one variable from the pair of equations.",
        "answer": "eliminate",
        "accepted_answers": []
       }
@@ -888,15 +829,14 @@
     {
      "meaning_vi": "Ưu tú, xuất sắc.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "success",
-      "general"
+      "success"
      ],
      "examples": [
       {
-       "sentence": "Please remember elite.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He trained with an elite group of runners before the marathon.",
+       "blank_sentence": "He trained with an ____ group of runners before the marathon.",
        "answer": "elite",
        "accepted_answers": []
       }
@@ -905,16 +845,21 @@
     {
      "meaning_vi": "Phần tử ưu tú, xuất sắc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "social",
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember elite.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The party is controlled by a small elite of wealthy families.",
+       "blank_sentence": "The party is controlled by a small ____ of wealthy families.",
+       "answer": "elite",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Only a tiny elite could afford such schools in the past.",
+       "blank_sentence": "Only a tiny ____ could afford such schools in the past.",
        "answer": "elite",
        "accepted_answers": []
       }
@@ -923,16 +868,28 @@
     {
      "meaning_vi": "Người ưu tú, xuất sắc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "success",
-      "career"
+      "social",
+      "career",
+      "success"
      ],
      "examples": [
       {
-       "sentence": "Please remember elite.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She joined the elite of the country's surgeons after years of training.",
+       "blank_sentence": "She joined the ____ of the country's surgeons after years of training.",
+       "answer": "elite",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The scholarship is designed for the academic elite.",
+       "blank_sentence": "The scholarship is designed for the academic ____.",
+       "answer": "elite",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "These athletes are now part of the sporting elite.",
+       "blank_sentence": "These athletes are now part of the sporting ____.",
        "answer": "elite",
        "accepted_answers": []
       }
@@ -951,16 +908,22 @@
     {
      "meaning_vi": "Cho lên tàu (lính, hàng... ) ((từ Mỹ, nghĩa Mỹ) (cũng) imbark).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "transportation",
       "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember embark.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embark",
+       "sentence": "The navy embarked the troops at the harbour before dawn.",
+       "blank_sentence": "The navy ____ the troops at the harbour before dawn.",
+       "answer": "embarked",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Heavy equipment was embarked onto the transport ship last night.",
+       "blank_sentence": "Heavy equipment was ____ onto the transport ship last night.",
+       "answer": "embarked",
        "accepted_answers": []
       }
      ]
@@ -968,16 +931,22 @@
     {
      "meaning_vi": "Lên tàu.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "travel",
       "transportation"
      ],
      "examples": [
       {
-       "sentence": "embark is needed for trips.",
-       "blank_sentence": "____ is needed for trips.",
-       "answer": "embark",
+       "sentence": "We embarked at Southampton and sailed to New York.",
+       "blank_sentence": "We ____ at Southampton and sailed to New York.",
+       "answer": "embarked",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Passengers embarked quickly because the ferry was about to leave.",
+       "blank_sentence": "Passengers ____ quickly because the ferry was about to leave.",
+       "answer": "embarked",
        "accepted_answers": []
       }
      ]
@@ -985,15 +954,15 @@
     {
      "meaning_vi": "Lao vào, dấn mình vào, bắt tay vào (công việc gì... ) ((từ Mỹ, nghĩa Mỹ) (cũng) imbark).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "work"
      ],
      "examples": [
       {
-       "sentence": "embark is important for career success.",
-       "blank_sentence": "____ is important for career success.",
-       "answer": "embark",
+       "sentence": "She embarked on a new career as a nurse at forty.",
+       "blank_sentence": "She ____ on a new career as a nurse at forty.",
+       "answer": "embarked",
        "accepted_answers": []
       }
      ]
@@ -1011,15 +980,21 @@
     {
      "meaning_vi": "Sự lúng túng, sự ngượng nghịu; tình trạng lúng túng, tình trạng bối rối.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "feelings",
       "social"
      ],
      "examples": [
       {
-       "sentence": "Please remember embarrassment.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "His face turned red with embarrassment when he forgot her name.",
+       "blank_sentence": "His face turned red with ____ when he forgot her name.",
+       "answer": "embarrassment",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She hid her embarrassment behind a nervous laugh.",
+       "blank_sentence": "She hid her ____ behind a nervous laugh.",
        "answer": "embarrassment",
        "accepted_answers": []
       }
@@ -1028,15 +1003,21 @@
     {
      "meaning_vi": "Điều làm lúng túng, điều làm bối rối; điều làm ngượng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "feelings"
+      "feelings",
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through embarrassment.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "The leaking roof became an embarrassment for the hotel.",
+       "blank_sentence": "The leaking roof became an ____ for the hotel.",
+       "answer": "embarrassment",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "His loud joke was an embarrassment to the whole family.",
+       "blank_sentence": "His loud joke was an ____ to the whole family.",
        "answer": "embarrassment",
        "accepted_answers": []
       }
@@ -1046,43 +1027,37 @@
   },
   {
    "word": "embassy",
-   "pronunciation": "/ˈɛm.bə.si/",
+   "pronunciation": null,
    "cefr": "C1",
    "part_of_speech": [
     "N"
    ],
    "senses": [
     {
-     "meaning_vi": "Chức đại sứ, hàm đại sứ; toà đại sứ, sứ quán; đại sứ và cán bộ nhân viên (ở toà đại sứ).",
+     "meaning_vi": "đại sứ quán",
      "pos": "N",
-     "source": "dictionary",
+     "source": "manual review",
      "context_labels": [
+      "government",
       "politics",
-      "travel",
-      "government"
+      "travel"
      ],
      "examples": [
       {
-       "sentence": "Please remember embassy.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She went to the embassy to renew her visa.",
+       "blank_sentence": "She went to the ____ to renew her visa.",
        "answer": "embassy",
        "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Sứ mệnh.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "politics",
-      "government",
-      "religion"
-     ],
-     "examples": [
+      },
       {
-       "sentence": "Please remember embassy.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A small crowd gathered outside the embassy to protest.",
+       "blank_sentence": "A small crowd gathered outside the ____ to protest.",
+       "answer": "embassy",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The embassy helped the stranded tourists get home.",
+       "blank_sentence": "The ____ helped the stranded tourists get home.",
        "answer": "embassy",
        "accepted_answers": []
       }
@@ -1101,16 +1076,15 @@
     {
      "meaning_vi": "Ấn vào, đóng vào, gắn vào.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "design",
-      "general"
+      "design"
      ],
      "examples": [
       {
-       "sentence": "Please remember embed.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embed",
+       "sentence": "The jeweller embedded small diamonds in the silver ring.",
+       "blank_sentence": "The jeweller ____ small diamonds in the silver ring.",
+       "answer": "embedded",
        "accepted_answers": []
       }
      ]
@@ -1118,16 +1092,15 @@
     {
      "meaning_vi": "Ghi vào (trí nhớ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "psychology",
-      "technology"
+      "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember embed.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embed",
+       "sentence": "That song is embedded in my memory from childhood.",
+       "blank_sentence": "That song is ____ in my memory from childhood.",
+       "answer": "embedded",
        "accepted_answers": []
       }
      ]
@@ -1135,15 +1108,15 @@
     {
      "meaning_vi": "Ôm lấy, bao lấy.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember embed.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embed",
+       "sentence": "The village lies embedded among steep hills and pine forests.",
+       "blank_sentence": "The village lies ____ among steep hills and pine forests.",
+       "answer": "embedded",
        "accepted_answers": []
       }
      ]
@@ -1161,16 +1134,15 @@
     {
      "meaning_vi": "Là hiện thân của.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "culture",
-      "general"
+      "culture"
      ],
      "examples": [
       {
-       "sentence": "Please remember embody.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embody",
+       "sentence": "The old teacher embodies the values of patience and hard work.",
+       "blank_sentence": "The old teacher ____ the values of patience and hard work.",
+       "answer": "embodies",
        "accepted_answers": []
       }
      ]
@@ -1178,16 +1150,15 @@
     {
      "meaning_vi": "Biểu hiện.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "arts",
-      "general"
+      "arts"
      ],
      "examples": [
       {
-       "sentence": "Please remember embody.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embody",
+       "sentence": "The painting embodies the artist's love for the sea.",
+       "blank_sentence": "The painting ____ the artist's love for the sea.",
+       "answer": "embodies",
        "accepted_answers": []
       }
      ]
@@ -1195,15 +1166,15 @@
     {
      "meaning_vi": "Gồm, kể cả.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember embody.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embody",
+       "sentence": "The new law embodies many of the ideas from the public consultation.",
+       "blank_sentence": "The new law ____ many of the ideas from the public consultation.",
+       "answer": "embodies",
        "accepted_answers": []
       }
      ]
@@ -1212,7 +1183,7 @@
   },
   {
    "word": "embrace",
-   "pronunciation": "/ɪm.ˈbreɪs/",
+   "pronunciation": "ɪm.ˈbreɪs",
    "cefr": "B2",
    "part_of_speech": [
     "N",
@@ -1222,17 +1193,28 @@
     {
      "meaning_vi": "Sự ôm, cái ôm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
-      "feelings",
+      "relationships",
       "family",
-      "relationships"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember embrace.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She gave her daughter a warm embrace at the airport.",
+       "blank_sentence": "She gave her daughter a warm ____ at the airport.",
+       "answer": "embrace",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He held his friend in a long embrace after the reunion.",
+       "blank_sentence": "He held his friend in a long ____ after the reunion.",
+       "answer": "embrace",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The two leaders exchanged a brief embrace before the talks.",
+       "blank_sentence": "The two leaders exchanged a brief ____ before the talks.",
        "answer": "embrace",
        "accepted_answers": []
       }
@@ -1241,35 +1223,38 @@
     {
      "meaning_vi": "Sự ăn nằm với nhau.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "relationships",
-      "marriage"
+      "relationships"
      ],
-     "examples": [
-      {
-       "sentence": "embrace affects family life.",
-       "blank_sentence": "____ affects family life.",
-       "answer": "embrace",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Ôm, ôm chặt, ghì chặt.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
-      "feelings",
+      "relationships",
       "family",
-      "relationships"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember embrace.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embrace",
+       "sentence": "She embraced her mother when she arrived home.",
+       "blank_sentence": "She ____ her mother when she arrived home.",
+       "answer": "embraced",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The coach embraced the players after the final whistle.",
+       "blank_sentence": "The coach ____ the players after the final whistle.",
+       "answer": "embraced",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He embraced his old friend warmly at the station.",
+       "blank_sentence": "He ____ his old friend warmly at the station.",
+       "answer": "embraced",
        "accepted_answers": []
       }
      ]
@@ -1277,16 +1262,15 @@
     {
      "meaning_vi": "Nắm lấy (thời cơ... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "success",
-      "general"
+      "success"
      ],
      "examples": [
       {
-       "sentence": "Please remember embrace.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embrace",
+       "sentence": "The company embraced the chance to expand into Asia.",
+       "blank_sentence": "The company ____ the chance to expand into Asia.",
+       "answer": "embraced",
        "accepted_answers": []
       }
      ]
@@ -1294,16 +1278,15 @@
     {
      "meaning_vi": "Đi theo (đường lối, đảng phái, sự nghiệp... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "politics",
-      "work"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember embrace.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embrace",
+       "sentence": "The party embraced a more open policy on immigration.",
+       "blank_sentence": "The party ____ a more open policy on immigration.",
+       "answer": "embraced",
        "accepted_answers": []
       }
      ]
@@ -1311,15 +1294,15 @@
     {
      "meaning_vi": "Gồm, bao gồm.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember embrace.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embrace",
+       "sentence": "The course embraces both theory and practical work.",
+       "blank_sentence": "The course ____ both theory and practical work.",
+       "answer": "embraces",
        "accepted_answers": []
       }
      ]
@@ -1327,15 +1310,14 @@
     {
      "meaning_vi": "Bao quát (nhìn, nắm).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "photography"
      ],
      "examples": [
       {
-       "sentence": "Please remember embrace.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Standing on the roof, we could embrace the whole city in one view.",
+       "blank_sentence": "Standing on the roof, we could ____ the whole city in one view.",
        "answer": "embrace",
        "accepted_answers": []
       }
@@ -1344,18 +1326,11 @@
     {
      "meaning_vi": "Gây áp lực (đối với quan toà).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember embrace.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "embrace",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
@@ -1370,15 +1345,14 @@
     {
      "meaning_vi": "Sự nổi lên, sự hiện ra, sự lòi ra.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "science"
      ],
      "examples": [
       {
-       "sentence": "Please remember emergence.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The emergence of the butterfly from its cocoon takes about an hour.",
+       "blank_sentence": "The ____ of the butterfly from its cocoon takes about an hour.",
        "answer": "emergence",
        "accepted_answers": []
       }
@@ -1387,15 +1361,14 @@
     {
      "meaning_vi": "Sự nổi bật lên, sự rõ nét lên; sự nổi lên, sự nảy ra (vấn đề... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "social"
      ],
      "examples": [
       {
-       "sentence": "Please remember emergence.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The emergence of social media changed how people get their news.",
+       "blank_sentence": "The ____ of social media changed how people get their news.",
        "answer": "emergence",
        "accepted_answers": []
       }
@@ -1404,16 +1377,21 @@
     {
      "meaning_vi": "Sự thoát khỏi (sự đau khổ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "health",
-      "psychology"
+      "psychology",
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember emergence.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The book describes her emergence from a long period of grief.",
+       "blank_sentence": "The book describes her ____ from a long period of grief.",
+       "answer": "emergence",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "After years of struggle, his emergence from poverty seemed like a miracle.",
+       "blank_sentence": "After years of struggle, his ____ from poverty seemed like a miracle.",
        "answer": "emergence",
        "accepted_answers": []
       }
@@ -1432,15 +1410,21 @@
     {
      "meaning_vi": "Sự phát ra (ánh sáng, nhiệt... ), sự bốc ra, sự toả ra (mùi vị, hơi... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "science",
       "environment"
      ],
      "examples": [
       {
-       "sentence": "Research on emission.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "The emission of heat from the engine melted the plastic cover.",
+       "blank_sentence": "The ____ of heat from the engine melted the plastic cover.",
+       "answer": "emission",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Scientists measured the emission of gases from the volcano.",
+       "blank_sentence": "Scientists measured the ____ of gases from the volcano.",
        "answer": "emission",
        "accepted_answers": []
       }
@@ -1449,16 +1433,15 @@
     {
      "meaning_vi": "Vật phát ra, vật bốc ra, vật toả ra.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "environment",
-      "science"
+      "environment"
      ],
      "examples": [
       {
-       "sentence": "Please remember emission.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "emission",
+       "sentence": "Car emissions are a major cause of air pollution in cities.",
+       "blank_sentence": "Car ____ are a major cause of air pollution in cities.",
+       "answer": "emissions",
        "accepted_answers": []
       }
      ]
@@ -1466,33 +1449,23 @@
     {
      "meaning_vi": "Sự xuất tinh.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "body"
+      "health"
      ],
-     "examples": [
-      {
-       "sentence": "Regular exercise helps emission good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
-       "answer": "emission",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự phát hành (giấy bạc... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "finance",
-      "money",
-      "economy"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember emission.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The bank controlled the emission of paper money during the war.",
+       "blank_sentence": "The bank controlled the ____ of paper money during the war.",
        "answer": "emission",
        "accepted_answers": []
       }
@@ -1502,42 +1475,37 @@
   },
   {
    "word": "emotionally",
-   "pronunciation": "/.ʃnəl/",
+   "pronunciation": null,
    "cefr": "B2",
    "part_of_speech": [
-    "A"
+    "ADV"
    ],
    "senses": [
     {
-     "meaning_vi": "Cảm động, xúc động, xúc cảm.",
-     "pos": "A",
-     "source": "dictionary",
+     "meaning_vi": "về mặt tình cảm, cảm xúc; một cách xúc động",
+     "pos": "ADV",
+     "source": "manual review",
      "context_labels": [
+      "emotions",
       "feelings",
-      "emotions"
+      "psychology"
      ],
      "examples": [
       {
-       "sentence": "Please remember emotionally.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She was emotionally exhausted after the long trial.",
+       "blank_sentence": "She was ____ exhausted after the long trial.",
        "answer": "emotionally",
        "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Dễ cảm động, dễ xúc động, dễ xúc cảm.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "feelings",
-      "personality",
-      "emotions"
-     ],
-     "examples": [
+      },
       {
-       "sentence": "Please remember emotionally.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He spoke emotionally about his childhood in the village.",
+       "blank_sentence": "He spoke ____ about his childhood in the village.",
+       "answer": "emotionally",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Children need to feel emotionally safe at school.",
+       "blank_sentence": "Children need to feel ____ safe at school.",
        "answer": "emotionally",
        "accepted_answers": []
       }
@@ -1556,15 +1524,21 @@
     {
      "meaning_vi": "Đế quốc; đế chế.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "history",
       "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember empire.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The Roman empire stretched from Britain to the Middle East.",
+       "blank_sentence": "The Roman ____ stretched from Britain to the Middle East.",
+       "answer": "empire",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Trade routes helped the empire grow rich and powerful.",
+       "blank_sentence": "Trade routes helped the ____ grow rich and powerful.",
        "answer": "empire",
        "accepted_answers": []
       }
@@ -1573,15 +1547,21 @@
     {
      "meaning_vi": "Empire (thuộc) kiểu đế chế Na-po-lê-ông I (quần áo, đồ đạc).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "clothing",
       "history"
      ],
      "examples": [
       {
-       "sentence": "Please remember empire.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The living room was furnished in Empire style, with heavy dark wood.",
+       "blank_sentence": "The living room was furnished in ____ style, with heavy dark wood.",
+       "answer": "Empire",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She wore an empire dress with a high waistline.",
+       "blank_sentence": "She wore an ____ dress with a high waistline.",
        "answer": "empire",
        "accepted_answers": []
       }
@@ -1590,15 +1570,14 @@
     {
      "meaning_vi": "Sự khống chế hoàn toàn, sự kiểm soát hoàn toàn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "business",
-      "general"
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember empire.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The company built an empire in the coffee trade.",
+       "blank_sentence": "The company built an ____ in the coffee trade.",
        "answer": "empire",
        "accepted_answers": []
       }
@@ -1617,15 +1596,21 @@
     {
      "meaning_vi": "Theo lối kinh nghiệm, kinh nghiệm chủ nghĩa.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "science",
       "philosophy"
      ],
      "examples": [
       {
-       "sentence": "Research on empirical.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "The theory is supported by empirical evidence from dozens of studies.",
+       "blank_sentence": "The theory is supported by ____ evidence from dozens of studies.",
+       "answer": "empirical",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "His claims sound reasonable but lack empirical support.",
+       "blank_sentence": "His claims sound reasonable but lack ____ support.",
        "answer": "empirical",
        "accepted_answers": []
       }
@@ -1635,7 +1620,7 @@
   },
   {
    "word": "empower",
-   "pronunciation": "/ɪm.ˈpɑʊ.ər/",
+   "pronunciation": "ɪm.ˈpɑʊ.ər",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -1644,18 +1629,15 @@
     {
      "meaning_vi": "Cho quyền, trao quyền, cho phép.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "work",
-      "politics",
-      "management"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember empower.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "empower",
+       "sentence": "The new law empowers local councils to fine polluters.",
+       "blank_sentence": "The new law ____ local councils to fine polluters.",
+       "answer": "empowers",
        "accepted_answers": []
       }
      ]
@@ -1663,15 +1645,15 @@
     {
      "meaning_vi": "Làm cho có thể, làm cho có khả năng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember empower.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "empower",
+       "sentence": "Learning to read empowers adults to manage their own affairs.",
+       "blank_sentence": "Learning to read ____ adults to manage their own affairs.",
+       "answer": "empowers",
        "accepted_answers": []
       }
      ]
@@ -1689,15 +1671,21 @@
     {
      "meaning_vi": "Ban hành (đạo luật).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
       "government"
      ],
      "examples": [
       {
-       "sentence": "Please remember enact.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Parliament enacted the new housing law last year.",
+       "blank_sentence": "Parliament ____ the new housing law last year.",
+       "answer": "enacted",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The government plans to enact stricter rules on plastic waste.",
+       "blank_sentence": "The government plans to ____ stricter rules on plastic waste.",
        "answer": "enact",
        "accepted_answers": []
       }
@@ -1706,16 +1694,22 @@
     {
      "meaning_vi": "Đóng, diễn (vai kịch... trên sân khấu, trong đời sống).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "entertainment",
       "arts"
      ],
      "examples": [
       {
-       "sentence": "Please remember enact.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "enact",
+       "sentence": "The students enacted a short play about saving water.",
+       "blank_sentence": "The students ____ a short play about saving water.",
+       "answer": "enacted",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "In the final scene, the actor enacts a soldier returning home.",
+       "blank_sentence": "In the final scene, the actor ____ a soldier returning home.",
+       "answer": "enacts",
        "accepted_answers": []
       }
      ]
@@ -1724,7 +1718,7 @@
   },
   {
    "word": "encompass",
-   "pronunciation": "/ɪn.ˈkəm.pəs/",
+   "pronunciation": "ɪn.ˈkəm.pəs",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -1733,16 +1727,15 @@
     {
      "meaning_vi": "Vây quanh, bao quanh.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "geography"
      ],
      "examples": [
       {
-       "sentence": "Please remember encompass.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "encompass",
+       "sentence": "The lake is encompassed by pine forests and low hills.",
+       "blank_sentence": "The lake is ____ by pine forests and low hills.",
+       "answer": "encompassed",
        "accepted_answers": []
       }
      ]
@@ -1750,15 +1743,15 @@
     {
      "meaning_vi": "Bao gồm chứa đựng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "general"
      ],
      "examples": [
       {
-       "sentence": "Please remember encompass.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "encompass",
+       "sentence": "The course encompasses grammar, writing and speaking practice.",
+       "blank_sentence": "The course ____ grammar, writing and speaking practice.",
+       "answer": "encompasses",
        "accepted_answers": []
       }
      ]
@@ -1766,20 +1759,13 @@
     {
      "meaning_vi": "Hoàn thiện, hoàn thành.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
+      "work",
       "management",
       "success"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember encompass.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "encompass",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
@@ -1794,17 +1780,21 @@
     {
      "meaning_vi": "Sự làm can đảm, sự làm mạnh dạn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
       "feelings",
-      "encouragement",
-      "motivation"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through encouragement.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "With a little encouragement from her coach, she tried the jump again.",
+       "blank_sentence": "With a little ____ from her coach, she tried the jump again.",
+       "answer": "encouragement",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "His kind words gave me the encouragement I needed to speak up.",
+       "blank_sentence": "His kind words gave me the ____ I needed to speak up.",
        "answer": "encouragement",
        "accepted_answers": []
       }
@@ -1813,17 +1803,14 @@
     {
      "meaning_vi": "Sự khuyến khích, sự cổ vũ, sự động viên.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "social",
-      "feelings",
-      "encouragement"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Studying encouragement helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "The teacher's encouragement helped the shy boy read aloud in class.",
+       "blank_sentence": "The teacher's ____ helped the shy boy read aloud in class.",
        "answer": "encouragement",
        "accepted_answers": []
       }
@@ -1832,17 +1819,21 @@
     {
      "meaning_vi": "Sự giúp đỡ, sự ủng hộ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
       "relationships",
-      "encouragement",
-      "support"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through encouragement.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "The club offers encouragement and advice to young musicians.",
+       "blank_sentence": "The club offers ____ and advice to young musicians.",
+       "answer": "encouragement",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He found encouragement among friends after losing his job.",
+       "blank_sentence": "He found ____ among friends after losing his job.",
        "answer": "encouragement",
        "accepted_answers": []
       }
@@ -1862,17 +1853,21 @@
     {
      "meaning_vi": "Làm can đảm, làm mạnh dạn.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
       "feelings",
-      "encouragement",
-      "motivation"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through encouraging.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "Her encouraging smile made the new student feel welcome.",
+       "blank_sentence": "Her ____ smile made the new student feel welcome.",
+       "answer": "encouraging",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The coach's encouraging words helped him finish the race.",
+       "blank_sentence": "The coach's ____ words helped him finish the race.",
        "answer": "encouraging",
        "accepted_answers": []
       }
@@ -1881,17 +1876,14 @@
     {
      "meaning_vi": "Khuyến khích, cổ vũ, động viên.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "education",
-      "social",
-      "feelings",
-      "encouragement"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Studying encouraging helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "The first test results were encouraging, so the class kept practising.",
+       "blank_sentence": "The first test results were ____, so the class kept practising.",
        "answer": "encouraging",
        "accepted_answers": []
       }
@@ -1900,17 +1892,21 @@
     {
      "meaning_vi": "Giúp đỡ, ủng hộ.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
       "relationships",
-      "encouragement",
-      "support"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through encouraging.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "The neighbours were encouraging when we started the community garden.",
+       "blank_sentence": "The neighbours were ____ when we started the community garden.",
+       "answer": "encouraging",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "It was encouraging to see so many volunteers at the shelter.",
+       "blank_sentence": "It was ____ to see so many volunteers at the shelter.",
        "answer": "encouraging",
        "accepted_answers": []
       }
@@ -1919,15 +1915,14 @@
     {
      "meaning_vi": "Dạng phân từ hiện tại và danh động từ (gerund) của encourage.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "grammar"
      ],
      "examples": [
       {
-       "sentence": "Please remember encouraging.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The teacher kept encouraging the students to ask questions.",
+       "blank_sentence": "The teacher kept ____ the students to ask questions.",
        "answer": "encouraging",
        "accepted_answers": []
       }
@@ -1937,7 +1932,7 @@
   },
   {
    "word": "endeavor",
-   "pronunciation": "/ɪn.ˈdɛ.vɜː/",
+   "pronunciation": "ɪn.ˈdɛ.vɜː",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -1946,16 +1941,14 @@
     {
      "meaning_vi": "(như) endeavour.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "success",
-      "spelling"
+      "success"
      ],
      "examples": [
       {
-       "sentence": "Please remember endeavor.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The project was a bold endeavor that took five years to finish.",
+       "blank_sentence": "The project was a bold ____ that took five years to finish.",
        "answer": "endeavor",
        "accepted_answers": []
       }
@@ -1965,7 +1958,7 @@
   },
   {
    "word": "endless",
-   "pronunciation": "/ˈɛnd.ləs/",
+   "pronunciation": "ˈɛnd.ləs",
    "cefr": "C1",
    "part_of_speech": [
     "A"
@@ -1974,17 +1967,14 @@
     {
      "meaning_vi": "Vô tận, vĩnh viễn, không bao giờ hết.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
-      "general",
-      "feelings",
-      "philosophy"
+      "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember endless.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The desert stretched out before us like an endless sea of sand.",
+       "blank_sentence": "The desert stretched out before us like an ____ sea of sand.",
        "answer": "endless",
        "accepted_answers": []
       }
@@ -1993,15 +1983,14 @@
     {
      "meaning_vi": "Không ngừng, liên tục.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember endless.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The endless noise from the building site gave me a headache.",
+       "blank_sentence": "The ____ noise from the building site gave me a headache.",
        "answer": "endless",
        "accepted_answers": []
       }
@@ -2020,18 +2009,22 @@
     {
      "meaning_vi": "Chứng thực đằng sau (séc... ); viết đằng sau, ghi đằng sau (một văn kiện).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "finance",
-      "money",
-      "law"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember endorse.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "You must endorse the cheque before you cash it.",
+       "blank_sentence": "You must ____ the cheque before you cash it.",
        "answer": "endorse",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He endorsed the back of the contract and returned it by post.",
+       "blank_sentence": "He ____ the back of the contract and returned it by post.",
+       "answer": "endorsed",
        "accepted_answers": []
       }
      ]
@@ -2039,18 +2032,15 @@
     {
      "meaning_vi": "Xác nhận; tán thành (lời nói, ý kiến... ); (thông tục) xác nhận chất lượng được quảng cáo (của món hàng... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "business",
-      "media",
-      "politics",
-      "marketing"
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember endorse.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "endorse",
+       "sentence": "The mayor endorsed the plan to build a new library.",
+       "blank_sentence": "The mayor ____ the plan to build a new library.",
+       "answer": "endorsed",
        "accepted_answers": []
       }
      ]
@@ -2068,17 +2058,21 @@
     {
      "meaning_vi": "Sự chứng thực đằng sau (séc... ); lời viết đằng sau, lời ghi đằng sau (một văn kiện).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "finance",
-      "money",
-      "law"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember endorsement.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A signature on the back of a cheque is called an endorsement.",
+       "blank_sentence": "A signature on the back of a cheque is called an ____.",
+       "answer": "endorsement",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The bank rejected the draft because the endorsement was missing.",
+       "blank_sentence": "The bank rejected the draft because the ____ was missing.",
        "answer": "endorsement",
        "accepted_answers": []
       }
@@ -2087,17 +2081,14 @@
     {
      "meaning_vi": "Sự xác nhận; sự tán thành.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "business",
-      "media",
-      "politics",
-      "marketing"
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember endorsement.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Her proposal won the endorsement of the whole committee.",
+       "blank_sentence": "Her proposal won the ____ of the whole committee.",
        "answer": "endorsement",
        "accepted_answers": []
       }
@@ -2107,7 +2098,7 @@
   },
   {
    "word": "endure",
-   "pronunciation": "/ɪn.ˈdʊr/",
+   "pronunciation": "ɪn.ˈdʊr",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -2116,17 +2107,15 @@
     {
      "meaning_vi": "Chịu đựng, cam chịu, chịu được.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "feelings",
-      "general",
-      "emotions"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember endure.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "endure",
+       "sentence": "The villagers endured weeks without electricity after the storm.",
+       "blank_sentence": "The villagers ____ weeks without electricity after the storm.",
+       "answer": "endured",
        "accepted_answers": []
       }
      ]
@@ -2134,16 +2123,15 @@
     {
      "meaning_vi": "Kéo dài, tồn tại.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember endure.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "endure",
+       "sentence": "The old bridge has endured for more than two centuries.",
+       "blank_sentence": "The old bridge has ____ for more than two centuries.",
+       "answer": "endured",
        "accepted_answers": []
       }
      ]
@@ -2161,18 +2149,15 @@
     {
      "meaning_vi": "Làm cho có hiệu lực, làm cho có sức mạnh (một lý lẽ), đòi cho được (một yêu sách).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "government",
-      "politics",
-      "formal"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember enforce.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "enforce",
+       "sentence": "The court enforced the tenant's right to repairs.",
+       "blank_sentence": "The court ____ the tenant's right to repairs.",
+       "answer": "enforced",
        "accepted_answers": []
       }
      ]
@@ -2180,35 +2165,30 @@
     {
      "meaning_vi": "Ép làm, thúc ép, ép buộc (một việc gì).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "law",
-      "work",
-      "government"
+      "law"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember enforce.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "enforce",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Bắt tôn trọng, bắt tuân theo; đem thi hành (luật lệ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
-      "government",
-      "safety"
+      "government"
      ],
      "examples": [
       {
-       "sentence": "Please remember enforce.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Police officers enforce the parking rules in the city centre.",
+       "blank_sentence": "Police officers ____ the parking rules in the city centre.",
+       "answer": "enforce",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The agency was set up to enforce food safety standards.",
+       "blank_sentence": "The agency was set up to ____ food safety standards.",
        "answer": "enforce",
        "accepted_answers": []
       }
@@ -2227,16 +2207,14 @@
     {
      "meaning_vi": "Sự thúc ép, sự ép buộc.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "general",
-      "government"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember enforcement.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The enforcement of the new deadline forced everyone to work late.",
+       "blank_sentence": "The ____ of the new deadline forced everyone to work late.",
        "answer": "enforcement",
        "accepted_answers": []
       }
@@ -2245,16 +2223,21 @@
     {
      "meaning_vi": "Sự bắt tôn trọng, sự bắt tuân theo; sự đem thi hành (luật lệ), sự thực thi.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
-      "government",
-      "crime"
+      "government"
      ],
      "examples": [
       {
-       "sentence": "Please remember enforcement.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Local authorities are responsible for the enforcement of building codes.",
+       "blank_sentence": "Local authorities are responsible for the ____ of building codes.",
+       "answer": "enforcement",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Weak enforcement of the speed limit makes this road dangerous.",
+       "blank_sentence": "Weak ____ of the speed limit makes this road dangerous.",
        "answer": "enforcement",
        "accepted_answers": []
       }
@@ -2264,7 +2247,7 @@
   },
   {
    "word": "engagement",
-   "pronunciation": "/ɪn.ˈɡeɪdʒ.mənt/",
+   "pronunciation": "ɪn.ˈɡeɪdʒ.mənt",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -2273,15 +2256,21 @@
     {
      "meaning_vi": "Sự hứa hẹn, sự ước hẹn, sự cam kết, sự ràng buộc, sự hứa hôn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "relationships",
-      "marriage"
+      "marriage",
+      "relationships"
      ],
      "examples": [
       {
-       "sentence": "engagement affects family life.",
-       "blank_sentence": "____ affects family life.",
+       "sentence": "They announced their engagement at a family dinner.",
+       "blank_sentence": "They announced their ____ at a family dinner.",
+       "answer": "engagement",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The couple broke off their engagement last spring.",
+       "blank_sentence": "The couple broke off their ____ last spring.",
        "answer": "engagement",
        "accepted_answers": []
       }
@@ -2290,17 +2279,22 @@
     {
      "meaning_vi": "Sự hứa gặp.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "social",
-      "time",
-      "communication"
+      "time"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through engagement.",
-       "blank_sentence": "Meeting friends through ____.",
+       "sentence": "I have a previous engagement and cannot attend the meeting.",
+       "blank_sentence": "I have a previous ____ and cannot attend the meeting.",
        "answer": "engagement",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She cancelled all her engagements for the weekend.",
+       "blank_sentence": "She cancelled all her ____ for the weekend.",
+       "answer": "engagements",
        "accepted_answers": []
       }
      ]
@@ -2308,16 +2302,21 @@
     {
      "meaning_vi": "Sự thuê mướn (người làm... ), sự tuyển mộ.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "work",
-      "career",
-      "business"
+      "career"
      ],
      "examples": [
       {
-       "sentence": "engagement is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The engagement of two new teachers was approved by the board.",
+       "blank_sentence": "The ____ of two new teachers was approved by the board.",
+       "answer": "engagement",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The company announced the engagement of twenty extra staff for the summer.",
+       "blank_sentence": "The company announced the ____ of twenty extra staff for the summer.",
        "answer": "engagement",
        "accepted_answers": []
       }
@@ -2326,36 +2325,30 @@
     {
      "meaning_vi": "Công việc làm (của người thư ký, người giúp việc... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "general",
-      "daily life",
-      "career"
+      "work"
      ],
-     "examples": [
-      {
-       "sentence": "engagement is important for career success.",
-       "blank_sentence": "____ is important for career success.",
-       "answer": "engagement",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự gài (số... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "technology",
-      "transportation",
-      "engineering"
+      "engineering",
+      "transportation"
      ],
      "examples": [
       {
-       "sentence": "Please remember engagement.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The mechanic checked the engagement of the gears before the test drive.",
+       "blank_sentence": "The mechanic checked the ____ of the gears before the test drive.",
+       "answer": "engagement",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The driver felt a smooth engagement of the gears as the bus moved off.",
+       "blank_sentence": "The driver felt a smooth ____ of the gears as the bus moved off.",
        "answer": "engagement",
        "accepted_answers": []
       }
@@ -2364,16 +2357,14 @@
     {
      "meaning_vi": "Sự giao chiến; cuộc đánh nhau.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "general",
-      "conflict"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember engagement.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The soldiers were wounded in a brief engagement near the border.",
+       "blank_sentence": "The soldiers were wounded in a brief ____ near the border.",
        "answer": "engagement",
        "accepted_answers": []
       }
@@ -2393,15 +2384,14 @@
     {
      "meaning_vi": "Dạng phân từ hiện tại và danh động từ (gerund) của engage.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "grammar"
      ],
      "examples": [
       {
-       "sentence": "Please remember engaging.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She is engaging a lawyer to review the contract.",
+       "blank_sentence": "She is ____ a lawyer to review the contract.",
        "answer": "engaging",
        "accepted_answers": []
       }
@@ -2410,17 +2400,21 @@
     {
      "meaning_vi": "Lôi kéo, hấp dẫn; duyên dáng (nụ cười, giọng nói, cái nhìn... ).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "personality",
       "appearance",
-      "social",
-      "media"
+      "personality"
      ],
      "examples": [
       {
-       "sentence": "Please remember engaging.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The professor gave an engaging talk about volcanoes.",
+       "blank_sentence": "The professor gave an ____ talk about volcanoes.",
+       "answer": "engaging",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Her engaging smile made everyone in the room relax.",
+       "blank_sentence": "Her ____ smile made everyone in the room relax.",
        "answer": "engaging",
        "accepted_answers": []
       }
@@ -2439,17 +2433,21 @@
     {
      "meaning_vi": "Thú vị, thích thú.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "entertainment",
-      "leisure",
-      "feelings",
-      "emotions"
+      "leisure"
      ],
      "examples": [
       {
-       "sentence": "Please remember enjoyable.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The picnic was enjoyable despite the cloudy weather.",
+       "blank_sentence": "The picnic was ____ despite the cloudy weather.",
+       "answer": "enjoyable",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "We had an enjoyable evening at the jazz club.",
+       "blank_sentence": "We had an ____ evening at the jazz club.",
        "answer": "enjoyable",
        "accepted_answers": []
       }
@@ -2468,17 +2466,14 @@
     {
      "meaning_vi": "Làm giàu, làm giàu thêm, làm phong phú.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "education",
-      "culture",
-      "finance"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Please remember enrich.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Reading stories from other countries can enrich your understanding of the world.",
+       "blank_sentence": "Reading stories from other countries can ____ your understanding of the world.",
        "answer": "enrich",
        "accepted_answers": []
       }
@@ -2487,16 +2482,21 @@
     {
      "meaning_vi": "Làm tốt thêm, làm màu mỡ thêm; bón phân (đất trồng).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "farming",
-      "environment",
-      "plants"
+      "environment"
      ],
      "examples": [
       {
-       "sentence": "Please remember enrich.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Farmers enrich the soil with compost every autumn.",
+       "blank_sentence": "Farmers ____ the soil with compost every autumn.",
+       "answer": "enrich",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The river floods enrich the fields with fresh mud each year.",
+       "blank_sentence": "The river floods ____ the fields with fresh mud each year.",
        "answer": "enrich",
        "accepted_answers": []
       }
@@ -2505,16 +2505,22 @@
     {
      "meaning_vi": "Cho vitamin vào (thức ăn, bánh mì... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "food"
+      "food",
+      "health"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps enrich good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
+       "sentence": "Many countries enrich flour with iron and folic acid.",
+       "blank_sentence": "Many countries ____ flour with iron and folic acid.",
        "answer": "enrich",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The cereal is enriched with extra vitamins before it is packaged.",
+       "blank_sentence": "The cereal is ____ with extra vitamins before it is packaged.",
+       "answer": "enriched",
        "accepted_answers": []
       }
      ]
@@ -2532,18 +2538,15 @@
     {
      "meaning_vi": "Tuyển (quân... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "general",
-      "work",
-      "government"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember enroll.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "enroll",
+       "sentence": "The army enrolled thousands of young men in the spring.",
+       "blank_sentence": "The army ____ thousands of young men in the spring.",
+       "answer": "enrolled",
        "accepted_answers": []
       }
      ]
@@ -2551,16 +2554,22 @@
     {
      "meaning_vi": "Kết nạp vào, ghi tên cho vào (hội... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "education"
+      "education",
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through enroll.",
-       "blank_sentence": "Meeting friends through ____.",
-       "answer": "enroll",
+       "sentence": "She enrolled in an evening class to improve her English.",
+       "blank_sentence": "She ____ in an evening class to improve her English.",
+       "answer": "enrolled",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "More than a hundred students enrolled for the course this year.",
+       "blank_sentence": "More than a hundred students ____ for the course this year.",
+       "answer": "enrolled",
        "accepted_answers": []
       }
      ]
@@ -2568,17 +2577,22 @@
     {
      "meaning_vi": "Ghi vào (sổ sách toà án).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
-      "government",
-      "formal"
+      "government"
      ],
      "examples": [
       {
-       "sentence": "Please remember enroll.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "enroll",
+       "sentence": "The clerk enrolled the case in the court register.",
+       "blank_sentence": "The clerk ____ the case in the court register.",
+       "answer": "enrolled",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The deed was enrolled at the county office last month.",
+       "blank_sentence": "The deed was ____ at the county office last month.",
+       "answer": "enrolled",
        "accepted_answers": []
       }
      ]
@@ -2596,16 +2610,15 @@
     {
      "meaning_vi": "Xảy ra sau đó.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember ensue.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "ensue",
+       "sentence": "A loud crash came from the kitchen, and a long silence ensued.",
+       "blank_sentence": "A loud crash came from the kitchen, and a long silence ____.",
+       "answer": "ensued",
        "accepted_answers": []
       }
      ]
@@ -2613,17 +2626,22 @@
     {
      "meaning_vi": "Sinh ra từ.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "philosophy",
-      "cause"
+      "formal",
+      "literature"
      ],
      "examples": [
       {
-       "sentence": "Please remember ensue.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Serious health problems can ensue from years of poor sleep.",
+       "blank_sentence": "Serious health problems can ____ from years of poor sleep.",
        "answer": "ensue",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Confusion ensued from the sudden change of rules.",
+       "blank_sentence": "Confusion ____ from the sudden change of rules.",
+       "answer": "ensued",
        "accepted_answers": []
       }
      ]
@@ -2632,7 +2650,7 @@
   },
   {
    "word": "enterprise",
-   "pronunciation": "/ˈɛn.tər.ˌprɑɪz/",
+   "pronunciation": "ˈɛn.tər.ˌprɑɪz",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -2641,55 +2659,93 @@
     {
      "meaning_vi": "Tổ chức kinh doanh, hãng, công ti.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "finance",
-      "work"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember enterprise.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She runs a small enterprise that repairs bicycles.",
+       "blank_sentence": "She runs a small ____ that repairs bicycles.",
        "answer": "enterprise",
-       "accepted_answers": []
+       "accepted_answers": [
+        "business",
+        "company"
+       ]
+      },
+      {
+       "sentence": "The government offers tax breaks to new enterprises in the region.",
+       "blank_sentence": "The government offers tax breaks to new ____ in the region.",
+       "answer": "enterprises",
+       "accepted_answers": [
+        "businesses",
+        "companies"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Việc làm khó khăn, mạo hiểm.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "work",
       "business",
+      "work",
       "success"
      ],
      "examples": [
       {
-       "sentence": "Please remember enterprise.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Climbing the north face in winter was a dangerous enterprise.",
+       "blank_sentence": "Climbing the north face in winter was a dangerous ____.",
        "answer": "enterprise",
-       "accepted_answers": []
+       "accepted_answers": [
+        "undertaking"
+       ]
+      },
+      {
+       "sentence": "Translating the entire poem into English proved a bold enterprise.",
+       "blank_sentence": "Translating the entire poem into English proved a bold ____.",
+       "answer": "enterprise",
+       "accepted_answers": [
+        "undertaking"
+       ]
+      },
+      {
+       "sentence": "Few investors would support such a risky enterprise in the desert.",
+       "blank_sentence": "Few investors would support such a risky ____ in the desert.",
+       "answer": "enterprise",
+       "accepted_answers": [
+        "venture",
+        "undertaking"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sáng kiến; khả năng đề xuất và thực hiện ý tưởng mới.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "success",
-      "creativity"
+      "success"
      ],
      "examples": [
       {
-       "sentence": "Please remember enterprise.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Her enterprise turned a tiny market stall into a busy shop.",
+       "blank_sentence": "Her ____ turned a tiny market stall into a busy shop.",
        "answer": "enterprise",
-       "accepted_answers": []
+       "accepted_answers": [
+        "initiative"
+       ]
+      },
+      {
+       "sentence": "The company rewards enterprise and quick thinking.",
+       "blank_sentence": "The company rewards ____ and quick thinking.",
+       "answer": "enterprise",
+       "accepted_answers": [
+        "initiative"
+       ]
       }
      ]
     }
@@ -2707,32 +2763,41 @@
     {
      "meaning_vi": "Giải trí, vui thú, thú vị.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "entertainment",
       "leisure"
      ],
      "examples": [
       {
-       "sentence": "Please remember entertaining.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The magician put on a very entertaining show for the children.",
+       "blank_sentence": "The magician put on a very ____ show for the children.",
        "answer": "entertaining",
-       "accepted_answers": []
+       "accepted_answers": [
+        "enjoyable"
+       ]
+      },
+      {
+       "sentence": "His stories about village life are always entertaining.",
+       "blank_sentence": "His stories about village life are always ____.",
+       "answer": "entertaining",
+       "accepted_answers": [
+        "enjoyable"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Dạng phân từ hiện tại và danh động từ (gerund) của entertain.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "grammar"
      ],
      "examples": [
       {
-       "sentence": "Please remember entertaining.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She earns extra money by entertaining guests at weddings.",
+       "blank_sentence": "She earns extra money by ____ guests at weddings.",
        "answer": "entertaining",
        "accepted_answers": []
       }
@@ -2742,7 +2807,7 @@
   },
   {
    "word": "enthusiast",
-   "pronunciation": "/-tʰjuː-/",
+   "pronunciation": "/-æst/",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -2751,19 +2816,18 @@
     {
      "meaning_vi": "Người hăng hái, người có nhiệt tình; người say mê.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "hobby",
-      "sports",
-      "personality",
-      "leisure"
+      "hobby"
      ],
      "examples": [
       {
-       "sentence": "Please remember enthusiast.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "My uncle is a cycling enthusiast who rides fifty kilometres every weekend.",
+       "blank_sentence": "My uncle is a cycling ____ who rides fifty kilometres every weekend.",
        "answer": "enthusiast",
-       "accepted_answers": []
+       "accepted_answers": [
+        "fan"
+       ]
       }
      ]
     }
@@ -2780,17 +2844,15 @@
     {
      "meaning_vi": "Cho đầu đề, cho tên (sách... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "literature",
-      "publishing",
-      "formal"
+      "literature"
      ],
      "examples": [
       {
-       "sentence": "Please remember entitle.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "entitle",
+       "sentence": "He entitled his collection of poems Night Trains.",
+       "blank_sentence": "He ____ his collection of poems Night Trains.",
+       "answer": "entitled",
        "accepted_answers": []
       }
      ]
@@ -2798,16 +2860,22 @@
     {
      "meaning_vi": "Xưng hô bằng tước.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "social",
-      "formal"
+      "formal",
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Meeting friends through entitle.",
-       "blank_sentence": "Meeting friends through ____.",
-       "answer": "entitle",
+       "sentence": "The press entitled him the king of comedy after his third film.",
+       "blank_sentence": "The press ____ him the king of comedy after his third film.",
+       "answer": "entitled",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The queen entitled the young soldier Earl of March for his courage.",
+       "blank_sentence": "The queen ____ the young soldier Earl of March for his courage.",
+       "answer": "entitled",
        "accepted_answers": []
       }
      ]
@@ -2815,18 +2883,15 @@
     {
      "meaning_vi": "Cho quyền (làm gì... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "law",
-      "work",
-      "formal",
-      "rights"
+      "law"
      ],
      "examples": [
       {
-       "sentence": "Please remember entitle.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "entitle",
+       "sentence": "This ticket entitles you to a free drink at the bar.",
+       "blank_sentence": "This ticket ____ you to a free drink at the bar.",
+       "answer": "entitles",
        "accepted_answers": []
       }
      ]
@@ -2838,41 +2903,36 @@
    "pronunciation": null,
    "cefr": "C1",
    "part_of_speech": [
-    "X"
+    "N"
    ],
    "senses": [
-    {
-     "meaning_vi": "Tai mũi họng (ear, nose and throat).",
-     "pos": "X",
-     "source": "dictionary",
-     "context_labels": [
-      "medicine",
-      "health",
-      "body"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember entity.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "entity",
-       "accepted_answers": []
-      }
-     ]
-    },
     {
      "meaning_vi": "Thực thể, thực tại; đơn vị riêng biệt",
      "pos": "N",
      "source": "manual review",
      "context_labels": [
-      "general",
-      "science",
+      "philosophy",
       "business",
-      "philosophy"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Please remember entity.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Each department is treated as a separate legal entity.",
+       "blank_sentence": "Each department is treated as a separate legal ____.",
+       "answer": "entity",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "In the story, the fog behaves like a living entity.",
+       "blank_sentence": "In the story, the fog behaves like a living ____.",
+       "answer": "entity",
+       "accepted_answers": [
+        "being"
+       ]
+      },
+      {
+       "sentence": "The island became a single political entity after the treaty.",
+       "blank_sentence": "The island became a single political ____ after the treaty.",
        "answer": "entity",
        "accepted_answers": []
       }
@@ -2891,17 +2951,24 @@
     {
      "meaning_vi": "Chủ doanh nghiệp, nhà thầu, chủ xí nghiệp",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "finance",
-      "work"
+      "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember entrepreneur.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A young entrepreneur opened three coffee shops in the city.",
+       "blank_sentence": "A young ____ opened three coffee shops in the city.",
        "answer": "entrepreneur",
+       "accepted_answers": [
+        "businessman"
+       ]
+      },
+      {
+       "sentence": "The prize goes to entrepreneurs who create jobs in rural areas.",
+       "blank_sentence": "The prize goes to ____ who create jobs in rural areas.",
+       "answer": "entrepreneurs",
        "accepted_answers": []
       }
      ]
@@ -2910,7 +2977,7 @@
   },
   {
    "word": "envelope",
-   "pronunciation": "/ˈɛn.və.ˌloʊp/",
+   "pronunciation": "ˈɛn.və.ˌloʊp",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -2919,17 +2986,21 @@
     {
      "meaning_vi": "Bao, bọc bì; phong bì.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "daily life",
       "communication",
-      "general",
-      "formal"
+      "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember envelope.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She sealed the letter in a brown envelope and posted it.",
+       "blank_sentence": "She sealed the letter in a brown ____ and posted it.",
+       "answer": "envelope",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He opened the envelope and found a plane ticket inside.",
+       "blank_sentence": "He opened the ____ and found a plane ticket inside.",
        "answer": "envelope",
        "accepted_answers": []
       }
@@ -2938,17 +3009,14 @@
     {
      "meaning_vi": "Hình bao, bao.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "general",
-      "daily life",
-      "education"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on envelope.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "In geometry, the envelope of a family of lines is a curve that touches each line.",
+       "blank_sentence": "In geometry, the ____ of a family of lines is a curve that touches each line.",
        "answer": "envelope",
        "accepted_answers": []
       }
@@ -2957,17 +3025,14 @@
     {
      "meaning_vi": "Vỏ bọc (khí cầu); bầu khí (khí cầu).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "engineering",
-      "general",
-      "travel",
-      "technology"
+      "engineering"
      ],
      "examples": [
       {
-       "sentence": "Please remember envelope.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The balloon's fabric envelope holds the heated air that lifts it.",
+       "blank_sentence": "The balloon's fabric ____ holds the heated air that lifts it.",
        "answer": "envelope",
        "accepted_answers": []
       }
@@ -2976,19 +3041,25 @@
     {
      "meaning_vi": "Màng bao, vỏ bao.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
       "medicine",
-      "general",
-      "daily life"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on envelope.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "The virus is surrounded by a protective envelope of fat and protein.",
+       "blank_sentence": "The virus is surrounded by a protective ____ of fat and protein.",
        "answer": "envelope",
        "accepted_answers": []
+      },
+      {
+       "sentence": "Each nerve fibre is wrapped in a thin envelope of connective tissue.",
+       "blank_sentence": "Each nerve fibre is wrapped in a thin ____ of connective tissue.",
+       "answer": "envelope",
+       "accepted_answers": [
+        "sheath"
+       ]
       }
      ]
     }
@@ -3006,16 +3077,22 @@
     {
      "meaning_vi": "Dịch.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "health",
       "medicine"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps epidemic good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
+       "sentence": "Cholera is an epidemic disease that spreads through dirty water.",
+       "blank_sentence": "Cholera is an ____ disease that spreads through dirty water.",
        "answer": "epidemic",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Epidemic diseases spread quickly in crowded refugee camps.",
+       "blank_sentence": "____ diseases spread quickly in crowded refugee camps.",
+       "answer": "Epidemic",
        "accepted_answers": []
       }
      ]
@@ -3023,19 +3100,18 @@
     {
      "meaning_vi": "Bệnh dịch ((nghĩa đen) & (nghĩa bóng)).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "social",
-      "medicine",
-      "safety"
+      "health"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps epidemic good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
+       "sentence": "Health workers struggled to contain the epidemic in the capital.",
+       "blank_sentence": "Health workers struggled to contain the ____ in the capital.",
        "answer": "epidemic",
-       "accepted_answers": []
+       "accepted_answers": [
+        "outbreak"
+       ]
       }
      ]
     }
@@ -3043,152 +3119,30 @@
   },
   {
    "word": "equality",
-   "pronunciation": "/ˈi.kwəl/",
+   "pronunciation": null,
    "cefr": "C1",
    "part_of_speech": [
-    "A",
-    "N",
-    "V"
+    "N"
    ],
    "senses": [
-    {
-     "meaning_vi": "Ngang, bằng.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "mathematics"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember equality.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "equality",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Ngang sức (cuộc đấu... ).",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "sports",
-      "competition"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember equality.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "equality",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Đủ sức, đủ khả năng; đáp ứng được.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "work",
-      "ability"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember equality.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "equality",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Bình đẳng.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "social",
-      "politics",
-      "law",
-      "society"
-     ],
-     "examples": [
-      {
-       "sentence": "Meeting friends through equality.",
-       "blank_sentence": "Meeting friends through ____.",
-       "answer": "equality",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Người ngang hàng, người ngang tài ngang sức.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "social"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember equality.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "equality",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Vật ngang nhau, vật bằng nhau.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "science",
-      "mathematics"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember equality.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "equality",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Bằng, ngang, sánh kịp, bì kịp.",
-     "pos": "V",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "education",
-      "competition"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember equality.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "equality",
-       "accepted_answers": []
-      }
-     ]
-    },
     {
      "meaning_vi": "Sự bình đẳng, sự công bằng",
      "pos": "N",
      "source": "manual review",
      "context_labels": [
       "law",
-      "politics",
-      "social",
-      "society"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember equality.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The law guarantees equality between men and women at work.",
+       "blank_sentence": "The law guarantees ____ between men and women at work.",
+       "answer": "equality",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Students marched through the city to demand equality in education.",
+       "blank_sentence": "Students marched through the city to demand ____ in education.",
        "answer": "equality",
        "accepted_answers": []
       }
@@ -3207,16 +3161,14 @@
     {
      "meaning_vi": "Sự làm cân bằng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "science",
-      "mathematics"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Please remember equation.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Critics dislike the equation of success with money.",
+       "blank_sentence": "Critics dislike the ____ of success with money.",
        "answer": "equation",
        "accepted_answers": []
       }
@@ -3225,17 +3177,15 @@
     {
      "meaning_vi": "Lượng bù sai.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
       "engineering",
-      "general",
-      "mathematics"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on equation.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "The equation of time explains why the sun is not always highest at noon.",
+       "blank_sentence": "The ____ of time explains why the sun is not always highest at noon.",
        "answer": "equation",
        "accepted_answers": []
       }
@@ -3244,16 +3194,21 @@
     {
      "meaning_vi": "Phương trình.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
-      "science",
-      "mathematics"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Studying equation helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
+       "sentence": "Solve the equation for x and show each step of your work.",
+       "blank_sentence": "Solve the ____ for x and show each step of your work.",
+       "answer": "equation",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "This equation describes how pressure changes with temperature.",
+       "blank_sentence": "This ____ describes how pressure changes with temperature.",
        "answer": "equation",
        "accepted_answers": []
       }
@@ -3265,24 +3220,25 @@
    "word": "equip",
    "pronunciation": null,
    "cefr": "B2",
-   "part_of_speech": [],
+   "part_of_speech": [
+    "V"
+   ],
    "senses": [
     {
      "meaning_vi": "Trang bị, bố trí (trang thiết bị)",
      "pos": "V",
      "source": "manual review",
      "context_labels": [
-      "work",
-      "general",
-      "technology",
-      "engineering"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "equip is important for career success.",
-       "blank_sentence": "____ is important for career success.",
-       "answer": "equip",
-       "accepted_answers": []
+       "sentence": "The new laboratory is equipped with modern microscopes and computers.",
+       "blank_sentence": "The new laboratory is ____ with modern microscopes and computers.",
+       "answer": "equipped",
+       "accepted_answers": [
+        "fitted"
+       ]
       }
      ]
     }
@@ -3292,21 +3248,39 @@
    "word": "equivalent",
    "pronunciation": null,
    "cefr": "B2",
-   "part_of_speech": [],
+   "part_of_speech": [
+    "A"
+   ],
    "senses": [
     {
      "meaning_vi": "Tương đương, ngang bằng",
      "pos": "A",
      "source": "manual review",
      "context_labels": [
-      "general",
       "science",
-      "mathematics"
+      "finance",
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Please remember equivalent.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A litre of water is equivalent to one kilogram in weight.",
+       "blank_sentence": "A litre of water is ____ to one kilogram in weight.",
+       "answer": "equivalent",
+       "accepted_answers": [
+        "equal"
+       ]
+      },
+      {
+       "sentence": "His silence was equivalent to a refusal.",
+       "blank_sentence": "His silence was ____ to a refusal.",
+       "answer": "equivalent",
+       "accepted_answers": [
+        "equal"
+       ]
+      },
+      {
+       "sentence": "Employers treat the two qualifications as equivalent.",
+       "blank_sentence": "Employers treat the two qualifications as ____.",
        "answer": "equivalent",
        "accepted_answers": []
       }
@@ -3316,7 +3290,7 @@
   },
   {
    "word": "era",
-   "pronunciation": "/ˈɛr.ə/",
+   "pronunciation": "ˈɛr.ə",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -3325,35 +3299,49 @@
     {
      "meaning_vi": "Thời đại, kỷ nguyên.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
-      "history"
+      "history",
+      "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember era.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The invention of the internet began a new era in communication.",
+       "blank_sentence": "The invention of the internet began a new ____ in communication.",
        "answer": "era",
-       "accepted_answers": []
+       "accepted_answers": [
+        "age"
+       ]
+      },
+      {
+       "sentence": "The museum has a room devoted to the era of steam trains.",
+       "blank_sentence": "The museum has a room devoted to the ____ of steam trains.",
+       "answer": "era",
+       "accepted_answers": [
+        "age"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Đại.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
       "history",
-      "time",
-      "geography"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on era.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "Dinosaurs ruled the land during the Mesozoic era.",
+       "blank_sentence": "Dinosaurs ruled the land during the Mesozoic ____.",
        "answer": "era",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Geologists divide the history of the earth into long eras.",
+       "blank_sentence": "Geologists divide the history of the earth into long ____.",
+       "answer": "eras",
        "accepted_answers": []
       }
      ]
@@ -3372,34 +3360,48 @@
     {
      "meaning_vi": "Thẳng, đứng thẳng.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "appearance",
       "body"
      ],
      "examples": [
       {
-       "sentence": "Please remember erect.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She sat erect in the saddle and watched the horizon.",
+       "blank_sentence": "She sat ____ in the saddle and watched the horizon.",
        "answer": "erect",
-       "accepted_answers": []
+       "accepted_answers": [
+        "upright"
+       ]
+      },
+      {
+       "sentence": "The old soldier still walked with an erect posture.",
+       "blank_sentence": "The old soldier still walked with an ____ posture.",
+       "answer": "erect",
+       "accepted_answers": [
+        "upright"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Dựng đứng (tóc... ).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "appearance",
-      "feelings",
-      "body"
+      "feelings"
      ],
      "examples": [
       {
-       "sentence": "Please remember erect.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The cat's fur stood erect when the dog came near.",
+       "blank_sentence": "The cat's fur stood ____ when the dog came near.",
+       "answer": "erect",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Every hair on my arms stood erect in the freezing wind.",
+       "blank_sentence": "Every hair on my arms stood ____ in the freezing wind.",
        "answer": "erect",
        "accepted_answers": []
       }
@@ -3408,17 +3410,15 @@
     {
      "meaning_vi": "Dựng đứng thẳng, đặt đứng thẳng.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "construction",
-      "general",
-      "engineering"
+      "construction"
      ],
      "examples": [
       {
-       "sentence": "Please remember erect.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "erect",
+       "sentence": "The workers erected the tent poles before the storm arrived.",
+       "blank_sentence": "The workers ____ the tent poles before the storm arrived.",
+       "answer": "erected",
        "accepted_answers": []
       }
      ]
@@ -3426,17 +3426,15 @@
     {
      "meaning_vi": "Dựng nên, xây dựng ((nghĩa đen) & (nghĩa bóng)).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "construction",
-      "general",
-      "government"
+      "construction"
      ],
      "examples": [
       {
-       "sentence": "Please remember erect.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "erect",
+       "sentence": "The town erected a statue in honour of the old doctor.",
+       "blank_sentence": "The town ____ a statue in honour of the old doctor.",
+       "answer": "erected",
        "accepted_answers": []
       }
      ]
@@ -3444,54 +3442,64 @@
     {
      "meaning_vi": "Làm cương lên.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
       "body",
+      "health",
       "medicine"
      ],
-     "examples": [
-      {
-       "sentence": "Regular exercise helps erect good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
-       "answer": "erect",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Ghép, lắp ráp.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "construction",
-      "engineering",
-      "general",
-      "technology"
+      "engineering"
      ],
      "examples": [
       {
-       "sentence": "Please remember erect.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "erect",
+       "sentence": "The crew erected the scaffolding in a single morning.",
+       "blank_sentence": "The crew ____ the scaffolding in a single morning.",
+       "answer": "erected",
        "accepted_answers": []
+      },
+      {
+       "sentence": "Engineers erected the steel frame section by section.",
+       "blank_sentence": "Engineers ____ the steel frame section by section.",
+       "answer": "erected",
+       "accepted_answers": [
+        "assembled"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Dựng (hình... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "education",
       "science",
       "construction"
      ],
      "examples": [
       {
-       "sentence": "Please remember erect.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The teacher asked us to erect a perpendicular at point A.",
+       "blank_sentence": "The teacher asked us to ____ a perpendicular at point A.",
+       "answer": "erect",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "In the proof, a square is erected on each side of the triangle.",
+       "blank_sentence": "In the proof, a square is ____ on each side of the triangle.",
+       "answer": "erected",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The students learned to erect a triangle on a given base.",
+       "blank_sentence": "The students learned to ____ a triangle on a given base.",
        "answer": "erect",
        "accepted_answers": []
       }
@@ -3500,20 +3508,12 @@
     {
      "meaning_vi": "Cương lên.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "body",
-      "health",
-      "medicine"
+      "health"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember erect.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "erect",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
@@ -3528,16 +3528,21 @@
     {
      "meaning_vi": "Phun (núi lửa).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "nature",
-      "environment",
-      "safety"
+      "environment"
      ],
      "examples": [
       {
-       "sentence": "Plants and erupt.",
-       "blank_sentence": "Plants and ____.",
+       "sentence": "The volcano erupted without warning and buried the village in ash.",
+       "blank_sentence": "The volcano ____ without warning and buried the village in ash.",
+       "answer": "erupted",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Scientists watch the mountain closely because it may erupt again.",
+       "blank_sentence": "Scientists watch the mountain closely because it may ____ again.",
        "answer": "erupt",
        "accepted_answers": []
       }
@@ -3546,18 +3551,15 @@
     {
      "meaning_vi": "Nổ ra (chiến tranh... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "politics",
-      "safety",
-      "conflict"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember erupt.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "erupt",
+       "sentence": "Fighting erupted along the border before dawn.",
+       "blank_sentence": "Fighting ____ along the border before dawn.",
+       "answer": "erupted",
        "accepted_answers": []
       }
      ]
@@ -3565,15 +3567,21 @@
     {
      "meaning_vi": "Nhú lên, mọc (răng).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "body"
+      "body",
+      "health"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps erupt good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
+       "sentence": "Her baby's first tooth erupted at six months.",
+       "blank_sentence": "Her baby's first tooth ____ at six months.",
+       "answer": "erupted",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "A wisdom tooth may erupt sideways and cause severe pain.",
+       "blank_sentence": "A wisdom tooth may ____ sideways and cause severe pain.",
        "answer": "erupt",
        "accepted_answers": []
       }
@@ -3592,16 +3600,21 @@
     {
      "meaning_vi": "Leo thang chiến tranh.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military",
-      "politics",
-      "conflict"
+      "politics"
      ],
      "examples": [
       {
-       "sentence": "Please remember escalate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The two countries escalated the conflict by sending more troops.",
+       "blank_sentence": "The two countries ____ the conflict by sending more troops.",
+       "answer": "escalated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Leaders feared the dispute would escalate into a full war.",
+       "blank_sentence": "Leaders feared the dispute would ____ into a full war.",
        "answer": "escalate",
        "accepted_answers": []
       }
@@ -3611,7 +3624,7 @@
   },
   {
    "word": "essence",
-   "pronunciation": "/ˈɛ.sᵊnts/",
+   "pronunciation": "ˈɛ.sᵊnts",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -3620,16 +3633,14 @@
     {
      "meaning_vi": "Tính chất (nghĩa đen) & (nghĩa bóng)).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "philosophy",
-      "science"
+      "philosophy"
      ],
      "examples": [
       {
-       "sentence": "Please remember essence.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The essence of her teaching is patience with beginners.",
+       "blank_sentence": "The ____ of her teaching is patience with beginners.",
        "answer": "essence",
        "accepted_answers": []
       }
@@ -3638,15 +3649,14 @@
     {
      "meaning_vi": "Bản chất, thực chất.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "philosophy"
      ],
      "examples": [
       {
-       "sentence": "Please remember essence.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "In essence, the report says the same thing as last year.",
+       "blank_sentence": "In ____, the report says the same thing as last year.",
        "answer": "essence",
        "accepted_answers": []
       }
@@ -3655,17 +3665,22 @@
     {
      "meaning_vi": "Vật tồn tại; thực tế (tinh thần vật chất).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "philosophy",
-      "science",
-      "general"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Please remember essence.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "essence",
+       "sentence": "Plato argued that beauty and justice are eternal essences.",
+       "blank_sentence": "Plato argued that beauty and justice are eternal ____.",
+       "answer": "essences",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Some thinkers treat numbers as real essences rather than human inventions.",
+       "blank_sentence": "Some thinkers treat numbers as real ____ rather than human inventions.",
+       "answer": "essences",
        "accepted_answers": []
       }
      ]
@@ -3673,16 +3688,22 @@
     {
      "meaning_vi": "Nước hoa.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "daily life",
       "shopping"
      ],
      "examples": [
       {
-       "sentence": "Please remember essence.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "She added a few drops of rose essence to the bath water.",
+       "blank_sentence": "She added a few drops of rose ____ to the bath water.",
        "answer": "essence",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The shop sells soaps and essences made from local herbs.",
+       "blank_sentence": "The shop sells soaps and ____ made from local herbs.",
+       "answer": "essences",
        "accepted_answers": []
       }
      ]
@@ -3691,81 +3712,46 @@
   },
   {
    "word": "essentially",
-   "pronunciation": "/ɪ.ˈsɛnt.ʃəl/",
+   "pronunciation": null,
    "cefr": "B2",
    "part_of_speech": [
-    "A",
-    "N"
+    "ADV"
    ],
    "senses": [
     {
-     "meaning_vi": "Cần thiết, thiết yếu, cốt yếu, chủ yếu.",
-     "pos": "A",
-     "source": "dictionary",
+     "meaning_vi": "về cơ bản, thực chất là",
+     "pos": "ADV",
+     "source": "manual review",
      "context_labels": [
-      "general",
-      "philosophy",
-      "formal"
-     ],
-     "examples": [
-      {
-       "sentence": "Please remember essentially.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "essentially",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Bản chất, cốt lõi, cơ bản, thực chất.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
+      "communication",
+      "formal",
       "philosophy"
      ],
      "examples": [
       {
-       "sentence": "Please remember essentially.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The two plans are essentially the same.",
+       "blank_sentence": "The two plans are ____ the same.",
        "answer": "essentially",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Tinh chất, tinh.",
-     "pos": "A",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "science",
-      "philosophy"
-     ],
-     "examples": [
+       "accepted_answers": [
+        "basically"
+       ]
+      },
       {
-       "sentence": "Please remember essentially.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "He is essentially a shy man who avoids large parties.",
+       "blank_sentence": "He is ____ a shy man who avoids large parties.",
        "answer": "essentially",
-       "accepted_answers": []
-      }
-     ]
-    },
-    {
-     "meaning_vi": "Yếu tố cần thiết.",
-     "pos": "N",
-     "source": "dictionary",
-     "context_labels": [
-      "general",
-      "work",
-      "philosophy"
-     ],
-     "examples": [
+       "accepted_answers": [
+        "basically",
+        "fundamentally"
+       ]
+      },
       {
-       "sentence": "Please remember essentially.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "essentially",
-       "accepted_answers": []
+       "sentence": "Essentially, the job is about answering customers' emails.",
+       "blank_sentence": "____, the job is about answering customers' emails.",
+       "answer": "Essentially",
+       "accepted_answers": [
+        "Basically"
+       ]
       }
      ]
     }
@@ -3773,7 +3759,7 @@
   },
   {
    "word": "establishment",
-   "pronunciation": "/ɪ.ˈstæ.blɪʃ.mənt/",
+   "pronunciation": "ɪ.ˈstæ.blɪʃ.mənt",
    "cefr": "C1",
    "part_of_speech": [
     "N"
@@ -3782,54 +3768,66 @@
     {
      "meaning_vi": "Sự thành lập, sự thiết lập, sự kiến lập.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "business",
-      "general",
-      "government",
-      "management"
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember establishment.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The establishment of the new school took almost two years.",
+       "blank_sentence": "The ____ of the new school took almost two years.",
        "answer": "establishment",
-       "accepted_answers": []
+       "accepted_answers": [
+        "founding"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự đặt (ai vào một địa vị).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
       "formal",
-      "general",
-      "government"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "establishment is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The establishment of women in senior roles has taken decades.",
+       "blank_sentence": "The ____ of women in senior roles has taken decades.",
        "answer": "establishment",
        "accepted_answers": []
+      },
+      {
+       "sentence": "His establishment as party leader was confirmed at the spring meeting.",
+       "blank_sentence": "His ____ as party leader was confirmed at the spring meeting.",
+       "answer": "establishment",
+       "accepted_answers": [
+        "appointment"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự chứng minh, sự xác minh (sự kiện... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "science",
-      "law"
+      "law",
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Please remember establishment.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The establishment of the facts took the court several weeks.",
+       "blank_sentence": "The ____ of the facts took the court several weeks.",
+       "answer": "establishment",
+       "accepted_answers": [
+        "proof"
+       ]
+      },
+      {
+       "sentence": "Scientists demanded the establishment of a link before any new rules.",
+       "blank_sentence": "Scientists demanded the ____ of a link before any new rules.",
        "answer": "establishment",
        "accepted_answers": []
       }
@@ -3838,16 +3836,21 @@
     {
      "meaning_vi": "Sự đem vào, sự đưa vào (thói quen, sự tín ngưỡng... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "culture",
-      "religion",
-      "society"
+      "religion"
      ],
      "examples": [
       {
-       "sentence": "Please remember establishment.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The establishment of a weekly market brought traders from nearby towns.",
+       "blank_sentence": "The ____ of a weekly market brought traders from nearby towns.",
+       "answer": "establishment",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Missionaries worked for the establishment of their faith across the region.",
+       "blank_sentence": "Missionaries worked for the ____ of their faith across the region.",
        "answer": "establishment",
        "accepted_answers": []
       }
@@ -3856,16 +3859,21 @@
     {
      "meaning_vi": "Sự chính thức hoá (nhà thờ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "religion",
-      "formal",
-      "government"
+      "formal"
      ],
      "examples": [
       {
-       "sentence": "Please remember establishment.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The establishment of the national church gave the king control of its lands.",
+       "blank_sentence": "The ____ of the national church gave the king control of its lands.",
+       "answer": "establishment",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Debate about the establishment of religion still divides the country.",
+       "blank_sentence": "Debate about the ____ of religion still divides the country.",
        "answer": "establishment",
        "accepted_answers": []
       }
@@ -3874,34 +3882,48 @@
     {
      "meaning_vi": "Tổ chức (quân đội, hải quân, hành chính... ); cơ sở (kinh doanh).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
-      "government",
-      "military"
+      "government"
      ],
      "examples": [
       {
-       "sentence": "Please remember establishment.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The hotel is a small family establishment with only ten rooms.",
+       "blank_sentence": "The hotel is a small family ____ with only ten rooms.",
        "answer": "establishment",
-       "accepted_answers": []
+       "accepted_answers": [
+        "business"
+       ]
+      },
+      {
+       "sentence": "Military establishments across the region were placed on alert.",
+       "blank_sentence": "Military ____ across the region were placed on alert.",
+       "answer": "establishments",
+       "accepted_answers": [
+        "bases"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Số người hầu; quân số, lực lượng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "military",
-      "work",
-      "government"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "Please remember establishment.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The school has an establishment of twelve teachers and one secretary.",
+       "blank_sentence": "The school has an ____ of twelve teachers and one secretary.",
+       "answer": "establishment",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "In those days, a house of that size needed an establishment of six servants.",
+       "blank_sentence": "In those days, a house of that size needed an ____ of six servants.",
        "answer": "establishment",
        "accepted_answers": []
       }
@@ -3911,7 +3933,7 @@
   },
   {
    "word": "eternal",
-   "pronunciation": "/ɪ.ˈtɜː.nᵊl/",
+   "pronunciation": "ɪ.ˈtɜː.nᵊl",
    "cefr": "C1",
    "part_of_speech": [
     "A"
@@ -3920,36 +3942,55 @@
     {
      "meaning_vi": "Tồn tại, vĩnh cửu, đời đời, vĩnh viễn, bất diệt.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
+      "philosophy",
       "religion",
-      "philosophy"
+      "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember eternal.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The lovers swore eternal loyalty to each other.",
+       "blank_sentence": "The lovers swore ____ loyalty to each other.",
        "answer": "eternal",
-       "accepted_answers": []
+       "accepted_answers": [
+        "everlasting"
+       ]
+      },
+      {
+       "sentence": "Many religions promise eternal life after death.",
+       "blank_sentence": "Many religions promise ____ life after death.",
+       "answer": "eternal",
+       "accepted_answers": [
+        "everlasting"
+       ]
+      },
+      {
+       "sentence": "Nothing in this world is eternal, not even the mountains.",
+       "blank_sentence": "Nothing in this world is ____, not even the mountains.",
+       "answer": "eternal",
+       "accepted_answers": [
+        "everlasting"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Không ngừng, thường xuyên.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "time",
-      "general",
-      "daily life"
+      "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember eternal.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "I am tired of his eternal complaints about the weather.",
+       "blank_sentence": "I am tired of his ____ complaints about the weather.",
        "answer": "eternal",
-       "accepted_answers": []
+       "accepted_answers": [
+        "constant",
+        "endless"
+       ]
       }
      ]
     }
@@ -3966,16 +4007,21 @@
     {
      "meaning_vi": "Đạo đức, (thuộc) luân thường đạo lý, (thuộc) luân lý.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "philosophy",
-      "social",
-      "religion"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Please remember ethic.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "A strong work ethic is valued in every profession.",
+       "blank_sentence": "A strong work ____ is valued in every profession.",
+       "answer": "ethic",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The volunteers share a strict ethic of honesty and care.",
+       "blank_sentence": "The volunteers share a strict ____ of honesty and care.",
        "answer": "ethic",
        "accepted_answers": []
       }
@@ -3984,17 +4030,14 @@
     {
      "meaning_vi": "Hợp với luân thường đạo lý, đúng với nguyên tắc xử thế (một cá nhân); đúng nội quy (một tổ chức).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "work",
-      "social",
-      "philosophy",
-      "formal"
+      "work"
      ],
      "examples": [
       {
-       "sentence": "ethic is important for career success.",
-       "blank_sentence": "____ is important for career success.",
+       "sentence": "The company's ethic of fair dealing won it loyal customers.",
+       "blank_sentence": "The company's ____ of fair dealing won it loyal customers.",
        "answer": "ethic",
        "accepted_answers": []
       }
@@ -4003,39 +4046,21 @@
     {
      "meaning_vi": "Đúng quy cách (thuốc).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "medicine",
-      "health",
-      "safety",
-      "industry"
+      "medicine"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember ethic.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "ethic",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Chỉ bán theo đơn thầy thuốc.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "medicine",
-      "law",
-      "health"
+      "law"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember ethic.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "ethic",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
@@ -4050,16 +4075,21 @@
     {
      "meaning_vi": "Thuộc dân tộc, thuộc tộc người.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "culture",
-      "social",
-      "society"
+      "social"
      ],
      "examples": [
       {
-       "sentence": "Please remember ethnic.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The city is home to many ethnic groups and languages.",
+       "blank_sentence": "The city is home to many ____ groups and languages.",
+       "answer": "ethnic",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Children from different ethnic backgrounds learn together in one class.",
+       "blank_sentence": "Children from different ____ backgrounds learn together in one class.",
        "answer": "ethnic",
        "accepted_answers": []
       }
@@ -4068,20 +4098,12 @@
     {
      "meaning_vi": "Không theo tôn giáo nào, vô thần.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "religion",
-      "philosophy",
-      "general"
+      "philosophy"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember ethnic.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "ethnic",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
@@ -4096,34 +4118,40 @@
     {
      "meaning_vi": "Rút khỏi (nơi nào... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "general",
-      "military"
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember evacuate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evacuate",
-       "accepted_answers": []
+       "sentence": "The staff evacuated the building when the fire alarm rang.",
+       "blank_sentence": "The staff ____ the building when the fire alarm rang.",
+       "answer": "evacuated",
+       "accepted_answers": [
+        "cleared"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sơ tán, tản cư; chuyển khỏi mặt trận (thương binh... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "military"
+      "military",
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember evacuate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evacuate",
+       "sentence": "Rescue teams evacuated the villagers before the flood reached them.",
+       "blank_sentence": "Rescue teams ____ the villagers before the flood reached them.",
+       "answer": "evacuated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Helicopters evacuated the wounded soldiers from the hill.",
+       "blank_sentence": "Helicopters ____ the wounded soldiers from the hill.",
+       "answer": "evacuated",
        "accepted_answers": []
       }
      ]
@@ -4131,17 +4159,21 @@
     {
      "meaning_vi": "Tháo, làm khỏi tắc.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "home",
       "engineering",
-      "general",
-      "technology"
+      "home"
      ],
      "examples": [
       {
-       "sentence": "Please remember evacuate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Firefighters evacuated the water from the flooded basement overnight.",
+       "blank_sentence": "Firefighters ____ the water from the flooded basement overnight.",
+       "answer": "evacuated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Crews used large fans to evacuate the smoke from the stairwell.",
+       "blank_sentence": "Crews used large fans to ____ the smoke from the stairwell.",
        "answer": "evacuate",
        "accepted_answers": []
       }
@@ -4150,17 +4182,29 @@
     {
      "meaning_vi": "Làm bài tiết; thục rửa.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
       "body",
+      "health",
       "medicine"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps evacuate good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
-       "answer": "evacuate",
+       "sentence": "The patient had not evacuated his bowels for two days.",
+       "blank_sentence": "The patient had not ____ his bowels for two days.",
+       "answer": "evacuated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Doctors evacuated the stomach before the operation began.",
+       "blank_sentence": "Doctors ____ the stomach before the operation began.",
+       "answer": "evacuated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The nurse recorded how often the child evacuated.",
+       "blank_sentence": "The nurse recorded how often the child ____.",
+       "answer": "evacuated",
        "accepted_answers": []
       }
      ]
@@ -4168,18 +4212,22 @@
     {
      "meaning_vi": "Làm chân không; rút lui.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
       "engineering",
-      "general",
-      "technology"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on evacuate.",
-       "blank_sentence": "Research on ____.",
-       "answer": "evacuate",
+       "sentence": "Technicians evacuated the chamber before filling it with gas.",
+       "blank_sentence": "Technicians ____ the chamber before filling it with gas.",
+       "answer": "evacuated",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The pump evacuates the air from the sealed tube.",
+       "blank_sentence": "The pump ____ the air from the sealed tube.",
+       "answer": "evacuates",
        "accepted_answers": []
       }
      ]
@@ -4187,54 +4235,65 @@
     {
      "meaning_vi": "Rút lui.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "general",
-      "safety"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember evacuate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evacuate",
-       "accepted_answers": []
+       "sentence": "The rebels evacuated to the hills when the army advanced.",
+       "blank_sentence": "The rebels ____ to the hills when the army advanced.",
+       "answer": "evacuated",
+       "accepted_answers": [
+        "retreated",
+        "withdrew"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sơ tán, tản cư.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "safety",
-      "government",
-      "transportation",
-      "military"
+      "safety"
      ],
      "examples": [
       {
-       "sentence": "Please remember evacuate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Local people were told to evacuate as the fire spread.",
+       "blank_sentence": "Local people were told to ____ as the fire spread.",
        "answer": "evacuate",
-       "accepted_answers": []
+       "accepted_answers": [
+        "leave"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Bài tiết, thải ra.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "health",
-      "body"
+      "body",
+      "health"
      ],
      "examples": [
       {
-       "sentence": "Regular exercise helps evacuate good health.",
-       "blank_sentence": "Regular exercise helps ____ good health.",
+       "sentence": "The kidneys evacuate waste products into the urine.",
+       "blank_sentence": "The kidneys ____ waste products into the urine.",
        "answer": "evacuate",
-       "accepted_answers": []
+       "accepted_answers": [
+        "excrete",
+        "discharge"
+       ]
+      },
+      {
+       "sentence": "Stress can slow the body's ability to evacuate waste.",
+       "blank_sentence": "Stress can slow the body's ability to ____ waste.",
+       "answer": "evacuate",
+       "accepted_answers": [
+        "excrete"
+       ]
       }
      ]
     }
@@ -4251,36 +4310,64 @@
     {
      "meaning_vi": "Sự ước lượng.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "education",
       "work",
       "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember evaluation.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The teacher's evaluation of the project was fair and detailed.",
+       "blank_sentence": "The teacher's ____ of the project was fair and detailed.",
        "answer": "evaluation",
-       "accepted_answers": []
+       "accepted_answers": [
+        "assessment"
+       ]
+      },
+      {
+       "sentence": "Staff receive a written evaluation of their work every year.",
+       "blank_sentence": "Staff receive a written ____ of their work every year.",
+       "answer": "evaluation",
+       "accepted_answers": [
+        "assessment",
+        "review"
+       ]
+      },
+      {
+       "sentence": "The evaluation of the damage took the engineers several days.",
+       "blank_sentence": "The ____ of the damage took the engineers several days.",
+       "answer": "evaluation",
+       "accepted_answers": [
+        "assessment"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự định giá.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "business",
       "finance"
      ],
      "examples": [
       {
-       "sentence": "Please remember evaluation.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "An independent evaluation set the value of the land above the offer.",
+       "blank_sentence": "An independent ____ set the value of the land above the offer.",
        "answer": "evaluation",
-       "accepted_answers": []
+       "accepted_answers": [
+        "valuation"
+       ]
+      },
+      {
+       "sentence": "The evaluation of the old house was higher than we expected.",
+       "blank_sentence": "The ____ of the old house was higher than we expected.",
+       "answer": "evaluation",
+       "accepted_answers": [
+        "valuation"
+       ]
       }
      ]
     }
@@ -4288,7 +4375,7 @@
   },
   {
    "word": "evident",
-   "pronunciation": "/ˈɛ.və.dənt/",
+   "pronunciation": "ˈɛ.və.dənt",
    "cefr": "B2",
    "part_of_speech": [
     "A"
@@ -4297,18 +4384,29 @@
     {
      "meaning_vi": "Hiển nhiên, rõ rệt.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "communication",
-      "formal"
+      "formal",
+      "communication"
      ],
      "examples": [
       {
-       "sentence": "Please remember evident.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "It was evident from her face that she had been crying.",
+       "blank_sentence": "It was ____ from her face that she had been crying.",
        "answer": "evident",
-       "accepted_answers": []
+       "accepted_answers": [
+        "clear",
+        "obvious"
+       ]
+      },
+      {
+       "sentence": "His disappointment was evident to the whole team.",
+       "blank_sentence": "His disappointment was ____ to the whole team.",
+       "answer": "evident",
+       "accepted_answers": [
+        "clear",
+        "obvious"
+       ]
       }
      ]
     }
@@ -4325,16 +4423,21 @@
     {
      "meaning_vi": "Gọi lên (hồn... ), gợi lên (ký ức, tình cảm... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "feelings",
-      "arts",
-      "emotions"
+      "arts"
      ],
      "examples": [
       {
-       "sentence": "Please remember evoke.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The smell of wood smoke evokes memories of my childhood.",
+       "blank_sentence": "The smell of wood smoke ____ memories of my childhood.",
+       "answer": "evokes",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Her photographs evoke the quiet mood of winter mornings.",
+       "blank_sentence": "Her photographs ____ the quiet mood of winter mornings.",
        "answer": "evoke",
        "accepted_answers": []
       }
@@ -4343,26 +4446,18 @@
     {
      "meaning_vi": "Gọi ra toà trên.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "law",
-      "government",
-      "formal"
+      "government"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember evoke.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evoke",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
   {
    "word": "evolution",
-   "pronunciation": "-lo͞oshʹn",
+   "pronunciation": "/ɛvəˈlʉːʃən/",
    "cefr": "B2",
    "part_of_speech": [
     "N"
@@ -4371,35 +4466,50 @@
     {
      "meaning_vi": "Sự tiến triển (tình hình... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
       "business",
-      "development"
+      "social",
+      "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember evolution.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The book traces the evolution of farming in the region.",
+       "blank_sentence": "The book traces the ____ of farming in the region.",
        "answer": "evolution",
-       "accepted_answers": []
+       "accepted_answers": [
+        "development"
+       ]
+      },
+      {
+       "sentence": "We watched the evolution of the project from a sketch to a finished building.",
+       "blank_sentence": "We watched the ____ of the project from a sketch to a finished building.",
+       "answer": "evolution",
+       "accepted_answers": [
+        "development"
+       ]
+      },
+      {
+       "sentence": "The evolution of her ideas became clear in her later letters.",
+       "blank_sentence": "The ____ of her ideas became clear in her later letters.",
+       "answer": "evolution",
+       "accepted_answers": [
+        "development"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Sự tiến hoá, sự phát triển.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
-      "education",
-      "nature",
-      "biology"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on evolution.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "Darwin's theory of evolution explains how species change over time.",
+       "blank_sentence": "Darwin's theory of ____ explains how species change over time.",
        "answer": "evolution",
        "accepted_answers": []
       }
@@ -4408,34 +4518,31 @@
     {
      "meaning_vi": "Sự mở ra, sự nở ra (nụ... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "nature",
-      "plants",
-      "general"
+      "plants"
      ],
-     "examples": [
-      {
-       "sentence": "Plants and evolution.",
-       "blank_sentence": "Plants and ____.",
-       "answer": "evolution",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự phát ra (sức nóng, hơi... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "science",
-      "engineering",
-      "physics"
+      "engineering"
      ],
      "examples": [
       {
-       "sentence": "Research on evolution.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "The evolution of heat during the reaction surprised the students.",
+       "blank_sentence": "The ____ of heat during the reaction surprised the students.",
+       "answer": "evolution",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Chemists measured the evolution of gas to follow the reaction.",
+       "blank_sentence": "Chemists measured the ____ of gas to follow the reaction.",
        "answer": "evolution",
        "accepted_answers": []
       }
@@ -4444,55 +4551,34 @@
     {
      "meaning_vi": "Sự quay lượn (khi nhảy múa... ).",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "entertainment",
       "arts",
-      "sports",
-      "dance"
+      "entertainment"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember evolution.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evolution",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự khai căn.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "education",
       "science",
-      "development"
+      "education"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember evolution.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evolution",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     },
     {
      "meaning_vi": "Sự thay đổi thế trận.",
      "pos": "N",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "military",
-      "general",
-      "sports",
-      "competition"
+      "military"
      ],
      "examples": [
       {
-       "sentence": "Please remember evolution.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The captain ordered a complicated evolution to bring the ships into line.",
+       "blank_sentence": "The captain ordered a complicated ____ to bring the ships into line.",
        "answer": "evolution",
        "accepted_answers": []
       }
@@ -4511,16 +4597,21 @@
     {
      "meaning_vi": "Sự tiến triển.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "business",
-      "development"
+      "science",
+      "business"
      ],
      "examples": [
       {
-       "sentence": "Please remember evolutionary.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "The company took an evolutionary approach, improving the product step by step.",
+       "blank_sentence": "The company took an ____ approach, improving the product step by step.",
+       "answer": "evolutionary",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Language change is usually a slow, evolutionary process.",
+       "blank_sentence": "Language change is usually a slow, ____ process.",
        "answer": "evolutionary",
        "accepted_answers": []
       }
@@ -4529,16 +4620,21 @@
     {
      "meaning_vi": "Sự tiến hoá; (thuộc) thuyết tiến hoá.",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "science",
-      "education",
-      "biology"
+      "education"
      ],
      "examples": [
       {
-       "sentence": "Research on evolutionary.",
-       "blank_sentence": "Research on ____.",
+       "sentence": "Evolutionary biology studies how species adapt to new conditions.",
+       "blank_sentence": "____ biology studies how species adapt to new conditions.",
+       "answer": "Evolutionary",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The fossil record provides clear evidence of evolutionary change.",
+       "blank_sentence": "The fossil record provides clear evidence of ____ change.",
        "answer": "evolutionary",
        "accepted_answers": []
       }
@@ -4547,21 +4643,12 @@
     {
      "meaning_vi": "Sự quay lượn (khi nhảy múa).",
      "pos": "A",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "entertainment",
       "arts",
-      "sports",
-      "dance"
+      "entertainment"
      ],
-     "examples": [
-      {
-       "sentence": "Please remember evolutionary.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evolutionary",
-       "accepted_answers": []
-      }
-     ]
+     "examples": []
     }
    ]
   },
@@ -4576,37 +4663,60 @@
     {
      "meaning_vi": "Mở ra ((nghĩa đen) & (nghĩa bóng)).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "time",
       "nature",
-      "development"
+      "science",
+      "time"
      ],
      "examples": [
       {
-       "sentence": "Please remember evolve.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evolve",
-       "accepted_answers": []
+       "sentence": "The small fishing village evolved into a busy port.",
+       "blank_sentence": "The small fishing village ____ into a busy port.",
+       "answer": "evolved",
+       "accepted_answers": [
+        "developed",
+        "grew"
+       ]
+      },
+      {
+       "sentence": "Their friendship evolved slowly over many years.",
+       "blank_sentence": "Their friendship ____ slowly over many years.",
+       "answer": "evolved",
+       "accepted_answers": [
+        "developed",
+        "grew"
+       ]
+      },
+      {
+       "sentence": "The story evolved from a joke into a full novel.",
+       "blank_sentence": "The story ____ from a joke into a full novel.",
+       "answer": "evolved",
+       "accepted_answers": [
+        "grew"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Rút ra, suy ra, luận ra, lấy ra (lý thuyết, sự kiện... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "science",
       "philosophy",
-      "general",
-      "education"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Research on evolve.",
-       "blank_sentence": "Research on ____.",
-       "answer": "evolve",
+       "sentence": "From a few old letters, historians evolved a detailed picture of daily life.",
+       "blank_sentence": "From a few old letters, historians ____ a detailed picture of daily life.",
+       "answer": "evolved",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The detective evolved a theory from the fingerprints on the glass.",
+       "blank_sentence": "The detective ____ a theory from the fingerprints on the glass.",
+       "answer": "evolved",
        "accepted_answers": []
       }
      ]
@@ -4614,18 +4724,29 @@
     {
      "meaning_vi": "(đùa cợt) tạo ra, hư cấu.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "literature",
-      "creativity",
-      "informal"
+      "informal",
+      "communication",
+      "literature"
      ],
      "examples": [
       {
-       "sentence": "Please remember evolve.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evolve",
+       "sentence": "The team evolved a plan to cut costs without losing staff.",
+       "blank_sentence": "The team ____ a plan to cut costs without losing staff.",
+       "answer": "evolved",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She evolved a clever excuse for missing the meeting.",
+       "blank_sentence": "She ____ a clever excuse for missing the meeting.",
+       "answer": "evolved",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "Over the winter, the chef evolved a new menu for the restaurant.",
+       "blank_sentence": "Over the winter, the chef ____ a new menu for the restaurant.",
+       "answer": "evolved",
        "accepted_answers": []
       }
      ]
@@ -4633,56 +4754,70 @@
     {
      "meaning_vi": "Phát ra (sức nóng... ).",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "science",
-      "engineering",
-      "physics"
+      "engineering"
      ],
      "examples": [
       {
-       "sentence": "Research on evolve.",
-       "blank_sentence": "Research on ____.",
-       "answer": "evolve",
-       "accepted_answers": []
+       "sentence": "The mixture evolves heat as it sets.",
+       "blank_sentence": "The mixture ____ heat as it sets.",
+       "answer": "evolves",
+       "accepted_answers": [
+        "releases"
+       ]
+      },
+      {
+       "sentence": "Burning coal evolves harmful gases into the air.",
+       "blank_sentence": "Burning coal ____ harmful gases into the air.",
+       "answer": "evolves",
+       "accepted_answers": [
+        "releases"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Làm tiến triển; làm tiến hoá.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
       "education",
-      "science",
-      "general",
-      "development"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Studying evolve helps learning.",
-       "blank_sentence": "Studying ____ helps learning.",
-       "answer": "evolve",
+       "sentence": "Years of practice evolved her singing into something remarkable.",
+       "blank_sentence": "Years of practice ____ her singing into something remarkable.",
+       "answer": "evolved",
        "accepted_answers": []
+      },
+      {
+       "sentence": "The company evolved its product line to suit younger buyers.",
+       "blank_sentence": "The company ____ its product line to suit younger buyers.",
+       "answer": "evolved",
+       "accepted_answers": [
+        "developed"
+       ]
       }
      ]
     },
     {
      "meaning_vi": "Tiến triển; tiến hoá.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "science",
-      "nature",
-      "development"
+      "science"
      ],
      "examples": [
       {
-       "sentence": "Please remember evolve.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "evolve",
-       "accepted_answers": []
+       "sentence": "Modern birds evolved from small dinosaurs.",
+       "blank_sentence": "Modern birds ____ from small dinosaurs.",
+       "answer": "evolved",
+       "accepted_answers": [
+        "developed"
+       ]
       }
      ]
     }
@@ -4690,7 +4825,7 @@
   },
   {
    "word": "exaggerate",
-   "pronunciation": "/ɪɡ.ˈzæ.dʒə.ˌreɪt/",
+   "pronunciation": "ɪɡ.ˈzæ.dʒə.ˌreɪt",
    "cefr": "C1",
    "part_of_speech": [
     "V"
@@ -4699,17 +4834,14 @@
     {
      "meaning_vi": "Thổi phồng, phóng đại, cường điệu.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "media",
-      "general",
-      "social",
-      "communication"
+      "media"
      ],
      "examples": [
       {
-       "sentence": "Please remember exaggerate.",
-       "blank_sentence": "Please remember ____.",
+       "sentence": "Newspapers often exaggerate the danger to attract more readers.",
+       "blank_sentence": "Newspapers often ____ the danger to attract more readers.",
        "answer": "exaggerate",
        "accepted_answers": []
       }
@@ -4718,17 +4850,22 @@
     {
      "meaning_vi": "Làm tăng quá mức.",
      "pos": "V",
-     "source": "dictionary",
+     "source": "dictionary.db",
      "context_labels": [
-      "general",
-      "health",
-      "communication"
+      "communication",
+      "daily life"
      ],
      "examples": [
       {
-       "sentence": "Please remember exaggerate.",
-       "blank_sentence": "Please remember ____.",
-       "answer": "exaggerate",
+       "sentence": "A wide lens exaggerates the size of the room.",
+       "blank_sentence": "A wide lens ____ the size of the room.",
+       "answer": "exaggerates",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The report exaggerated the number of people affected by the flood.",
+       "blank_sentence": "The report ____ the number of people affected by the flood.",
+       "answer": "exaggerated",
        "accepted_answers": []
       }
      ]

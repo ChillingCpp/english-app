@@ -1469,7 +1469,147 @@
    "word": "dilemma",
    "meaning_vi": "Song đề.",
    "reason": "philosophy sense ('dilemma' = a formal argument offering two alternatives) is indistinguishable in practice from the everyday 'difficult choice' sense; no natural modern sentence shows it separately"
+  },
+  {
+   "batch": 49,
+   "key": "editorial|2",
+   "word": "editorial",
+   "meaning_vi": "Chủ bút (báo... ).",
+   "reason": "gloss 'chủ bút' (editor-in-chief) names a person/noun role, but the sense is stored as adjective; 'editorial' has no adjective meaning of that kind"
+  },
+  {
+   "batch": 49,
+   "key": "effectiveness|1",
+   "word": "effectiveness",
+   "meaning_vi": "Ấn tượng sâu sắc.",
+   "reason": "obsolete sense 'effectiveness' = the quality of producing a deep impression; in modern English it cannot be separated from the main sense 'sự có hiệu lực'"
+  },
+  {
+   "batch": 49,
+   "key": "elegant|1",
+   "word": "elegant",
+   "meaning_vi": "Cùi lách hạng nhất, chiến, cừ.",
+   "reason": "dated informal sense 'elegant' = first-rate/excellent; not used with this meaning in modern English"
+  },
+  {
+   "batch": 49,
+   "key": "elegant|2",
+   "word": "elegant",
+   "meaning_vi": "Người thanh lịch, người tao nhã.",
+   "reason": "gloss describes a person ('người thanh lịch') as a noun, but 'elegant' has no noun use in English; only the adjective exists"
+  },
+  {
+   "batch": 49,
+   "key": "embrace|1",
+   "word": "embrace",
+   "meaning_vi": "Sự ăn nằm với nhau.",
+   "reason": "sexual sense ('sự ăn nằm với nhau'); cannot be illustrated in learner-facing example sentences"
+  },
+  {
+   "batch": 49,
+   "key": "embrace|7",
+   "word": "embrace",
+   "meaning_vi": "Gây áp lực (đối với quan toà).",
+   "reason": "legal sense 'embrace' = to try to influence or bribe a juror; archaic and absent from modern usage"
+  },
+  {
+   "batch": 49,
+   "key": "emission|2",
+   "word": "emission",
+   "meaning_vi": "Sự xuất tinh.",
+   "reason": "sensitive physiological/sexual sense ('sự xuất tinh'); not appropriate for learner examples"
+  },
+  {
+   "batch": 49,
+   "key": "encompass|2",
+   "word": "encompass",
+   "meaning_vi": "Hoàn thiện, hoàn thành.",
+   "reason": "archaic sense 'encompass' = to accomplish or complete something; modern English uses only the 'surround' and 'include' senses"
+  },
+  {
+   "batch": 49,
+   "key": "enforce|1",
+   "word": "enforce",
+   "meaning_vi": "Ép làm, thúc ép, ép buộc (một việc gì).",
+   "reason": "dated sense 'enforce' = to compel or drive someone to do something; modern English uses 'force' for that meaning, and 'enforce' only for laws, rules and claims"
+  },
+  {
+   "batch": 49,
+   "key": "engagement|3",
+   "word": "engagement",
+   "meaning_vi": "Công việc làm (của người thư ký, người giúp việc... ).",
+   "reason": "dated sense 'engagement' = paid employment or the duties of a servant/secretary; modern English uses 'employment' or 'duties' instead"
+  },
+  {
+   "batch": 49,
+   "key": "erect|4",
+   "word": "erect",
+   "meaning_vi": "Làm cương lên.",
+   "reason": "sexual sense ('làm cương lên' = cause an erection); 'erect' is not used with this meaning in modern English (idiomatic wording is 'cause/maintain an erection'), so no natural learner sentence exists"
+  },
+  {
+   "batch": 49,
+   "key": "erect|7",
+   "word": "erect",
+   "meaning_vi": "Cương lên.",
+   "reason": "physiological sense ('cương lên' = become erect); modern English does not use 'erect' as a verb this way and the sense duplicates erect|4, so no natural sentence can be written"
+  },
+  {
+   "batch": 49,
+   "key": "ethic|2",
+   "word": "ethic",
+   "meaning_vi": "Đúng quy cách (thuốc).",
+   "reason": "gloss 'đúng quy cách (thuốc)' belongs to the pharmacy term 'ethical drug'; 'ethic' is never an adjective in English, so a sentence using this form would be ungrammatical"
+  },
+  {
+   "batch": 49,
+   "key": "ethic|3",
+   "word": "ethic",
+   "meaning_vi": "Chỉ bán theo đơn thầy thuốc.",
+   "reason": "gloss 'chỉ bán theo đơn thầy thuốc' also belongs to 'ethical medicine' (prescription-only), not to 'ethic'; no natural sentence can use the required word form"
+  },
+  {
+   "batch": 49,
+   "key": "ethnic|1",
+   "word": "ethnic",
+   "meaning_vi": "Không theo tôn giáo nào, vô thần.",
+   "reason": "'ethnic' never means 'không theo tôn giáo nào, vô thần' in modern English (that archaic gloss means heathen/gentile); writing a sentence would teach a wrong meaning"
+  },
+  {
+   "batch": 49,
+   "key": "evoke|1",
+   "word": "evoke",
+   "meaning_vi": "Gọi ra toà trên.",
+   "reason": "'gọi ra toà trên' is a French-influenced legal calque; English says 'appeal to a higher court' and 'evoke' has no such sense in modern usage"
+  },
+  {
+   "batch": 49,
+   "key": "evolutionary|2",
+   "word": "evolutionary",
+   "meaning_vi": "Sự quay lượn (khi nhảy múa).",
+   "reason": "the gloss describes turns in dance; the adjective 'evolutionary' has no such sense and the gloss duplicates evolution|4, so no sentence can illustrate it"
+  },
+  {
+   "batch": 49,
+   "key": "evolution|2",
+   "word": "evolution",
+   "meaning_vi": "Sự mở ra, sự nở ra (nụ... ).",
+   "reason": "'sự mở ra, nở ra (nụ)' is an obsolete botanical sense of 'evolution'; modern English says 'the opening of the buds', so a natural sentence is impossible"
+  },
+  {
+   "batch": 49,
+   "key": "evolution|4",
+   "word": "evolution",
+   "meaning_vi": "Sự quay lượn (khi nhảy múa... ).",
+   "reason": "'sự quay lượn (khi nhảy múa)' is an obsolete ballet usage; modern English has no noun 'evolution' for a turn in dance"
+  },
+  {
+   "batch": 49,
+   "key": "evolution|5",
+   "word": "evolution",
+   "meaning_vi": "Sự khai căn.",
+   "reason": "'sự khai căn' (extraction of a root) is an obsolete mathematical term; English says 'finding the square root'"
   }
  ],
- "generated_at": "2026-12-10T03:50:45.539690+00:00"
+ "generated_at": "2026-12-10T03:52:40.320119+00:00"
 }
