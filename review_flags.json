@@ -2869,7 +2869,56 @@
    "word": "legendary",
    "meaning_vi": "Tập truyện cổ tích.",
    "reason": "wrong pos/gloss: 'legendary' is not a noun for a collection of fairy tales; no natural sentence possible"
+  },
+  {
+   "batch": 56,
+   "key": "march|10",
+   "word": "march",
+   "meaning_vi": "Giới tuyến.",
+   "reason": "gloss 'giới tuyến' (boundary line) is a noun meaning entered as pos V; modern English 'march' as a verb only means to walk in step or to force someone to walk, so any sentence would teach a wrong mapping"
+  },
+  {
+   "batch": 56,
+   "key": "marine|2",
+   "word": "marine",
+   "meaning_vi": "Hải quân.",
+   "reason": "gloss 'hải quân' (navy) as an adjective is archaic; modern English uses 'naval' for navy and 'marine' only in fixed phrases such as Marine Corps, so a sentence would teach the wrong word"
+  },
+  {
+   "batch": 56,
+   "key": "marine|4",
+   "word": "marine",
+   "meaning_vi": "Hải quân.",
+   "reason": "noun 'marine' meaning 'navy' is archaic; the modern noun 'marine' denotes a soldier (marine|5) or the merchant fleet (marine|3), so no natural sentence distinguishes this sense"
+  },
+  {
+   "batch": 56,
+   "key": "mask|4",
+   "word": "mask",
+   "meaning_vi": "Nguỵ trang (quân đối phương) bằng lực lượng tương xứng; đứng cản đằng trước (quân cùng phe).",
+   "reason": "gloss describes an obsolete military tactic (masking enemy or friendly forces with matching forces); no natural modern English sentence illustrates it without inventing a technical usage a learner would misapply"
+  },
+  {
+   "batch": 56,
+   "key": "mate|8",
+   "word": "mate",
+   "meaning_vi": "Sống cùng, chơi cùng, đi cùng, ở cùng.",
+   "reason": "gloss 'sống cùng, chơi cùng' as a verb is dialectal British usage indistinguishable from mate|6 (pairing/breeding) in modern English; any sentence would collide with the animals sense"
+  },
+  {
+   "batch": 56,
+   "key": "medication|1",
+   "word": "medication",
+   "meaning_vi": "Sự tẩm thuốc, sự ngâm thuốc.",
+   "reason": "gloss 'sự tẩm thuốc, sự ngâm thuốc' (soaking seed or grain in a chemical) has no English sense of the noun 'medication'; English uses 'treatment' or 'dressing'"
+  },
+  {
+   "batch": 56,
+   "key": "motive|2",
+   "word": "motive",
+   "meaning_vi": "Motif.",
+   "reason": "gloss 'motif' is a duplicate of the separate headword motif; modern English art writing uses 'motif', not 'motive', for a recurring theme or design"
   }
  ],
- "generated_at": "2026-12-10T06:04:42.871428+00:00"
+ "generated_at": "2026-12-10T06:29:29.535994+00:00"
 }
