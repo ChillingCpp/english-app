@@ -2918,7 +2918,140 @@
    "word": "motive",
    "meaning_vi": "Motif.",
    "reason": "gloss 'motif' is a duplicate of the separate headword motif; modern English art writing uses 'motif', not 'motive', for a recurring theme or design"
+  },
+  {
+   "batch": 57,
+   "key": "noon|1",
+   "word": "noon",
+   "meaning_vi": "Đỉnh cao nhất (trong sự nghiệp... ).",
+   "reason": "archaic/literary 'noon' = the peak of a career; no natural modern English sentence exists"
+  },
+  {
+   "batch": 57,
+   "key": "notable|3",
+   "word": "notable",
+   "meaning_vi": "Thân hào, nhân sĩ.",
+   "reason": "duplicate of notable|2: 'thân hào, nhân sĩ' (local dignitary) cannot be distinguished from 'người có danh vọng'"
+  },
+  {
+   "batch": 57,
+   "key": "notorious|1",
+   "word": "notorious",
+   "meaning_vi": "Rõ ràng, hiển nhiên, ai cũng biết.",
+   "reason": "the neutral 'obvious / well known' sense of 'notorious' is archaic; modern English always uses it pejoratively"
+  },
+  {
+   "batch": 57,
+   "key": "nowadays|1",
+   "word": "nowadays",
+   "meaning_vi": "Ngày nay, đời nay, thời buổi này, thời buổi tân tiến này.",
+   "reason": "'nowadays' is only an adverb in English; the N sense duplicates nowadays|0 with a wrong pos"
+  },
+  {
+   "batch": 57,
+   "key": "nutrition|1",
+   "word": "nutrition",
+   "meaning_vi": "Đồ ăn bổ.",
+   "reason": "'nutrition' = nourishing food is never countable/attributive in modern English; a natural sentence would be indistinguishable from nutrition|0 (note: input pos 'A' is also wrong, it is N)"
+  },
+  {
+   "batch": 57,
+   "key": "occasional|1",
+   "word": "occasional",
+   "meaning_vi": "Cơ hội, (thuộc) dịp đặc biệt; vào dịp đặc biệt; theo biến cố, theo sự kiện.",
+   "reason": "archaic 'occasional' = written/performed for a special event; no natural modern usage"
+  },
+  {
+   "batch": 57,
+   "key": "occupation|2",
+   "word": "occupation",
+   "meaning_vi": "Thời hạn thuê.",
+   "reason": "legal 'occupation' = fixed period of tenancy; vague one-off gloss that no natural learner sentence can pin down apart from occupation|1"
+  },
+  {
+   "batch": 57,
+   "key": "occurrence|2",
+   "word": "occurrence",
+   "meaning_vi": "Sự xảy ra; sự nẩy ra, sự loé lên (ý nghĩ, ý muốn).",
+   "reason": "archaic 'occurrence' = the coming of a thought/idea; not a usable modern sense"
+  },
+  {
+   "batch": 57,
+   "key": "odds|0",
+   "word": "odds",
+   "meaning_vi": "Sự chênh lệch; sự so le.",
+   "reason": "archaic statistical 'odds' = disparity/inequality ('sự chênh lệch'); modern English uses 'odds' for probability, betting or conflict, so no natural sentence fits this gloss"
+  },
+  {
+   "batch": 57,
+   "key": "odds|1",
+   "word": "odds",
+   "meaning_vi": "Sự khác nhau.",
+   "reason": "duplicate of odds|0 ('sự khác nhau' = difference); 'odds' has no modern 'difference' sense to illustrate"
+  },
+  {
+   "batch": 57,
+   "key": "offspring|1",
+   "word": "offspring",
+   "meaning_vi": "Kết quả.",
+   "reason": "science 'offspring' = result/product is archaic; no modern natural usage distinct from offspring|0"
+  },
+  {
+   "batch": 57,
+   "key": "operational|4",
+   "word": "operational",
+   "meaning_vi": "(thuộc) toán tử.",
+   "reason": "'(thuộc) toán tử' describes the noun 'operator', not the adjective 'operational'; no English sentence can use this sense"
+  },
+  {
+   "batch": 57,
+   "key": "operator|2",
+   "word": "operator",
+   "meaning_vi": "Người mổ.",
+   "reason": "'operator' = surgeon ('người mổ') is archaic; modern English says 'surgeon', so no natural sentence illustrates this gloss"
+  },
+  {
+   "batch": 57,
+   "key": "optimism|1",
+   "word": "optimism",
+   "meaning_vi": "Chủ nghĩa lạc quan.",
+   "reason": "philosophical 'optimism' as a doctrine cannot be illustrated in a natural learner sentence distinct from optimism|0"
+  },
+  {
+   "batch": 57,
+   "key": "organic|1",
+   "word": "organic",
+   "meaning_vi": "Có cơ quan, có tổ chức.",
+   "reason": "'có cơ quan, có tổ chức' (having organs) is a dictionary gloss with no usable modern English sense; it overlaps organic|0 and organic|4"
+  },
+  {
+   "batch": 57,
+   "key": "outbreak|0",
+   "word": "outbreak",
+   "meaning_vi": "Sự phun lửa (núi lửa).",
+   "reason": "archaic 'outbreak' = a volcano's eruption; modern English uses 'eruption', so no natural sentence shows this sense"
+  },
+  {
+   "batch": 57,
+   "key": "outbreak|4",
+   "word": "outbreak",
+   "meaning_vi": "(như) outcrop[aut'breik].",
+   "reason": "geology '(như) outcrop' (rock outcrop) is a different headword; 'outbreak' has no such modern sense"
+  },
+  {
+   "batch": 57,
+   "key": "outbreak|5",
+   "word": "outbreak",
+   "meaning_vi": "Phun ra, phụt ra.",
+   "reason": "obsolete verb 'outbreak' = to burst forth; never used in modern English"
+  },
+  {
+   "batch": 57,
+   "key": "outbreak|6",
+   "word": "outbreak",
+   "meaning_vi": "Bùng nổ.",
+   "reason": "obsolete verb 'outbreak' = to break out; modern English only uses the noun 'outbreak'"
   }
  ],
- "generated_at": "2026-12-10T06:29:29.535994+00:00"
+ "generated_at": "2026-12-10T06:48:08.695819+00:00"
 }
