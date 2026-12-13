@@ -13,7 +13,7 @@ Bối cảnh: 592 sense có gloss già/trùng/không minh hoạ được nên **
 - [ ] **C. Sửa toàn bộ 592 gloss rồi sinh lại example** — dữ liệu tốt nhất, nhưng là việc lớn; ưu tiên theo `03_review_flags/review_flags_triage.md` (archaic 301, duplicate 62, …).
 
 Nếu chọn B, cần chốt thêm: sense không có example có được hiện ở màn hình tra từ không? (Đề xuất: không.)
-- 592 gloss đó biến mất, nhưng 373 từ đó nếu còn nghĩa tốt thì vẫn giữ lại, nếu như có 1 từ trong 373 từ đó bị mất nghĩa ( không có nghĩa tốt ) khi mà xóa 592 gloss thì hãy dùng web search để tìm kiếm lại
+- hãy xóa 592 gloss khỏi sqlite nếu có, nhưng 373 từ đó nếu còn nghĩa tốt thì vẫn giữ lại, nếu như có 1 từ trong 373 từ đó bị mất nghĩa ( không có nghĩa tốt ) khi mà xóa 592 gloss thì hãy dùng web search để tìm kiếm lại
 ---
 
 ## 2. CEFR theo từng nghĩa hay theo từ?
