@@ -1,122 +1,116 @@
 # -*- coding: utf-8 -*-
-"""Trích CEFR level từ 2 nguồn Oxford -> cefr_map.json (sidecar, KHÔNG đụng words.txt).
+"""Build cefr_map.json from the two Oxford PDFs in dictionary/.
 
-- dictionary/oxford.md  -> A1/A2/B1/B2 (nguồn words.txt)
-- dictionary/2000.md    -> B1/B2/C1    (nguồn dictionary/words2.txt)
-
-Quy tắc:
-- Ưu tiên level từ oxford.md (Oxford 3000).
-- Từ xuất hiện nhiều lần với nhiều level: giữ level dễ nhất (A1 < A2 < B1 < B2 < C1).
-- Không suy diễn level khi nguồn không ghi -> null (không bịa CEFR).
+The Oxford 3000 PDF covers A1-B2 and the Oxford 5000 additional PDF covers
+B2-C1. When a headword appears more than once (different senses, parts of
+speech, or in both PDFs), the easiest level is kept, matching the previous
+behaviour of this script.
 """
-import re
-import json
-import sys
 import io
+import json
+import re
+import sys
 from pathlib import Path
+
+from pypdf import PdfReader
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
-RANK = {'A1': 1, 'A2': 2, 'B1': 3, 'B2': 4, 'C1': 5}
+PDFS = (
+    ('dictionary/3000A1-B2.pdf', {'A1', 'A2', 'B1', 'B2'}),
+    ('dictionary/2000_moreB2-C1.pdf', {'B1', 'B2', 'C1'}),
+)
+DEFAULT_OUT = Path('cefr_map.json')
+RANK = {'A1': 1, 'A2': 2, 'B1': 3, 'B2': 4, 'C1': 5, 'C2': 6}
+
+LEVEL_AT_END = re.compile(r'(A1|A2|B1|B2|C1|C2)\s*$')
+LEVEL_ANY = re.compile(r'\b(A1|A2|B1|B2|C1|C2)\b')
+POS_TOKENS = [
+    'indefinite article', 'definite article', 'modal v.', 'auxiliary v.',
+    'infinitive marker', 'noun.', 'number', 'exclam.', 'prep.', 'conj.',
+    'pron.', 'det.', 'adj.', 'adv.', 'n.', 'v.',
+]
+POS_RE = re.compile(r'(?<![A-Za-z])(?:' + '|'.join(re.escape(p) for p in POS_TOKENS) + ')')
+SKIP = re.compile(
+    r'(©|Oxford University Press|The Oxford (3000|5000)™|is the list of the|'
+    r'expanded core word list|includes an additional|^3000, it includes)')
 
 
-def clean_lines_of(text):
-    out = []
-    for line in text.splitlines():
-        s = line.strip()
-        if not s:
-            continue
-        if s.startswith("# The Oxford"):
-            continue
-        if s.startswith("_The Oxford"):
-            continue
-        if "Oxford University Press" in s:
-            continue
-        if re.match(r"^\d+ / \d+$", s):
-            continue
-        if s.startswith("**The Oxford"):
-            continue
-        if "©" in s:
-            continue
-        out.append(s)
+def entries(path):
+    """Return one string per PDF entry, joining wrapped headword lines."""
+    text = '\n'.join((page.extract_text() or '') for page in PdfReader(path).pages)
+    raw = [line.strip() for line in text.splitlines()]
+    raw = [line for line in raw if line and not SKIP.search(line)]
+    out, buf = [], ''
+    for line in raw:
+        cand = (buf + ' ' + line).strip() if buf else line
+        if LEVEL_AT_END.search(cand):
+            out.append(cand)
+            buf = ''
+        else:
+            buf = cand
+    if buf:
+        raise SystemExit(f'unparsed trailing line in {path}: {buf!r}')
     return out
 
 
-def clean_hw(hw_raw, pos_raw=""):
-    hw = hw_raw
-    if hw == "according" and pos_raw == "to prep.":
-        return "according to"
-    hw = re.sub(r"<sup>(.*?)</sup>", r"\1", hw)
-    hw = re.sub(r"\s*\(.*?\)", "", hw).strip()
-    hw = hw.replace("\u2019", "'").replace("\u2018", "'")
-    hw = re.sub(r"\s+", " ", hw).strip()
-    return hw
+def headword(entry):
+    """Strip the part-of-speech / level tail from a PDF entry."""
+    match = POS_RE.search(entry)
+    if match.start() == 0:  # headword is itself a POS word, e.g. "number n. ..."
+        match = POS_RE.search(entry, match.end())
+    return entry[:match.start()].strip()
 
 
-def parse(src_path, levels):
-    text = Path(src_path).read_text(encoding="utf-8")
-    body = " ".join(clean_lines_of(text))
-    body = re.sub(r"\s+", " ", body)
-    # fix malformed POS containing level: "specialize _v. B1_" -> "specialize _v._ B1"
-    body = re.sub(r"_([a-z\.\/, ]*?) (B1|B2|C1)_", r"_\1_ \2", body)
-    tokens = re.split(r" (" + "|".join(levels) + r")(?= |$)", body)
-    entries = []
-    for i in range(0, len(tokens) - 1, 2):
-        entries.append((tokens[i], tokens[i + 1]))
-
-    result = []   # (word, level)
-    last_word = None
-    for chunk, lvl in entries:
-        c = chunk.strip()
-        c = re.sub(r"^\d+ / \d+\s+", "", c)
-        m = re.match(r"^(.*)\s+_(.*?)_$", c)
-        if not m:
-            if last_word is None:
-                continue
-            # continuation: cùng headword, level khác -> vẫn ghi nhận
-            result.append((last_word, lvl))
-            continue
-        hw_raw = m.group(1).strip()
-        pos_raw = m.group(2).strip()
-        if hw_raw == "a, an":
-            result.append(("a", lvl))
-            result.append(("an", lvl))
-            last_word = "a"
-            continue
-        hw = clean_hw(hw_raw, pos_raw)
-        if not hw or hw.startswith("_,"):
-            continue
-        result.append((hw, lvl))
-        last_word = hw
-    return result
+def clean_head(hw):
+    hw = hw.replace('’', "'").replace('‘', "'")
+    hw = re.sub(r'\s*\(.*\)\s*$', '', hw)
+    return hw.strip()
 
 
-def merge(pairs_list):
+def build():
     merged = {}
-    for pairs in pairs_list:
-        for w, lvl in pairs:
-            cur = merged.get(w)
-            if cur is None or RANK.get(lvl, 99) < RANK.get(cur, 99):
-                merged[w] = lvl
+    for path, allowed in PDFS:
+        found = entries(path)
+        print(f'{path}: {len(found)} entries')
+        for entry in found:
+            levels = [lv for lv in LEVEL_ANY.findall(entry) if lv in allowed]
+            if not levels:
+                continue
+            level = min(levels, key=RANK.__getitem__)
+            raw_head = headword(entry)
+            names = ['a', 'an'] if raw_head == 'a, an' else [clean_head(raw_head)]
+            for name in names:
+                if not name:
+                    continue
+                if name not in merged or RANK[level] < RANK[merged[name]]:
+                    merged[name] = level
     return merged
 
 
-oxford = parse("dictionary/oxford.md", ['A1', 'A2', 'B1', 'B2'])
-two_k = parse("dictionary/2000.md", ['B1', 'B2', 'C1'])
-print(f"oxford.md pairs: {len(oxford)}, 2000.md pairs: {len(two_k)}")
+def main():
+    out = DEFAULT_OUT
+    args = sys.argv[1:]
+    if '--out' in args:
+        idx = args.index('--out')
+        try:
+            out = Path(args[idx + 1])
+        except IndexError:
+            raise SystemExit('--out needs a path')
 
-merged = merge([oxford, two_k])
-print(f"unique words with CEFR: {len(merged)}")
+    merged = build()
+    words_data = json.loads(Path('words_data.json').read_text(encoding='utf-8'))
+    expected = {w['word'] for w in words_data}
+    missing = sorted(expected - set(merged))
+    extra = sorted(set(merged) - expected)
+    print(f'cefr_map keys: {len(merged)}')
+    print(f'missing from map: {len(missing)} {missing[:10]}')
+    print(f'extra in map: {len(extra)} {extra[:10]}')
 
-# đối chiếu với danh sách từ thực tế
-words1 = Path("words.txt").read_text(encoding="utf-8").splitlines()
-words2 = Path("dictionary/words2.txt").read_text(encoding="utf-8").splitlines()
-allw = set(w.strip() for w in words1 + words2 if w.strip())
-covered = sum(1 for w in allw if w in merged)
-print(f"word list unique: {len(allw)}, CEFR covered: {covered} "
-      f"({100.0 * covered / len(allw):.1f}%)")
+    out.write_text(json.dumps(merged, ensure_ascii=False, indent=0, sort_keys=True),
+                   encoding='utf-8')
+    print(f'wrote {out}')
 
-Path("cefr_map.json").write_text(
-    json.dumps(merged, ensure_ascii=False, indent=0, sort_keys=True),
-    encoding="utf-8")
-print("wrote cefr_map.json")
+
+if __name__ == '__main__':
+    main()

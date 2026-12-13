@@ -15,27 +15,33 @@ confirmation on each phase task.
 - The "backend" is the **in-app system layer** living between SQLite and the UI:
   domain services + repositories. It mediates all DB↔user logic; UI never touches SQL directly.
 - Fully offline, single user, no server, no accounts (Spec §2, §20, §23).
-- The vocabulary database `dataset/vocabulary.sqlite` is **generated outside the app** by the
-  existing Python pipeline (AGENTS.md) and shipped as an app asset. It will keep growing
-  (new records over time) — the app must handle content updates deliberately, never by regenerating user data.
-- Static dictionary content and mutable learning data are **separate (Spec §5)**; that split is the
-  core of the update story (see §7 below).
+- The vocabulary database `dataset/vocabulary.sqlite` (~14.6 MB) is **generated outside the app**
+  by the existing Python pipeline (AGENTS.md) and shipped as a **read-only** app asset. It changes
+  only when a new pipeline build ships; it **never grows from user activity**.
+- Static dictionary content and mutable user data are **separate SQLite files (Spec §5)**; that
+  split is the core of the update story (see §7 below). All growth caused by user activity happens
+  in the user-data database, never in `vocabulary.sqlite`.
 - Avoid over-engineering: packages inside one `:app` Gradle module initially, not multi-module
   (Spec §22: lightweight, solo-dev understandable). Clean package boundaries preserve the option
   to split later.
 
-## 2. Two database files
+## 2. Database artifacts (three separate files)
 
-| File | Contents | Created by | Mutable in app |
-|---|---|---|---|
-| `dictionary.db` | words, senses, contexts, sense_contexts, examples, accepted_answers, sources (+ planned `db_metadata`) | Python pipeline, shipped in `src/main/assets/` | READ-ONLY in the app |
-| `learning.db` | learning_state, review_history (+ future config) | Room, on first app launch | Fully mutable |
+| Artifact | Contents | Created by | In the app? | Mutable |
+|---|---|---|---|---|
+| `dataset/vocabulary.sqlite` (~14.6 MB) | words, senses, contexts, sense_contexts, examples, accepted_answers, sources, `db_metadata` | Python pipeline | **Yes** — bundled as a read-only asset | Never |
+| user-data SQLite (`learning.db`, Room) | learning_state, review_history (+ future config) | Room, on first app launch | **Yes** — app-private storage | Fully mutable; grows continuously with user activity |
+| `dataset/dictionary.db` (~170 MB) | source Vietnamese meanings (pipeline input) | external dictionary source | **No — must never be shipped in the app** | Pipeline/dev machine only |
 
-Rationale: the dictionary file is replaced on content updates; learning data must never be wiped
-by a dictionary upgrade, so it lives in a separate file. No cross-database foreign keys in SQLite —
-`learning.db` stores `sense_id`/`example_id` as plain integers (id-based join at read time).
-The pipeline contract is append-only (senses/examples are never deleted), orphaning is not
-expected, but the read layer treats a missing referenced id defensively (skip + log, never crash).
+Rationale: the app bundles only the compact `vocabulary.sqlite` (~14.6 MB). The ~170 MB
+`dataset/dictionary.db` is a **pipeline build-time source**, not app content: the app does not need
+it at all right now, so it stays outside the APK (and is not deleted from the repo until the
+pipeline stops using it). User activity is written to the separate user-data file, which grows
+continuously; content updates replace `vocabulary.sqlite` and never touch the user data.
+No cross-database foreign keys in SQLite — the user-data DB stores `sense_id`/`example_id` as plain
+integers (id-based join at read time). The pipeline contract is append-only (senses/examples are
+never deleted), orphaning is not expected, but the read layer treats a missing referenced id
+defensively (skip + log, never crash).
 
 ## 3. Layers and package boundaries (Spec §22)
 
@@ -47,7 +53,7 @@ domain/ (pure Kotlin, no Android deps)
     model/      Word, Sense, Example, ReviewType, ReviewItem, ReviewSubmission,
                 ReviewResult, LearningState, QueueConfig
 data/
-    dictionary/ DictionaryRepository (SQLiteOpenHelper over copied dictionary.db, read-only)
+    dictionary/ DictionaryRepository (SQLiteOpenHelper over copied vocabulary.sqlite, read-only)
     learning/   LearningRepository (Room: DAOs, entities, migrations)
     db/         asset copy & version check, connection providers
 ```
@@ -56,9 +62,11 @@ Dependencies point downward only: `ui → presentation → domain ← data` (dom
 interfaces, data implements them). The SRS algorithm lives behind `SrsScheduler` so it is
 replaceable (Spec §15); ViewModels never touch SM-2 fields directly.
 
-## 4. Dictionary.db contract (existing schema + pipeline follow-ups)
+## 4. `vocabulary.sqlite` contract (existing schema + pipeline follow-ups)
 
-Current schema (already built by the pipeline, id-prefixed pipeline rules per AGENTS.md):
+`vocabulary.sqlite` is the only content DB shipped in the app; the ~170 MB `dataset/dictionary.db`
+never enters the APK (see §2). Current schema (already built by the pipeline, id-prefixed pipeline
+rules per AGENTS.md):
 
 ```sql
 words(id, word UNIQUE, pronunciation, cefr, part_of_speech, word_source, status, created_at)
@@ -66,17 +74,30 @@ senses(id, word_id→words, meaning_vi NOT NULL, pos, sense_order DEFAULT 0, sou
 contexts(id, name UNIQUE, created_at)
 sense_contexts(id, sense_id, context_id, UNIQUE(sense_id, context_id))
 examples(id, sense_id→senses, sentence, blank_sentence, answer, source_id, created_at)
-accepted_answers(id, example_id→examples, answer)   -- 0 rows today, filled later
+accepted_answers(id, example_id→examples, answer)   -- 12,192 rows in the 2026-12-10 build; appends only
 sources(id, source_type, source_name, verified, created_at)
 ```
 
 **Pipeline follow-ups status:**
 1. `db_metadata(key TEXT PRIMARY KEY, value TEXT NOT NULL)` with `dictionary_version`,
-   `schema_version`, and `updated_at` has been added to `create_vocabulary_db.py` and
-   `import_to_db.py` (takes effect on the next DB rebuild).
+   `schema_version`, `created_at`, and `updated_at` is present in the current DB
+   (`dictionary_version=2`) and in both `create_vocabulary_db.py` and `import_to_db.py`.
 2. Explicit indexes (`idx_senses_word_id`, `idx_examples_sense_id`,
    `idx_accepted_answers_example_id`, plus `idx_words_word` and `sense_contexts` indexes)
    are already present in `create_vocabulary_db.py` and `vocabulary.sqlite`.
+
+**Content policy for flagged senses (user decision 2026-12-13; implemented in the DB):** the 590
+senses with no examples (`review_flags.json`) are omitted from the shipped `vocabulary.sqlite` by
+`import_to_db.py`. `legendary` — the only word that had lost every sense — was fixed by hand with two
+correct adjective senses. The 2026-12-13 build therefore has 4,966 words and **24,057 senses**, all
+`ready` and all with examples; the app's read layer no longer needs to skip empty senses.
+
+Only one word — `legendary` — loses all of its senses (2/2 flagged); the other 372 words keep at
+least one good sense. `legendary` needs a replacement meaning before the removal build.
+
+**Pre-release versioning:** no app has been shipped yet, so this and any other pre-release content
+change do **not** require a `dictionary_version` bump (user decision 2026-12-13). From the first
+shipped app onward, every content change must bump it (see §7).
 
 Repository API (exact/prefix/case-insensitive search only — Spec §19, no fuzzy in MVP):
 
@@ -92,15 +113,15 @@ interface DictionaryRepository {
 
 Rule (Spec §4): always query matching records; never load the dictionary into memory.
 
-## 5. Learning.db schema (new, Room)
+## 5. User-data SQLite schema (`learning.db`, new, Room)
 
-Learning state is **per sense × review_type** (Spec §7): mastering one sense of "bank"
-never implies the others.
+This is the only database that grows continuously with user activity. Learning state is
+**per sense × review_type** (Spec §7): mastering one sense of "bank" never implies the others.
 
 ```sql
 CREATE TABLE learning_state (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-    sense_id INTEGER NOT NULL,                        -- id in dictionary.db, plain int, NO FK
+    sense_id INTEGER NOT NULL,                        -- id in vocabulary.sqlite, plain int, NO FK
     review_type TEXT NOT NULL,                        -- flashcard | en_vi | vi_en | context_en
     status TEXT NOT NULL DEFAULT 'new',               -- new | learning | review | relearning
     due_at INTEGER NOT NULL,                          -- epoch ms
@@ -135,7 +156,7 @@ CREATE INDEX review_history_sense_idx ON review_history(sense_id, answered_at);
 ```
 
 - `learning_state` rows are created **lazily**: "new" items = senses with no `learning_state` row,
-  cropped by the daily-new cap. No bulk seeding of 25,966 rows at install.
+  cropped by the daily-new cap. No bulk seeding of 24,057 rows at install.
 - `review_history` is append-only; rows are never updated or deleted (Spec §17).
 - Persistence across restarts is a required test (Spec §37) — Room origin, not in-memory.
 
@@ -145,7 +166,7 @@ CREATE INDEX review_history_sense_idx ON review_history(sense_id, answered_at);
 interface AnswerEvaluatorService {
     fun normalize(input: String): String   // trim, lowercase, collapse whitespace, Unicode NFC
     fun evaluate(expected: AnswerSet, userAnswer: String): AnswerOutcome
-    // AnswerSet = primary_answer + accepted_answers read from dictionary.db (Spec §12)
+    // AnswerSet = primary_answer + accepted_answers read from vocabulary.sqlite (Spec §12)
     // AnswerOutcome = Incorrect | Correct(matchedAnswer)
 }
 
@@ -180,15 +201,17 @@ Behavior details:
 - **Rating into SM-2**: derived per review type from (is_correct, retrieval_time); mapping is
   a documented constant in the SM-2 implementation; deterministic and unit-tested (Spec §37).
 
-## 7. Content update / versioning flow (answers "DB will keep growing")
+## 7. Content update / versioning flow
 
-1. Pipeline regenerates `vocabulary.sqlite` with a bumped `dictionary_version` in `db_metadata`.
+1. Pipeline regenerates `vocabulary.sqlite` and bumps `dictionary_version` in `db_metadata` — from
+   the first shipped app onward. Pre-release rebuilds may keep the same version (there is no
+   installed app to notify).
 2. App ships the new file as an asset; version check runs at app start:
    bundled version (read from asset without full copy: open asset via temp copy or
    read-only attach) vs stored version in `learning.db` metadata / DataStore.
 3. If newer → copy asset to the files-dictionary path **atomically** (write temp file, fsync,
-   rename over old). `learning.db` is untouched — user learning data can never be destroyed
-   by a content update.
+   rename over old). The user-data DB (`learning.db`) is untouched — it is the only file that grows
+   with user activity, and a content update can never destroy it.
 4. Newly imported senses automatically appear as "new" items in future queues (they simply lack
    `learning_state` rows). Obsolete senses: defensive read-time skip only; no destructive cleanup.
 5. Never mix incompatible schemas (Spec §21): if a future dictionary schema bump needs
@@ -216,9 +239,50 @@ Behavior details:
 
 ## 10. Open questions for the user (before/while coding)
 
+> **Status 2026-12-13** — answers recorded in `need_review/04_next_plan/decisions_needed.md`:
+> 4-level rating (`again/hard/good/easy`); one review card per screen, with a progress bar and
+> counts/completion; Android 10 baseline (`minSdk 29`); no fixed daily new-item default is required
+> (the queue cap stays configurable). Still to confirm: exact `targetSdk` / Kotlin / Compose / Room
+> versions. Q5 is resolved: `db_metadata` + the indexes are already in the schema; pre-release
+> rebuilds keep the same `dictionary_version`, and from the first shipped app every content change
+> bumps it.
+
 1. Daily new-item default cap (Spec §18 example suggests ~15/day) — confirm numeric default.
 2. Flashcard rating granularity: binary (recalled/not) or 4-level (again/hard/good/easy)?
 3. Any UI/UX decisions for Review screens (one-review-per-screen flow?) and Progress metrics
    (counts only, or streak/heatmap too)?
 4. Kotlin/Compose minimum SDK & target devices; install of Room version pinning.
-5. Confirm pipeline follow-up timing for `db_metadata` + the 3 indexes (§4) — never silently mixed.
+5. ~~Confirm pipeline follow-up timing for `db_metadata` + the 3 indexes (§4) — never silently mixed.~~
+   **Resolved 2026-12-13:** `db_metadata` + the indexes are already in place. No `dictionary_version`
+   bump while pre-release; from the first shipped app onward every content change bumps it. Never
+   ship a changed DB without a bump once an app exists.
+
+## 11. Reference product mechanics — Parroto (inspiration, not scope)
+
+Reviewed 2026-12-13: <https://parroto.app/> and <https://parroto.app/vocabulary>. Parroto is an
+online English platform; only its **vocabulary / SRS mechanics** are relevant to this offline app.
+
+What to borrow:
+
+- **Deck / topic organisation** — words grouped by context (travel, work, film, Oxford A1..C1,
+  IELTS/TOEIC). Our offline equivalent already exists: `contexts` + `sense_contexts` (161 topics)
+  and `words.cefr`; expose them as filters/decks.
+- **Card content** — word + phonetics + Vietnamese meaning + example sentence(s), optionally audio.
+  We have `words.pronunciation`, `senses.meaning_vi`, `examples.sentence`; audio can be on-device
+  TTS (offline) instead of Parroto's online audio.
+- **Daily SRS habit** — 10–15 new words/day plus reviews; short sessions beat weekend cramming. We
+  keep the cap configurable (user decision: no fixed default) but steer the UX toward a small daily
+  queue.
+- **Progress & motivation** — daily streak, counts/completion, level assessment, weak-word review.
+  We already support counts/completion + progress bar (user decision); streak/heatmap and weak-word
+  lists are cheap additions over `review_history`.
+- **Error review** — resurface items answered wrong. `review_history` records outcomes; a "weak
+  words" queue is just a filter over it.
+
+Deliberately out of scope (Parroto-only, needs online/AI/microphone):
+
+- dictation, shadowing/pronunciation scoring, 1-on-1 community speaking, IELTS/TOEIC mock tests,
+  games/vocab battles, video lessons.
+
+Our differentiator: fully offline, dictionary-grade content (4,966 words / 24,057 senses / 42,818
+examples) and the same SRS loop without a network.

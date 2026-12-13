@@ -1,15 +1,15 @@
 # AGENTS.md — english-app vocabulary pipeline
 
 ## What this is
-Python data pipeline that builds `dataset/vocabulary.sqlite` from `words.txt` (3,307 lines) + `dictionary/words2.txt` (2,013 lines). Vietnamese glosses come from `dataset/dictionary.db` (~179 MB, **gitignored**, must exist locally; only `query_meanings.py` reads it — later steps work from its output `tmp`). This is not the app; the DB is consumed by the Android app (see backend phase below).
+Python data pipeline that builds `dataset/vocabulary.sqlite` from `dictionary/words.txt` (5,001 lines = Oxford 3000 + Oxford 5000; homographs kept as `live1`/`live2`, the `a, an` entry split into two lines). Vietnamese glosses come from `dataset/dictionary.db` (~179 MB, **gitignored**, must exist locally; only `query_meanings.py` reads it — later steps work from its output `tmp`). This is not the app; the DB is consumed by the Android app (see backend phase below).
 
 Spec authority: `Content Generation Task Specification.md` is the guide, but user chat instructions (`prompt_history.md`, Prompt 1) override it on conflict.
 
-## Current state (verified 2026-12-12)
-- Pipeline complete: `py validate_batches.py` → 67 batches, 4,966 words, 24,647 senses, 42,812 examples, **errors=0**.
-- `dataset/vocabulary.sqlite` rebuilt with `dictionary_version=2`: 12,192 `accepted_answers`, 38,820 `sense_contexts`, 161 contexts, 7 indexes.
-- 373 words are `status='needs_review'` because 592 senses are flagged in `review_flags.json` (archaic/wrong/duplicate glosses). Those 592 senses have **0 examples — expected, not a defect**. `import_report.json` reports `invalid_count: 592` / `file_errors: 592`; that is the same 592 senses, not real errors. The importer only flags the **word**: every `senses.status` stays `'ready'`, so the only per-sense marker of a flag is having no examples.
-- Triage of the flags: `review_flags_triage.md` + `review_flags_triage.csv`. The product decision (hide words vs hide flagged senses vs fix glosses) is **not made yet**.
+## Current state (verified 2026-12-13)
+- Pipeline complete: `py validate_batches.py` → 67 batches, 4,966 words, 24,647 batch senses, 42,818 examples, **errors=0** (590 flagged senses still have no examples in `batch_output/`).
+- `dataset/vocabulary.sqlite` rebuilt 2026-12-13 with `dictionary_version=2`: **24,057 senses** (the flagged ones are omitted), 42,818 examples, 12,192 `accepted_answers`, 37,963 `sense_contexts`, 158 contexts, 7 indexes.
+- 590 senses are flagged in `review_flags.json` (archaic/wrong/duplicate glosses). The importer **omits them from the DB** (`senses_skipped_flagged: 590`), so the shipped DB has **0 senses without examples** and **0 `needs_review` words** — all 4,966 are `ready`. `import_report.json`: `invalid_count: 0`, `file_errors: 0`.
+- Triage of the flags: `review_flags_triage.md` + `review_flags_triage.csv` (the original 592-flag snapshot; `legendary` was fixed by hand on 2026-12-13 → 590 remain). Product decision executed: flagged senses deleted from the DB, words keeping ≥1 good sense stay.
 - Status/handoff docs: `docs/PROJECT_STATUS_AND_HANDOFF.md`; cleanup ledger: `need_remove.md` (steps 1–3 executed 2026-12-10; its remaining deletions still need user confirmation).
 
 ## Commands (Windows + PowerShell; invoke Python as `py`)
@@ -30,7 +30,7 @@ Spec authority: `Content Generation Task Specification.md` is the guide, but use
 4. `py merge_gen_examples.py --batches NN` — refuses to write an incomplete batch, then writes `batch_output/batch_NN.json` (input fields copied verbatim, only `examples` added).
 5. `py validate_batches.py --batches NN`.
 
-A sense whose gloss cannot be illustrated honestly is **never faked**: write `{"key": "...", "review": "reason"}` instead of `examples`. Merge records it in `review_flags.json`; validation treats the missing examples as a warning; import marks the word `needs_review`.
+A sense whose gloss cannot be illustrated honestly is **never faked**: write `{"key": "...", "review": "reason"}` instead of `examples`. Merge records it in `review_flags.json`; validation treats the missing examples as a warning; import omits the flagged sense from the DB (the batch keeps it as the audit trail) and drops a word left with no senses.
 
 Never hand-edit `batch_output/`, never drop or merge senses — the validator enforces exact sense counts against `batch_input/` and bans the old template sentences. Rules live only in **`batch_validation.py`** (imported by both the validator and the importer); never copy them elsewhere.
 
@@ -54,7 +54,7 @@ Never hand-edit `batch_output/`, never drop or merge senses — the validator en
 - Never invent CEFR levels, sources, or synonyms. Absence in `cefr_map.json` means unknown, not a guess.
 
 ## Tracked files: keep vs delete
-- **Keep**: `batch_input/`, `batch_output/` (sole source of the DB), `review_flags.json` (source of `needs_review`), `words_data.json`, `contexts_final.json`, `sus.json`, `add_meaning.json`, `cefr_map.json`, `dataset/vocabulary.sqlite` (app consumes it), `dataset/categories.json` (app taxonomy — no Python script reads it).
+- **Keep**: `batch_input/`, `batch_output/` (sole source of the DB), `review_flags.json` (audit trail of senses omitted by the importer), `words_data.json`, `contexts_final.json`, `sus.json`, `add_meaning.json`, `cefr_map.json`, `dataset/vocabulary.sqlite` (app consumes it), `dataset/categories.json` (app taxonomy — no Python script reads it).
 - **Do not delete without user confirmation**: `context_tmp(1..3)`, `tmp`, `ctx_input/` — the only record of the 3 context runs and not regenerable by script; `dataset/sql_query_example.ts`, `dataset/sql_test.ts` — hand-written TS experiments, nothing references them.
 - **Gitignored scratch** (safe to delete/regenerate): `gen_input/`, `gen_parts/`, `ctx_parts/`, `__pycache__/`, `validation_report.json`, `import_report.json`, `dataset/dictionary.db`.
 

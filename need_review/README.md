@@ -3,6 +3,8 @@
 Folder này gom **mọi thứ cần đọc để kiểm chứng** việc trích xuất từ 2 PDF Oxford, việc DB khớp 67 batch, và các quyết định còn treo trước khi sang backend Android.
 
 > Đây là **bản copy/snapshot** để review. Nguồn gốc vẫn nằm ở `dictionary/`, `batch_output/`, `review_flags.json`, `docs/` và `dataset/vocabulary.sqlite`.
+>
+> **Cập nhật 2026-12-13:** `legendary` đã được fix (2 sense ADJ đúng) → còn **590 flag**. DB hiện có **24.057 senses / 42.818 examples / 0 từ `needs_review`**; 590 sense bị flag đã bị bỏ khỏi DB. Các file triage dưới đây là **snapshot lịch sử 592 flag**.
 
 ## Cấu trúc
 
@@ -20,9 +22,9 @@ need_review/
 │  ├─ db_vs_batches.md              ← đọc trước: bảng đối chiếu 0 lệch
 │  ├─ db_stats.json                 ← counts/metadata/indexes máy đọc
 │  └─ verify_db_vs_batches.py       ← chạy lại, in PASS/FAIL
-├─ 03_review_flags/                 ← 592 sense bị flag / 373 từ needs_review
+├─ 03_review_flags/                 ← 590 sense bị flag (snapshot gốc: 592)
 │  ├─ README.md                     ← giải thích 3 file dưới
-│  ├─ review_flags.json             ← nguồn gốc 592 flag
+│  ├─ review_flags.jsonc            ← audit trail 590 flag còn lại (bản gốc)
 │  ├─ review_flags_triage.md        ← phân nhóm + hướng xử lý
 │  └─ review_flags_triage.csv       ← bản Excel
 └─ 04_next_plan/                    ← quyết định & tài liệu cho bước sau
@@ -37,7 +39,7 @@ need_review/
 
 1. `01_word_extraction/extraction_report.md` — kiểm chứng 2 PDF.
 2. `02_database_verification/db_vs_batches.md` — kiểm chứng DB.
-3. `03_review_flags/README.md` + `review_flags_triage.md` — 592 flag.
+3. `03_review_flags/README.md` + `review_flags_triage.md` — snapshot 592 flag gốc (nay còn 590).
 4. `04_next_plan/decisions_needed.md` — chốt hướng đi.
 
 Muốn kiểm tra độc lập thì chạy:
@@ -57,12 +59,12 @@ py need_review/02_database_verification/verify_db_vs_batches.py
 | Pipeline có bao nhiêu word record? | **4.966** = 4.953 + 13 cặp giữ riêng |
 | Có sót từ nào không? | **Không** — tập từ PDF = `words_data.json`, 0 thiếu/0 thừa |
 | DB có khớp 67 batch? | **Khớp 100%** — 0 lệch trên words/senses/examples/answers/contexts/CEFR |
-| Bao nhiêu từ `needs_review`? | **373 từ / 592 sense** (592 sense không có example — đúng thiết kế) |
+| Bao nhiêu từ `needs_review`? | **0 từ** (590 sense bị flag đã bị bỏ khỏi DB; snapshot gốc: 373 từ / 592 sense) |
 | Có mất metadata nào? | **Có**: CEFR bị gộp còn 1 level/từ ở **330 từ**; POS gốc PDF không vào DB |
 
 ## Checklist trước khi sang bước tiếp theo
 
-- [ ] Chốt cách app xử lý `needs_review` (mục 1 — đề xuất: hiện từ, ẩn sense không có example)
+- [x] Chốt cách app xử lý `needs_review` — đã thực thi: xoá sense bị flag khỏi DB, giữ từ còn nghĩa tốt
 - [ ] Chốt CEFR theo từ hay theo nghĩa (mục 2 — đề xuất: giữ theo từ trước)
 - [ ] Xác nhận xoá `context_tmp(1..3)`, `tmp`, `ctx_input/`, `dataset/sql_*.ts` (mục 3)
 - [ ] Trả lời 5 câu hỏi backend §10 (mục 4)

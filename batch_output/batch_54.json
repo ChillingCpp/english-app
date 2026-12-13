@@ -2522,28 +2522,66 @@
    "pronunciation": "/ˈlɛ.dʒən.ˌdɛr.i/",
    "cefr": "C1",
    "part_of_speech": [
-    "N"
+    "ADJ"
    ],
    "senses": [
     {
-     "meaning_vi": "Truyện cổ tích, (thuộc) truyền thuyết.",
-     "pos": "N",
-     "source": "dictionary.db",
+     "meaning_vi": "Nổi tiếng và được ngưỡng mộ như huyền thoại.",
+     "pos": "ADJ",
+     "source": "manual review",
      "context_labels": [
-      "literature",
-      "culture"
+      "culture",
+      "media"
      ],
-     "examples": []
+     "examples": [
+      {
+       "sentence": "The Beatles are a legendary band with fans around the world.",
+       "blank_sentence": "The Beatles are a ____ band with fans around the world.",
+       "answer": "legendary",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "She gave a legendary performance that people still talk about.",
+       "blank_sentence": "She gave a ____ performance that people still talk about.",
+       "answer": "legendary",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "He became a legendary figure in the world of jazz.",
+       "blank_sentence": "He became a ____ figure in the world of jazz.",
+       "answer": "legendary",
+       "accepted_answers": []
+      }
+     ]
     },
     {
-     "meaning_vi": "Tập truyện cổ tích.",
-     "pos": "N",
-     "source": "dictionary.db",
+     "meaning_vi": "(Thuộc) truyền thuyết, huyền thoại.",
+     "pos": "ADJ",
+     "source": "manual review",
      "context_labels": [
       "literature",
       "culture"
      ],
-     "examples": []
+     "examples": [
+      {
+       "sentence": "Dragons are legendary creatures that appear in many old stories.",
+       "blank_sentence": "Dragons are ____ creatures that appear in many old stories.",
+       "answer": "legendary",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "The legendary hero returned to his village after many years.",
+       "blank_sentence": "The ____ hero returned to his village after many years.",
+       "answer": "legendary",
+       "accepted_answers": []
+      },
+      {
+       "sentence": "This mountain is famous for its legendary monsters.",
+       "blank_sentence": "This mountain is famous for its ____ monsters.",
+       "answer": "legendary",
+       "accepted_answers": []
+      }
+     ]
     }
    ]
   },

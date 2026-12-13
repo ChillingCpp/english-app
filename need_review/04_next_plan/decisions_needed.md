@@ -4,15 +4,15 @@ Mỗi mục dưới đây là một lựa chọn của bạn; tôi chưa tự qu
 
 ---
 
-## 1. App xử lý 373 từ / 592 sense `needs_review` thế nào?
+## 1. App xử lý 373 từ / 592 sense `needs_review` thế nào? — ĐÃ CHỐT & THỰC THI
 
-Bối cảnh: 592 sense có gloss già/trùng/không minh hoạ được nên **không có example**, vì vậy từ chứa chúng bị đánh `status='needs_review'`. `senses.status` vẫn là `'ready'` — dấu hiệu duy nhất của một sense bị flag là **không có example**.
+Bối cảnh: 592 sense có gloss già/trùng/không minh hoạ được nên **không có example**; trước đây từ chứa chúng bị đánh `status='needs_review'`.
 
-- [ ] **A. Ẩn cả từ** — app chỉ load `status='ready'`; đơn giản nhưng mất 373 từ khỏi app.
-- [ ] **B. Hiện từ, ẩn sense bị flag** *(đề xuất)* — query bỏ các sense không có example; 592 sense tự động biến mất, 373 từ vẫn dùng được các nghĩa tốt. Không cần đổi schema, chi phí gần 0.
-- [ ] **C. Sửa toàn bộ 592 gloss rồi sinh lại example** — dữ liệu tốt nhất, nhưng là việc lớn; ưu tiên theo `03_review_flags/review_flags_triage.md` (archaic 301, duplicate 62, …).
+- [ ] **A. Ẩn cả từ** — không chọn.
+- [x] **B. Hiện từ, xoá sense bị flag khỏi DB** *(đã chọn)* — `import_to_db.py` bỏ 590 sense bị flag; 372 từ còn nghĩa tốt vẫn giữ; `legendary` (từ duy nhất mất hết nghĩa) đã được thay bằng 2 sense ADJ đúng.
+- [ ] **C. Sửa toàn bộ gloss** — không chọn; triage vẫn ở `03_review_flags/review_flags_triage.md` để tham khảo.
 
-Nếu chọn B, cần chốt thêm: sense không có example có được hiện ở màn hình tra từ không? (Đề xuất: không.)
+Kết quả 2026-12-13: DB có 4.966 words / **24.057 senses**, **0 sense không có example**, **0 từ `needs_review`**; còn 590 flag (592 − 2 của `legendary`).
 - hãy xóa 592 gloss khỏi sqlite nếu có, nhưng 373 từ đó nếu còn nghĩa tốt thì vẫn giữ lại, nếu như có 1 từ trong 373 từ đó bị mất nghĩa ( không có nghĩa tốt ) khi mà xóa 592 gloss thì hãy dùng web search để tìm kiếm lại
 ---
 

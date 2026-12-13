@@ -21,6 +21,7 @@ Nguyên tắc:
 """
 import json
 import os
+import re
 import sqlite3
 import sys
 import io
@@ -37,19 +38,38 @@ REPORT = Path(os.environ.get('VOCAB_REPORT', 'import_report.json'))
 BATCH_GLOB = os.environ.get('VOCAB_BATCH_GLOB', 'batch_*.json')
 DICT_VERSION = os.environ.get('VOCAB_DICT_VERSION')
 
-words1 = set(Path('words.txt').read_text(encoding='utf-8').splitlines())
-words2 = set(Path('dictionary/words2.txt').read_text(encoding='utf-8').splitlines())
+WORD_LIST = Path(os.environ.get('VOCAB_WORD_LIST', 'dictionary/words.txt'))
+REVIEW_FLAGS = Path(os.environ.get('VOCAB_REVIEW_FLAGS', 'review_flags.json'))
+
+
+def clean_head(s):
+    s = s.replace('’', "'").replace('‘', "'")
+    s = re.sub(r'\s*\(.*\)\s*$', '', s)
+    return s.strip().lower()
+
+
+word_lines = WORD_LIST.read_text(encoding='utf-8').splitlines()
+# dictionary/words.txt concatenates the Oxford 3000 block then the Oxford 5000
+# additional block; "abolish" is the first entry of the second block.
+split_at = word_lines.index('abolish') if 'abolish' in word_lines else len(word_lines)
+words1_norm = {clean_head(w) for w in word_lines[:split_at] if w.strip()}
+words2_norm = {clean_head(w) for w in word_lines[split_at:] if w.strip()}
+
 cefr_map = json.loads(Path('cefr_map.json').read_text(encoding='utf-8'))
+flag_entries = (json.loads(REVIEW_FLAGS.read_text(encoding='utf-8')).get('flags', [])
+                if REVIEW_FLAGS.exists() else [])
+FLAGGED_KEYS = {f['key'] for f in flag_entries}
 
 # Example / label rules live in batch_validation.py so validate_batches.py and this
 # importer can never disagree about what "valid" means.
 
 
 def word_source(w):
-    if w in words1:
+    n = clean_head(w)
+    if n in words1_norm:
         return 'Oxford 3000'
-    if w in words2:
-        return 'dictionary/2000.md'
+    if n in words2_norm:
+        return 'Oxford 5000'
     return None
 
 
@@ -89,7 +109,8 @@ if not files:
 report = {'files': [], 'stats': {}}
 stats = {'words_inserted': 0, 'words_existing': 0, 'senses_inserted': 0,
          'senses_existing': 0, 'links_inserted': 0, 'examples_inserted': 0,
-         'answers_inserted': 0, 'invalid': []}
+         'answers_inserted': 0, 'senses_skipped_flagged': 0,
+         'words_skipped_empty': 0, 'invalid': []}
 
 for bf in files:
     try:
@@ -135,7 +156,26 @@ for bf in files:
             stats['words_inserted'] += 1
 
         # --- senses ---
+        kept_senses = 0
         for order, s in enumerate(senses, 1):
+            if f'{wname}|{order - 1}' in FLAGGED_KEYS:
+                stats['senses_skipped_flagged'] += 1
+                # Drop only an empty stale copy of this flagged sense. Matching pos too
+                # (and requiring no examples) means a kept sense that happens to share
+                # the gloss is never deleted, so sense ids stay stable across re-imports.
+                spos_flag = (s.get('pos') or '').strip() or None
+                cur.execute('''SELECT id FROM senses WHERE word_id = ? AND meaning_vi = ?
+                               AND COALESCE(pos, '') = COALESCE(?, '')
+                               AND NOT EXISTS (SELECT 1 FROM examples e
+                                               WHERE e.sense_id = senses.id)''',
+                            (wid, (s.get('meaning_vi') or '').strip(), spos_flag))
+                for (stale_id,) in cur.fetchall():
+                    cur.execute('''DELETE FROM accepted_answers WHERE example_id IN
+                                   (SELECT id FROM examples WHERE sense_id = ?)''', (stale_id,))
+                    cur.execute('DELETE FROM examples WHERE sense_id = ?', (stale_id,))
+                    cur.execute('DELETE FROM sense_contexts WHERE sense_id = ?', (stale_id,))
+                    cur.execute('DELETE FROM senses WHERE id = ?', (stale_id,))
+                continue
             mv = (s.get('meaning_vi') or '').strip()
             if not mv:
                 fentry['errors'].append(f'{wname}: sense #{order} missing meaning_vi')
@@ -209,10 +249,19 @@ for bf in files:
                                    (example_id, answer) VALUES (?, ?)''', (eid, alt))
                     stats['answers_inserted'] += cur.rowcount
 
+            kept_senses += 1
+
+        if kept_senses == 0:
+            cur.execute('DELETE FROM words WHERE id = ?', (wid,))
+            stats['words_skipped_empty'] += 1
+            continue
+
         # mark word needs_review if any structural error for this word
         word_errs = [e for e in fentry['errors'] if e.startswith(wname + ':')]
         if word_errs:
             cur.execute("UPDATE words SET status = 'needs_review' WHERE id = ?", (wid,))
+        else:
+            cur.execute("UPDATE words SET status = 'ready' WHERE id = ?", (wid,))
 
         fentry['words'] += 1
 

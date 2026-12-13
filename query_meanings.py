@@ -10,15 +10,20 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 DB_PATH = 'dataset/dictionary.db'
 TMP_PATH = 'tmp'
 
-# Read word lists
-words1 = Path('words.txt').read_text(encoding='utf-8').splitlines()
-words2 = Path('dictionary/words2.txt').read_text(encoding='utf-8').splitlines()
+# Read the canonical word list (Oxford 3000 block + Oxford 5000 block).
+WORD_LIST = Path('dictionary/words.txt')
+raw_words = WORD_LIST.read_text(encoding='utf-8').splitlines()
 
-# Combine, preserving order, but track source
+# Clean parenthetical sense markers and curly apostrophes; keep sense digits
+# (live1/live2) so lookup order stays stable.
 all_words = []
 seen = set()
-for w in words1 + words2:
+for w in raw_words:
     w = w.strip()
+    if not w:
+        continue
+    w = w.replace('’', "'").replace('‘', "'")
+    w = re.sub(r'\s*\(.*\)\s*$', '', w).strip()
     if w and w not in seen:
         seen.add(w)
         all_words.append(w)

@@ -1,9 +1,9 @@
 # Project Status Report & Agent Handoff Instructions
 
-> ## ✅ UPDATE 2026-12-10 — PHASE 1 (VOCABULARY PIPELINE) IS COMPLETE
-> - **All `batch_output/batch_01..67.json` are regenerated and clean.** `py validate_batches.py` → `67 batches | 4,966 words | 24,647 input senses | 24,647 output senses | 42,812 examples | errors=0 warnings=608`.
-> - **`dataset/vocabulary.sqlite` has been rebuilt** with `VOCAB_DICT_VERSION=2`: 4,966 words · 24,647 senses · 42,812 examples · 12,192 `accepted_answers` · 38,820 `sense_contexts` · 161 contexts · all 7 indexes · `db_metadata` (`schema_version=1`, `dictionary_version=2`).
-> - **373 words are `status='needs_review'`** because 592 senses are listed in `review_flags.json` (archaic / wrong / duplicate Vietnamese glosses that cannot be illustrated honestly). Those 592 senses legitimately have 0 examples: `import_to_db.py` counts them under `invalid_count: 592`, `validate_batches.py` reports them as warnings. This is expected, not a defect.
+> ## ✅ UPDATE 2026-12-13 — PHASE 1 COMPLETE; FLAGGED SENSES OMITTED FROM THE DB
+> - `batch_output/batch_01..67.json`: `py validate_batches.py` → `67 batches | 4,966 words | 24,647 batch senses | 42,818 examples | errors=0 warnings=606` (590 flagged senses have no examples).
+> - `dataset/vocabulary.sqlite` rebuilt 2026-12-13 (`VOCAB_DICT_VERSION=2`): 4,966 words · **24,057 senses** · 42,818 examples · 12,192 `accepted_answers` · 37,963 `sense_contexts` · 158 contexts · all 7 indexes · `db_metadata` (`schema_version=1`, `dictionary_version=2`).
+> - The importer omits the 590 flagged senses (`senses_skipped_flagged: 590`): the shipped DB has **0 senses without examples** and **0 `needs_review` words**. `import_report.json`: `invalid_count: 0`, `file_errors: 0`. `legendary` (the only word that had lost every sense) was fixed by hand with 2 correct adjective senses.
 > - The historical sections below are kept as archive. Only Track B (Android backend) remains, and it is still **planning only**.
 > - Cleanup ledger: `need_remove.md`.
 
@@ -18,9 +18,9 @@
 This repository has two sequential phases:
 
 1. **Phase 1 — Vocabulary Data Pipeline (Python → `dataset/vocabulary.sqlite`)**: **COMPLETE (67/67 batches, DB rebuilt).**
-   - Word lists, Vietnamese meanings, manual curation (`sus.json`, `add_meaning.json`), homograph splits, CEFR mapping, 3-run context labelling, and all 67 `batch_input/` files are finalized: `4,966` words / `24,647` senses.
+   - Word lists, Vietnamese meanings, manual curation (`sus.json`, `add_meaning.json`), homograph splits, CEFR mapping, 3-run context labelling, and all 67 `batch_input/` files are finalized: `4,966` words / `24,647` batch senses (`24,057` in the DB after omitting flagged senses).
    - **Historical note:** before the rework, `batch_output/` and `vocabulary.sqlite` were populated by a deleted template script (`"Please remember <word>."`, `"Regular exercise helps <word> good health."`, plus trailing sense digits like `can1` and mid-word blank corruption like `Ple____se remember ____.`). All of that content has now been replaced by agent-written natural sentences.
-   - **Final regeneration result:** **67/67 batches** — `4,966` words, `24,647` senses, `42,812` natural examples, `12,192` `accepted_answers`, `0` validation errors, `0` template sentences, `592` flagged senses (→ `373` words `needs_review`).
+   - **Final regeneration result:** **67/67 batches** — `4,966` words, `24,647` batch senses, `42,818` natural examples, `12,192` `accepted_answers`, `0` validation errors, `0` template sentences, `590` flagged senses (omitted from the DB; `0` words `needs_review`).
    - **Production DB:** `dataset/vocabulary.sqlite` rebuilt from scratch on 2026-12-10 (see the banner above for exact counts).
    - **Schema:** `db_metadata` (`dictionary_version`, `schema_version`, `created_at`, `updated_at`) and the env overrides (`VOCAB_DB`, `VOCAB_BATCH_DIR`, `VOCAB_REPORT`, `VOCAB_DICT_VERSION`) are in place; all 7 indexes exist.
 
@@ -37,14 +37,14 @@ This repository has two sequential phases:
 
 | Stage | Artifact(s) | Status | Verified Metrics |
 |---|---|---|---|
-| Word lists | `words.txt`, `dictionary/words2.txt` | **Done (Frozen)** | `3,307` lines (`2,988` unique) + `2,013` lines (`1,997` unique). Hard constraint: never drop lines. |
-| Meaning extraction & manual audit | `tmp`, `sus.json`, `add_meaning.json`, `words_data.json` | **Done** | `4,966` words, `24,647` senses, `0` empty words, homographs separated (`can1/2`, `close1/2`, `ring1/2`, `wind1/2`, etc.). |
+| Word lists | `dictionary/words.txt` | **Done (Frozen)** | `5,001` lines from the two Oxford PDFs (3000 A1–B2 + 2000 B2–C1); homographs preserved (`live1`/`live2`, `bank (money)`/`bank (river)`); `a, an` split into two lines. |
+| Meaning extraction & manual audit | `tmp`, `sus.json`, `add_meaning.json`, `words_data.json` | **Done** | `4,966` words, `24,647` batch senses, `0` empty words, homographs separated (`can1/2`, `close1/2`, `ring1/2`, `wind1/2`, etc.). |
 | CEFR mapping | `cefr_map.json` | **Done** | `4,966 / 4,966` words mapped (never invent missing values). |
 | 3-run context labeling | `context_tmp(1..3)`, `contexts_final.json` | **Done** | `0` conflicts; `0` senses missing `context_labels` in `batch_input/`. (`ctx_parts/` is scratch and now gitignored.) |
-| Batch inputs | `batch_input/batch_01.json` .. `batch_67.json` | **Done** | `67` files (`75` words/batch, `16` in batch 67), `4,966` words, `24,647` senses. |
-| Example generation (`01..67`) | `batch_output/batch_01.json` .. `batch_output/batch_67.json` | **Done & Audited** | `4,966` words, `24,647` senses, `42,812` examples, `12,192` `accepted_answers`, `0` errors, `0` templates, `592` flagged senses. |
+| Batch inputs | `batch_input/batch_01.json` .. `batch_67.json` | **Done** | `67` files (`75` words/batch, `16` in batch 67), `4,966` words, `24,647` batch senses. |
+| Example generation (`01..67`) | `batch_output/batch_01.json` .. `batch_output/batch_67.json` | **Done & Audited** | `4,966` words, `24,647` batch senses, `42,818` examples, `12,192` `accepted_answers`, `0` errors, `0` templates, `590` flagged senses. |
 | DB schema & importer scripts | `create_vocabulary_db.py`, `import_to_db.py` | **Done** | `db_metadata` table + `VOCAB_DB`, `VOCAB_BATCH_DIR`, `VOCAB_REPORT`, `VOCAB_DICT_VERSION` overrides; all 7 indexes. |
-| Production SQLite rebuild | `dataset/vocabulary.sqlite`, `import_report.json` | **Done 2026-12-10** | 4,966 words · 24,647 senses · 42,812 examples · 12,192 answers · 38,820 `sense_contexts` · `dictionary_version=2` · 373 words `needs_review`. |
+| Production SQLite rebuild | `dataset/vocabulary.sqlite`, `import_report.json` | **Done 2026-12-13** | 4,966 words · **24,057 senses** · 42,818 examples · 12,192 answers · 37,963 `sense_contexts` · 158 contexts · `dictionary_version=2` · **0** `needs_review`. |
 
 ### 2.2 Git State (as of 2026-12-10)
 
@@ -89,7 +89,7 @@ py validate_batches.py --batches NN                                # release gat
 Note that `gen_input/` and `gen_parts/` are scratch and are **gitignored**; `batch_output/` is the committed
 artifact. A sense whose Vietnamese gloss cannot be illustrated honestly is written as
 `{"key": "...", "review": "reason"}`; `merge_gen_examples.py` records it in `review_flags.json` and
-`import_to_db.py` marks the owning word `needs_review`.
+`import_to_db.py` omits that sense from the DB (the batch keeps it as the audit trail).
 
 **Historical gotcha (still worth knowing):** the old pre-rework `batch_output/batch_41..67.json` contained
 fake template sentences (`"Please remember <word>."`, `"Regular exercise helps <word> good health."`) with
@@ -101,10 +101,11 @@ fresh from `batch_input/`.
 | Check | Expected | Actual |
 |---|---|---|
 | `words` | 4,966 | ✅ 4,966 |
-| `senses` | 24,647 | ✅ 24,647 |
+| `senses` | 24,057 (24,647 batch − 590 flagged) | ✅ 24,057 |
 | `senses` without `context_labels` | 0 | ✅ 0 |
-| `senses` without examples | 592 (= the flagged senses, expected) | ✅ 592 |
-| `words` with `status='needs_review'` | 373 (= words owning a flag) | ✅ 373 |
+| `senses` without examples | 0 (the 590 flagged senses are omitted) | ✅ 0 |
+| `words` with `status='needs_review'` | 0 | ✅ 0 |
+| `senses_skipped_flagged` | 590 | ✅ 590 |
 | Trailing-digit answers (`answer GLOB '*[0-9]'`) | 0 | ✅ 0 |
 | `import_report.json` `file_errors` | 0 | ✅ 0 |
 | `db_metadata` rows | 4 keys | ✅ `schema_version`, `created_at`, `dictionary_version`, `updated_at` |
@@ -117,8 +118,8 @@ $env:VOCAB_DICT_VERSION = "2"
 py create_vocabulary_db.py; py import_to_db.py
 ```
 
-`import_to_db.py` prints `invalid_count: 592` — that is its label for "sense has no examples", i.e. exactly
-the flagged senses. Do not read it as a failure.
+`import_to_db.py` reports `invalid_count: 0` / `file_errors: 0` and `senses_skipped_flagged: 590` — the flagged
+senses are intentionally omitted, so the shipped DB has no empty senses and no `needs_review` words.
 
 ---
 
