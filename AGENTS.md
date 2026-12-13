@@ -1,64 +1,65 @@
 # AGENTS.md — english-app vocabulary pipeline
 
 ## What this is
-Data-generation pipeline building `dataset/vocabulary.sqlite` from `words.txt` + `dictionary/words2.txt`, using `dataset/dictionary.db` (gitignored source of Vietnamese meanings). Not an app; the DB is consumed by the Android app (see backend phase below).
+Python data pipeline that builds `dataset/vocabulary.sqlite` from `words.txt` (3,307 lines) + `dictionary/words2.txt` (2,013 lines). Vietnamese glosses come from `dataset/dictionary.db` (~179 MB, **gitignored**, must exist locally; only `query_meanings.py` reads it — later steps work from its output `tmp`). This is not the app; the DB is consumed by the Android app (see backend phase below).
+
 Spec authority: `Content Generation Task Specification.md` is the guide, but user chat instructions (`prompt_history.md`, Prompt 1) override it on conflict.
 
-From 2026-10 the repo also contains the **Android backend phase** (section below); the pipeline in the rest of this file remains the authoritative generator of `dataset/vocabulary.sqlite` — this pipeline state must not be deleted when updating this file.
+## Current state (verified 2026-12-12)
+- Pipeline complete: `py validate_batches.py` → 67 batches, 4,966 words, 24,647 senses, 42,812 examples, **errors=0**.
+- `dataset/vocabulary.sqlite` rebuilt with `dictionary_version=2`: 12,192 `accepted_answers`, 38,820 `sense_contexts`, 161 contexts, 7 indexes.
+- 373 words are `status='needs_review'` because 592 senses are flagged in `review_flags.json` (archaic/wrong/duplicate glosses). Those 592 senses have **0 examples — expected, not a defect**. `import_report.json` reports `invalid_count: 592` / `file_errors: 592`; that is the same 592 senses, not real errors. The importer only flags the **word**: every `senses.status` stays `'ready'`, so the only per-sense marker of a flag is having no examples.
+- Triage of the flags: `review_flags_triage.md` + `review_flags_triage.csv`. The product decision (hide words vs hide flagged senses vs fix glosses) is **not made yet**.
+- Status/handoff docs: `docs/PROJECT_STATUS_AND_HANDOFF.md`; cleanup ledger: `need_remove.md` (steps 1–3 executed 2026-12-10; its remaining deletions still need user confirmation).
 
-## Backend phase (Android app) — PLANNING ONLY, decided in chat 2026-10-20
-- User decision: **"Spec android offline, A + kotlin"** — backend embedded in the app as domain/repository layers (not a separate HTTP server; not a standalone core library). Stack: **Kotlin + Room/SQLite**, fully offline.
-- Governing spec: `English Learning App — Implementation Specification.md`.
-- Detailed design doc: `docs/backend-design.md` — two-DB split (`dictionary.db` read-only asset + `learning.db` Room), service contracts (DictionaryRepository, ReviewService, AnswerEvaluatorService, SrsScheduler — SM-2 behind interface), learning schema (per-sense `learning_state`, append-only `review_history`), content-update/versioning flow (`db_metadata(dictionary_version)` on the pipeline side; backup-safety contract for learning data).
-- Status: no Android code has been written. Do not start coding without user confirmation. Unresolved design questions enumerated in `docs/backend-design.md` §10 must be resolved with the user first.
-- Pipeline ↔ app integrity rule: do not touch `dataset/vocabulary.sqlite` schema while the app design depends on it unless the change is agreed in chat (`db_metadata` table has been approved in chat 2026-11-25 and added to `create_vocabulary_db.py` + `import_to_db.py`; the 3 FK indexes on `senses`, `examples`, `accepted_answers` already exist).
+## Commands (Windows + PowerShell; invoke Python as `py`)
+- Validate batches (the only release gate; exit 0 = clean):
+  `py validate_batches.py` · `--batches 41-67` · `--details 5` · `--quiet` · `--no-report`
+- Rebuild the DB from `batch_output/`:
+  `$env:VOCAB_DICT_VERSION="2"; py create_vocabulary_db.py; py import_to_db.py`
+- Any script that prints Vietnamese must set `sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')` first, or it dies on cp1252.
 
-## Current handoff snapshot (2026-12-10) — PIPELINE COMPLETE
-- **All 67 batches are regenerated and clean.** `py validate_batches.py` → `67 batches | 4966 words | 24647 input senses | 24647 output senses | 42812 examples | errors=0`.
-- `dataset/vocabulary.sqlite` **has been rebuilt** (`VOCAB_DICT_VERSION=2`): 4,966 words · 24,647 senses · 42,812 examples · 12,192 `accepted_answers` · 38,820 `sense_contexts` · `db_metadata.dictionary_version = 2` · all 7 indexes present.
-- 373 words carry `status = 'needs_review'` because 592 senses were explicitly flagged in `review_flags.json` (archaic/wrong/duplicate Vietnamese glosses that cannot be illustrated honestly). Those 592 senses have 0 examples — this is **expected**, not a defect. `import_to_db.py` reports them as `invalid_count: 592` (its label for "no examples"), while `validate_batches.py` reports them as warnings.
-- `docs/PROJECT_STATUS_AND_HANDOFF.md` is the detailed handoff manual; its dated sections are archived history, the numbers in the top banner are current.
-- Cleanup ledger: **`need_remove.md`** (what is safe to delete / what must be kept).
-- Next phase is the Android backend (still planning only; see `docs/backend-design.md` §10 open questions — resolve with the user before writing Kotlin).
+## Rebuilding the DB: two traps
+- `create_vocabulary_db.py` **deletes and recreates** the DB, and defaults `dictionary_version` to `"1"` — always set `VOCAB_DICT_VERSION` when rebuilding.
+- `import_to_db.py` reads `words.txt`, `dictionary/words2.txt`, `cefr_map.json` **from the current directory** and is idempotent (matches on word / `meaning_vi` / sentence). Env overrides: `VOCAB_DB`, `VOCAB_BATCH_DIR`, `VOCAB_BATCH_GLOB`, `VOCAB_REPORT`, `VOCAB_DICT_VERSION`.
 
-## Example generation workflow (chunk → part → merge → validate)
-1. `py make_gen_chunks.py --batches 41-66 --chunk-size 24` → `gen_input/batch_NN/chunk_MM.json` + `manifest.json` (gitignored).
-2. Agent reads one chunk and writes `gen_parts/batch_NN/chunk_MM.json` exactly per `prompts/GEN_EXAMPLES_BRIEF.md` (`key = "word|sense_index"`, `{"key", "examples"}` items).
-3. `py merge_gen_examples.py --part gen_parts/batch_NN/chunk_MM.json` — fast self-check, must print `errors=0`.
-4. `py merge_gen_examples.py --batches NN` — revalidates every part, **refuses to write an incomplete batch**, then writes `batch_output/batch_NN.json` (input fields copied verbatim, only `examples` added).
-5. `py validate_batches.py --batches NN` — must report 0 errors.
-- A sense whose Vietnamese gloss cannot be illustrated naturally (archaic/wrong gloss, duplicate of another sense) is **not** faked: write `{"key": "...", "review": "reason"}` instead of `examples`. Merge records it in `review_flags.json`; `validate_batches.py` then treats the missing examples as a warning, and `import_to_db.py` marks the word `needs_review`.
-- Never hand-edit `batch_output/` and never merge senses: the validator enforces exact sense counts.
+## Example generation (chunk → part → merge → validate)
+1. `py make_gen_chunks.py --batches 41-66 --chunk-size 24` → `gen_input/batch_NN/chunk_MM.json` (gitignored; max 48 senses/chunk).
+2. Agent writes `gen_parts/batch_NN/chunk_MM.json` per `prompts/GEN_EXAMPLES_BRIEF.md`; `key = "word|sense_index"`, items are `{"key", "examples"}`.
+3. `py merge_gen_examples.py --part gen_parts/batch_NN/chunk_MM.json` — fast self-check, must print `errors=0`. (`--check` validates everything without writing.)
+4. `py merge_gen_examples.py --batches NN` — refuses to write an incomplete batch, then writes `batch_output/batch_NN.json` (input fields copied verbatim, only `examples` added).
+5. `py validate_batches.py --batches NN`.
 
-## Running scripts
-- Windows + PowerShell. Invoke Python as `py` (e.g. `py import_to_db.py`).
-- Any script printing Vietnamese must first set `sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')`, or it crashes on cp1252 (`UnicodeEncodeError`).
-- No build/lint/test framework. Validate batch content with `py validate_batches.py`:
-  - `py validate_batches.py` — audit all 67 batches; `--batches 41-67`; `--details 5` to print the first errors; `--no-report` to skip the JSON.
-  - Exit code 0 = clean, 1 = blocking errors. Writes `validation_report.json` (gitignored).
-  - Rules live in **`batch_validation.py`** and are shared with `import_to_db.py`; never copy the rules into another script.
+A sense whose gloss cannot be illustrated honestly is **never faked**: write `{"key": "...", "review": "reason"}` instead of `examples`. Merge records it in `review_flags.json`; validation treats the missing examples as a warning; import marks the word `needs_review`.
 
-## Pipeline order
-1. `query_meanings.py` → `tmp` (strip trailing sense numbers like `do1` before lookup; dedupe lookups via set).
+Never hand-edit `batch_output/`, never drop or merge senses — the validator enforces exact sense counts against `batch_input/` and bans the old template sentences. Rules live only in **`batch_validation.py`** (imported by both the validator and the importer); never copy them elsewhere.
+
+## Upstream pipeline order
+1. `query_meanings.py` → `tmp` (strip trailing sense digits like `do1` before lookup, dedupe lookups).
 2. Manual review of `tmp` with the Read tool — no Python for judgment calls → `sus.json`, `add_meaning.json`.
 3. `build_words_data.py` → `words_data.json`.
 4. `make_ctx_chunks.py` → `ctx_input/` → 3 independent context runs → `ctx_parts/runN/` → `merge_ctx_runs.py` → `context_tmp(1..3)`.
-5. `finalize_contexts.py` → `contexts_final.json` + `ctx_conflicts.json` (conflicts need manual judgment).
-6. `make_batch_inputs.py` → `batch_input/` → example-generation agents → `batch_output/` → `import_to_db.py` → `dataset/vocabulary.sqlite` (+ `import_report.json`).
+5. `finalize_contexts.py` → `contexts_final.json` (+ `ctx_conflicts.json` / `ctx_missing.json` only when something needs human judgment).
+6. `make_batch_inputs.py` → `batch_input/` (75 words/batch, batch 67 has 16) → examples → `batch_output/` → DB.
 
-## Data contracts
-- `sus.json`: `[{word, meaning, "từ loại"}]` — `meaning` must match the `tmp` text exactly.
-- `add_meaning.json`: `[{word, meaning, "từ loại", "ngữ cảnh"}]`.
-- Agent context output is index-based TSV: `word<TAB>meaning_index<TAB>label1, label2` (1-based into that chunk's `meanings` array). Never key on meaning text: 70 same-text senses differ only by pos, and merge unions their labels.
-- Batch JSON schema: see the `import_to_db.py` docstring. The importer is idempotent (matches on word / `meaning_vi` / sentence); env overrides are `VOCAB_DB`, `VOCAB_BATCH_DIR`, `VOCAB_REPORT`.
-- `tmp` has CRLF line endings — `$`-anchored grep patterns silently fail on it.
+## Data contracts / gotchas
+- `sus.json`: `[{word, meaning, "từ loại"}]`; `meaning` must match the `tmp` text exactly. `add_meaning.json` adds `"ngữ cảnh"`.
+- Agent context output is index-based TSV: `word<TAB>meaning_index<TAB>label1, label2` (1-based into the chunk's `meanings`). Never key on gloss text: 61 word+gloss pairs occur with more than one pos, and merge unions their labels.
+- `tmp` has CRLF endings — `$`-anchored grep patterns silently fail on it.
+- Each `context_tmp(N)` run has 24,584 `word<TAB>meaning<TAB>labels` rows; merge unions labels across runs. If `ctx_missing.json` ever reports mass "not in any run", check the `(word, meaning)` membership test before trusting it.
 
 ## Hard constraints (from user)
-- `words.txt` must stay ≥ 3000 lines, `dictionary/words2.txt` ≥ 2000 lines. Never drop lines.
+- Never drop lines: `words.txt` ≥ 3000 lines, `dictionary/words2.txt` ≥ 2000 lines.
 - Keep sense suffixes (`do1`/`do2`, `can1`) and same-spelling words with different meanings.
 - Never invent CEFR levels, sources, or synonyms. Absence in `cefr_map.json` means unknown, not a guess.
 
-## Known gotchas
-- `ctx_missing.json` logic was fixed (it tested tuple `(word, meaning)` against a `{word: {meaning: …}}` dict, producing 26,036 false positives). If it ever reports mass `not in any run` again, re-check that membership test before trusting the file.
-- All 3 context runs now cover 25,966/25,966 meanings. Merge unions labels across runs.
-- Delete test artifacts before final import: `test_batch/`, `test_report.json`, `dataset/test_vocab.sqlite`.
+## Tracked files: keep vs delete
+- **Keep**: `batch_input/`, `batch_output/` (sole source of the DB), `review_flags.json` (source of `needs_review`), `words_data.json`, `contexts_final.json`, `sus.json`, `add_meaning.json`, `cefr_map.json`, `dataset/vocabulary.sqlite` (app consumes it), `dataset/categories.json` (app taxonomy — no Python script reads it).
+- **Do not delete without user confirmation**: `context_tmp(1..3)`, `tmp`, `ctx_input/` — the only record of the 3 context runs and not regenerable by script; `dataset/sql_query_example.ts`, `dataset/sql_test.ts` — hand-written TS experiments, nothing references them.
+- **Gitignored scratch** (safe to delete/regenerate): `gen_input/`, `gen_parts/`, `ctx_parts/`, `__pycache__/`, `validation_report.json`, `import_report.json`, `dataset/dictionary.db`.
+
+## Backend phase (Android) — PLANNING ONLY
+- User decision: **"Spec android offline, A + kotlin"** — backend embedded in the app (domain/repository layers), not a separate HTTP server. Stack: Kotlin + Room/SQLite, fully offline.
+- Spec: `English Learning App — Implementation Specification.md`; design: `docs/backend-design.md` (two-DB split, service contracts, SM-2 behind an interface, `db_metadata` versioning).
+- **No Android code exists. Do not start without user confirmation**, and resolve the open questions in `docs/backend-design.md` §10 first.
+- Do not change the `dataset/vocabulary.sqlite` schema while the app design depends on it unless agreed in chat (`db_metadata` was approved 2026-11-25).
