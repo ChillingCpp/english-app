@@ -311,8 +311,24 @@ examples) and the same SRS loop without a network.
 | 1 | `domain/model/Dictionary.kt`, `domain/repository/DictionaryRepository.kt`, `data/db/VocabularyDatabase.kt` (asset install keyed on `versionCode`, atomic temp-then-rename), `data/dictionary/SqliteDictionaryRepository.kt` | 13 Robolectric tests green against the shipped DB (counts, version, exact/prefix/case-insensitive search, LIKE-wildcard escaping, senses+contexts, accepted-answer join) |
 | 2 | `domain/model/Learning.kt` (`ReviewType`, `LearningStatus`, `LearningState`, `ReviewRecord`), `domain/repository/LearningRepository.kt`, `data/db/learning/` (entities carrying the exact `learning_state` / `review_history` column names, two DAOs, `LearningDatabase`), `data/learning/RoomLearningRepository.kt` | 11 Robolectric tests green on a **real on-disk** DB, incl. close-and-reopen persistence, `UNIQUE(sense_id, review_type)` upsert, due ordering, append-only history |
 | 3 | `domain/model/Evaluation.kt` (`AnswerSet`, `AnswerOutcome`, `MatchSource`, `Rating`, `RatingPolicy`), `domain/model/Review.kt` (`ReviewItem`, `QueueConfig`, `ReviewSubmission`, `ReviewOutcome`), `domain/service/` (`AnswerEvaluatorService`, `SrsScheduler` + `ReviewResult`, `ReviewService`), `data/evaluation/DefaultAnswerEvaluator.kt`, `domain/srs/Sm2Scheduler.kt`, `data/review/DefaultReviewService.kt`, plus `DictionaryRepository.firstSenses/senseById/aliases` and `LearningRepository.trackedSenseIds/transaction` | 28 new tests, **52 total green** (13 dictionary, 11 Room, 8 evaluator, 8 SM-2, 12 review service) |
+| 4 | `di/AppContainer.kt` (lazy composition root, `install()` singleton), `presentation/` (`AppViewModelFactory`, `HomeViewModel`, `SearchViewModel`, `ReviewViewModel`), `ui/` (`AppNav` NavHost, `HomeScreen`, `SearchScreen`, `ReviewScreen`, `theme/Theme.kt`), `MainActivity` renders the NavHost; `LearningRepository.dueCount(now, reviewType)` added for the per-mode badges | **63 tests green** (13 dictionary, 11 Room, 8 evaluator, 8 SM-2, 13 review service, 7 review VM, 3 search VM); `assembleDebug` green. No Compose UI test yet — `ui-test-junit4` is not a dependency |
 
-Notes for the next phase (UI + ViewModels):
+Notes for the next phase (polish):
+
+- Every ViewModel wraps its first repository call in `withContext(io)`. The first touch of
+  `AppContainer.dictionary` installs the 14 MB asset copy, and that must never start on the main
+  thread. `io` is injectable so tests can share the test scheduler — do not replace it with a bare
+  `Dispatchers.IO` or the VM tests hang until `advanceUntilIdle` gives up.
+- `ReviewViewModel.start` is guarded by a `started` flag: recomposition re-invokes it and a second
+  `buildQueue` would restart the session mid-card.
+- UI strings are Vietnamese literals inside the composables. Moving them to `strings.xml` is a
+  prerequisite for any localisation, but nothing is translated yet.
+- `AppViewModelFactory` is a `when` on `modelClass`; a new ViewModel needs a branch there or
+  `viewModel(factory = …)` throws.
+- Still missing: Compose UI tests (`androidx.compose.ui:ui-test-junit4` + `ui-test-manifest` are not
+  wired), word detail screen, topic/deck browsing, notifications, progress charts.
+
+Notes carried from phase 3:
 
 - `ReviewService.submit` is atomic through `LearningRepository.transaction` → `Room.withTransaction`.
   Because of that `RoomLearningRepository` takes **no dispatcher**: suspend DAO calls already run on

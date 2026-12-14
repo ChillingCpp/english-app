@@ -257,6 +257,9 @@ class DefaultReviewServiceTest {
 
         override suspend fun dueCount(now: Long) = due.values.sumOf { it.size }
 
+        override suspend fun dueCount(now: Long, reviewType: ReviewType) =
+            due[reviewType].orEmpty().size
+
         override suspend fun trackedCount() = states.size
 
         override suspend fun dueSenseIds(now: Long, reviewType: ReviewType, limit: Int) =

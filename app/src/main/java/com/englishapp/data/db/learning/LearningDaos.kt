@@ -29,6 +29,9 @@ interface LearningStateDao {
 
     @Query("SELECT sense_id FROM learning_state WHERE review_type = :reviewType")
     suspend fun senseIdsForType(reviewType: String): List<Long>
+
+    @Query("SELECT COUNT(*) FROM learning_state WHERE due_at <= :now AND review_type = :reviewType")
+    suspend fun dueCountForType(now: Long, reviewType: String): Int
 }
 
 @Dao

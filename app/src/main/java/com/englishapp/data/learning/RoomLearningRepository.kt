@@ -33,6 +33,9 @@ class RoomLearningRepository(
 
     override suspend fun dueCount(now: Long): Int = states.dueCount(now)
 
+    override suspend fun dueCount(now: Long, reviewType: ReviewType): Int =
+        states.dueCountForType(now, reviewType.wire)
+
     override suspend fun trackedCount(): Int = states.trackedCount()
 
     override suspend fun dueSenseIds(now: Long, reviewType: ReviewType, limit: Int): List<Long> =

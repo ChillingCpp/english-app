@@ -20,6 +20,9 @@ interface LearningRepository {
 
     suspend fun dueCount(now: Long): Int
 
+    /** Due cards for one mode; the home screen shows these next to each study button. */
+    suspend fun dueCount(now: Long, reviewType: ReviewType): Int
+
     suspend fun trackedCount(): Int
 
     /** Due sense ids for one review type, earliest deadline first, capped at [limit]. */
