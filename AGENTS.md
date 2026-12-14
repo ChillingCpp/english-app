@@ -94,3 +94,19 @@ Never hand-edit `batch_output/`, never drop or merge senses — the validator en
 
 ## Status (2026-12-14)
 Phases 1–4 done, **63 unit tests green**, `assembleDebug` green: dictionary repo, `learning.db`, review engine (`DefaultAnswerEvaluator`, `Sm2Scheduler`, `DefaultReviewService`), and the UI shell (NavHost + Home/Search/Review screens + ViewModels). Not built yet: Compose UI tests (`ui-test-junit4` is not a dependency), word detail screen, topic decks, reminders, progress charts. Vietnamese strings are literals inside composables — moving them to `strings.xml` is required before any localisation.
+
+## iOS: impossible on Windows/Linux — macOS only
+
+**There is no way to produce an iOS build on Windows or Linux. Do not attempt it.** This was investigated and fully reverted on 2026-12-14; the tree is Android-only on purpose.
+
+Hard blockers, in order of who enforces them:
+- **Apple's toolchain is macOS-only.** Linking a Kotlin/Native iOS binary, `xcrun`, `xcodebuild`, the iOS SDK, the simulator, and codesigning all exist only in Xcode. A Linux/Windows host can at best emit `.klib` files — never a `.framework`, `.app`, or `.ipa`.
+- **Kotlin/Native does not cross-compile to Apple targets from Windows/Linux.** The Gradle `iosX64` / `iosArm64` / `iosSimulatorArm64` targets are registered but unlinkable there; `:shared:linkDebugFrameworkIosArm64` cannot succeed without the Apple linker.
+- **A `.ipa` cannot be sideloaded as-is.** It needs codesigning with an Apple Developer certificate; iOS refuses unsigned apps. Even with a macOS machine you need a free/paid Apple developer account and a provisioning profile.
+
+What this means in practice:
+- Any iOS target **must** be built on macOS (a Mac, or a macOS CI runner such as GitHub Actions `macos-latest`). Budget for that or do not plan iOS.
+- iOS cannot be verified from this repo's current Windows dev box at all: no compile, no test, no run.
+- Android and iOS need genuinely different storage + UI stacks — Android's `android.database` and `androidx.compose` do not run on Kotlin/Native. A shared-code split would require migrating to `androidx.sqlite` + Room KMP and Compose Multiplatform, i.e. a full refactor, not a build-flag change.
+- **Do not re-introduce a KMP/`shared/` module, `iosApp/`, or iOS Gradle targets here without explicit user instruction.** The Android app builds and tests green as a single `:app` module; keep it that way.
+
