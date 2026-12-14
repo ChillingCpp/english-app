@@ -75,6 +75,7 @@ contexts(id, name UNIQUE, created_at)
 sense_contexts(id, sense_id, context_id, UNIQUE(sense_id, context_id))
 examples(id, sense_id→senses, sentence, blank_sentence, answer, source_id, created_at)
 accepted_answers(id, example_id→examples, answer)   -- 12,192 rows in the 2026-12-10 build; appends only
+sense_aliases(id, sense_id→senses, alias, kind, verified, created_at)  -- 1,261 WordNet synonyms / 784 senses
 sources(id, source_type, source_name, verified, created_at)
 ```
 
@@ -98,6 +99,12 @@ least one good sense. `legendary` needs a replacement meaning before the removal
 **Pre-release versioning:** no app has been shipped yet, so this and any other pre-release content
 change do **not** require a `dictionary_version` bump (user decision 2026-12-13). From the first
 shipped app onward, every content change must bump it (see §7).
+
+**Accepted answers vs sense aliases:** `accepted_answers` stores alternative forms of the *example's own
+answer* and only applies to that sentence. `sense_aliases` stores synonyms of the *sense* (WordNet,
+`kind='synonym'`, `verified=1`) and is produced by `build_sense_aliases.py`. Evaluation order:
+normalize → `example.answer` → that example's `accepted_answers` → `sense_aliases` (word-recall modes only)
+→ explicit "I was right" override. Cloze/blank answers never accept a sense synonym.
 
 Repository API (exact/prefix/case-insensitive search only — Spec §19, no fuzzy in MVP):
 

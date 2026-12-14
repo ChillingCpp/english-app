@@ -7,7 +7,7 @@ Spec authority: `Content Generation Task Specification.md` is the guide, but use
 
 ## Current state (verified 2026-12-13)
 - Pipeline complete: `py validate_batches.py` → 67 batches, 4,966 words, 24,647 batch senses, 42,818 examples, **errors=0** (590 flagged senses still have no examples in `batch_output/`).
-- `dataset/vocabulary.sqlite` rebuilt 2026-12-13 with `dictionary_version=2`: **24,057 senses** (the flagged ones are omitted), 42,818 examples, 12,192 `accepted_answers`, 37,963 `sense_contexts`, 158 contexts, 7 indexes.
+- `dataset/vocabulary.sqlite` rebuilt 2026-12-13 with `dictionary_version=2`: **24,057 senses** (the flagged ones are omitted), 42,818 examples, 12,192 `accepted_answers`, 37,963 `sense_contexts`, 158 contexts, **1,261 `sense_aliases`** (WordNet synonyms for 784 senses), 7 indexes.
 - 590 senses are flagged in `review_flags.json` (archaic/wrong/duplicate glosses). The importer **omits them from the DB** (`senses_skipped_flagged: 590`), so the shipped DB has **0 senses without examples** and **0 `needs_review` words** — all 4,966 are `ready`. `import_report.json`: `invalid_count: 0`, `file_errors: 0`.
 - Triage of the flags: `review_flags_triage.md` + `review_flags_triage.csv` (the original 592-flag snapshot; `legendary` was fixed by hand on 2026-12-13 → 590 remain). Product decision executed: flagged senses deleted from the DB, words keeping ≥1 good sense stay.
 - Status/handoff docs: `docs/PROJECT_STATUS_AND_HANDOFF.md`; cleanup ledger: `need_remove.md` (steps 1–3 executed 2026-12-10; its remaining deletions still need user confirmation).
@@ -16,7 +16,8 @@ Spec authority: `Content Generation Task Specification.md` is the guide, but use
 - Validate batches (the only release gate; exit 0 = clean):
   `py validate_batches.py` · `--batches 41-67` · `--details 5` · `--quiet` · `--no-report`
 - Rebuild the DB from `batch_output/`:
-  `$env:VOCAB_DICT_VERSION="2"; py create_vocabulary_db.py; py import_to_db.py`
+  `$env:VOCAB_DICT_VERSION="2"; py create_vocabulary_db.py; py import_to_db.py; py build_sense_aliases.py`
+- `build_sense_aliases.py` fills `sense_aliases` from WordNet (`py -m pip install wn`; `py -m wn download oewn:2023`). It must run after every rebuild because `create_vocabulary_db.py` wipes the table.
 - Any script that prints Vietnamese must set `sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')` first, or it dies on cp1252.
 
 ## Rebuilding the DB: two traps

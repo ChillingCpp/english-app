@@ -1,0 +1,91 @@
+%% vocabulary.sqlite — schema snapshot 2026-12-13
+%% Counts: 4,966 words · 24,057 senses · 42,818 examples
+%%         12,192 accepted_answers · 1,261 sense_aliases
+%%         37,963 sense_contexts · 158 contexts · dictionary_version = 2
+erDiagram
+    WORDS ||--o{ SENSES : "has"
+    SENSES ||--o{ EXAMPLES : "has"
+    EXAMPLES ||--o{ ACCEPTED_ANSWERS : "accepts"
+    SENSES ||--o{ SENSE_ALIASES : "aliases"
+    SENSES ||--o{ SENSE_CONTEXTS : "tagged"
+    CONTEXTS ||--o{ SENSE_CONTEXTS : "tags"
+    SOURCES ||--o{ SENSES : "source"
+    SOURCES ||--o{ EXAMPLES : "source"
+
+    WORDS {
+        INTEGER id PK
+        TEXT word UK "unique headword"
+        TEXT pronunciation "IPA"
+        TEXT cefr "A1..C1"
+        TEXT part_of_speech "N,V,ADJ,..."
+        TEXT word_source "Oxford 3000 / Oxford 5000"
+        TEXT status "ready | needs_review"
+        TEXT created_at
+    }
+
+    SENSES {
+        INTEGER id PK
+        INTEGER word_id FK
+        TEXT meaning_vi "Vietnamese gloss"
+        TEXT pos
+        INTEGER sense_order
+        INTEGER source_id FK
+        TEXT status "ready"
+        TEXT created_at
+    }
+    CONTEXTS {
+        INTEGER id PK
+        TEXT name UK "topic label"
+        TEXT created_at
+    }
+    SENSE_CONTEXTS {
+        INTEGER id PK
+        INTEGER sense_id FK
+        INTEGER context_id FK
+        TEXT created_at
+    }
+    EXAMPLES {
+        INTEGER id PK
+        INTEGER sense_id FK "senses.id"
+        TEXT sentence "full example sentence"
+        TEXT blank_sentence "sentence with one ____"
+        TEXT answer "expected word"
+        INTEGER source_id FK "sources.id"
+        TEXT created_at
+    }
+
+    ACCEPTED_ANSWERS {
+        INTEGER id PK
+        INTEGER example_id FK "examples.id"
+        TEXT answer "alternate accepted answer"
+    }
+
+    SENSE_ALIASES {
+        INTEGER id PK
+        INTEGER sense_id FK "senses.id"
+        TEXT alias "synonym / variant"
+        TEXT kind "synonym | derived"
+        INTEGER verified "1 = WordNet synonym"
+    }
+
+    SOURCES {
+        INTEGER id PK
+        TEXT source_type "dictionary | ai | manual"
+        TEXT source_name "Oxford 3000 | Oxford 5000 | dictionary.db | AI-generated | manual review"
+        INTEGER verified
+        TEXT created_at
+    }
+
+    DB_METADATA {
+        TEXT key PK
+        TEXT value "schema_version | dictionary_version | created_at | updated_at"
+    }
+
+    %% Indexes
+    %% idx_words_word                    (WORDS.word)
+    %% idx_senses_word_id                (SENSES.word_id)
+    %% idx_examples_sense_id             (EXAMPLES.sense_id)
+    %% idx_sense_contexts_sense_id       (SENSE_CONTEXTS.sense_id)
+    %% idx_sense_contexts_context_id     (SENSE_CONTEXTS.context_id)
+    %% idx_accepted_answers_example_id   (ACCEPTED_ANSWERS.example_id)
+    %% idx_accepted_answers_unique       (ACCEPTED_ANSWERS.example_id, answer)

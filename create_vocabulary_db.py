@@ -80,6 +80,17 @@ CREATE TABLE accepted_answers (
     FOREIGN KEY (example_id) REFERENCES examples(id) ON DELETE CASCADE
 );
 
+CREATE TABLE sense_aliases (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    sense_id INTEGER NOT NULL,
+    alias TEXT NOT NULL,
+    kind TEXT,
+    verified BOOLEAN DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE (sense_id, alias),
+    FOREIGN KEY (sense_id) REFERENCES senses(id) ON DELETE CASCADE
+);
+
 CREATE TABLE sources (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     source_type TEXT,
@@ -100,6 +111,7 @@ CREATE INDEX idx_sense_contexts_sense_id ON sense_contexts(sense_id);
 CREATE INDEX idx_sense_contexts_context_id ON sense_contexts(context_id);
 CREATE INDEX idx_accepted_answers_example_id ON accepted_answers(example_id);
 CREATE UNIQUE INDEX idx_accepted_answers_unique ON accepted_answers(example_id, answer);
+CREATE INDEX idx_sense_aliases_sense_id ON sense_aliases(sense_id);
 
 INSERT INTO sources (source_type, source_name, verified) VALUES
     ('dictionary', 'Oxford 3000', 1),
