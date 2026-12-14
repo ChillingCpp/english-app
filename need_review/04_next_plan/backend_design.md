@@ -325,6 +325,9 @@ Notes for the next phase (UI + ViewModels):
   slower → HARD, wrong → AGAIN); `flashcard` passes `selfRating` because there is nothing to grade.
 - `allowSynonyms = true` only for `VI_EN`. A cloze uses `accepted_answers`, which describe one
   sentence; `sense_aliases` describe a whole meaning and would accept the wrong word.
+- `EN_VI` is graded against `meaning_vi`, which is a comma-joined gloss (`"Thuộc, của, ở."`), so the
+  service offers each `,`/`;`/`/` segment as an `accepted` alternate while the full gloss stays
+  primary and stays the string shown on the card.
 - A session targets exactly **one** `ReviewType` (`QueueConfig.reviewType`). Mixing modes would show
   the same word twice, since progress is tracked per (sense, reviewType).
 - `DefaultAnswerEvaluator(acceptCandidateSynonyms = false)` keeps the unverified alias tier off; flip

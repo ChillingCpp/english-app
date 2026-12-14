@@ -32,7 +32,7 @@ class DefaultReviewServiceTest {
 
     private val achieve = SenseRef(1, 10, "achieve", "đạt được", "V", 0)
     private val bank = SenseRef(2, 11, "bank", "bờ sông", "N", 0)
-    private val zenith = SenseRef(3, 12, "zenith", "đỉnh cao", "N", 0)
+    private val zenith = SenseRef(3, 12, "zenith", "đỉnh cao, điểm cao nhất.", "N", 0)
 
     private val examples = mapOf(
         1L to listOf(
@@ -159,6 +159,16 @@ class DefaultReviewServiceTest {
     fun `cloze accepts the alternate answer`() {
         val item = queue(QueueConfig(ReviewType.CONTEXT_EN, 0, 1)).single()
         assertTrue(submit(item, "attain").isCorrect)
+    }
+
+    @Test
+    fun `meaning recall accepts one segment of a compound gloss`() {
+        val item = queue(QueueConfig(ReviewType.EN_VI, 0, 5)).first { it.senseId == 3L }
+
+        assertEquals("zenith", item.promptText)
+        assertEquals("đỉnh cao, điểm cao nhất.", item.answer.primary)
+        assertEquals(listOf("đỉnh cao", "điểm cao nhất"), item.answer.accepted)
+        assertTrue(submit(item, "  Điểm cao nhất ").isCorrect)
     }
 
     @Test

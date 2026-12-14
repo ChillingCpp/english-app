@@ -135,8 +135,12 @@ class DefaultReviewService(
         }
 
         val answer = when (reviewType) {
-            ReviewType.FLASHCARD, ReviewType.EN_VI ->
-                AnswerSet(primary = sense.meaningVi)
+            ReviewType.FLASHCARD -> AnswerSet(primary = sense.meaningVi)
+
+            ReviewType.EN_VI -> AnswerSet(
+                primary = sense.meaningVi,
+                accepted = meaningAlternatives(sense.meaningVi)
+            )
 
             ReviewType.VI_EN -> {
                 val aliases = dictionary.aliases(senseId)
@@ -173,7 +177,18 @@ class DefaultReviewService(
         )
     }
 
+    /**
+     * `meaning_vi` is a comma-joined gloss (`"Thuộc, của, ở."`), so requiring the whole string would
+     * make EN→VI unwinnable. Each segment is offered as an alternate answer; the full gloss stays
+     * primary and is still the string shown on the card.
+     */
+    private fun meaningAlternatives(meaningVi: String): List<String> =
+        meaningVi.split(SEGMENT_SEPARATOR)
+            .map { it.trim().trimEnd('.', ';', ',') }
+            .filter { it.isNotEmpty() && it != meaningVi }
+
     private companion object {
         const val PAGE_SIZE = 200
+        val SEGMENT_SEPARATOR = Regex("[,;/]")
     }
 }
