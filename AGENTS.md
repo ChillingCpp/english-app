@@ -59,8 +59,12 @@ Never hand-edit `batch_output/`, never drop or merge senses — the validator en
 - **Do not delete without user confirmation**: `context_tmp(1..3)`, `tmp`, `ctx_input/` — the only record of the 3 context runs and not regenerable by script; `dataset/sql_query_example.ts`, `dataset/sql_test.ts` — hand-written TS experiments, nothing references them.
 - **Gitignored scratch** (safe to delete/regenerate): `gen_input/`, `gen_parts/`, `ctx_parts/`, `__pycache__/`, `validation_report.json`, `import_report.json`, `dataset/dictionary.db`.
 
-## Backend phase (Android) — PLANNING ONLY
+## Backend phase (Android) — SKELETON BUILT 2026-12-14
 - User decision: **"Spec android offline, A + kotlin"** — backend embedded in the app (domain/repository layers), not a separate HTTP server. Stack: Kotlin + Room/SQLite, fully offline.
-- Spec: `English Learning App — Implementation Specification.md`; design: `docs/backend-design.md` (two-DB split, service contracts, SM-2 behind an interface, `db_metadata` versioning).
-- **No Android code exists. Do not start without user confirmation**, and resolve the open questions in `docs/backend-design.md` §10 first.
+- Spec: `English Learning App — Implementation Specification.md` (em-dash in name, quote paths); design: `docs/backend-design.md` (two-DB split, service contracts, SM-2 behind an interface, `db_metadata` versioning).
+- Pinned toolchain (each verified against Google Maven `aar-metadata.properties`, not memory): AGP **8.13.2**, Gradle **8.14.9**, Kotlin **2.4.21**, KSP **2.3.15**, Compose BOM **2025.11.01** (ui 1.9.5 / material3 1.4.0), Room **2.8.5**, compileSdk **36**, targetSdk **33**, minSdk **29**, JVM target 17. Do NOT bump Compose BOM to 2026.x: it forces `minCompileSdk=37` + AGP ≥ 9.1.
+- Toolchain is **project-local**, not machine-wide: `powershell -ExecutionPolicy Bypass -File tools\install-android-sdk.ps1` installs `.tooling/{jdk-21,android-sdk,gradle-8.14.9}` (all archives hash-verified, re-runnable) and writes `local.properties`. Activate a shell with `. .\tools\env.ps1`. Both `.tooling/` and `local.properties` are gitignored.
+- Build: `. .\tools\env.ps1; .\gradlew.bat assembleDebug` → `app/build/outputs/apk/debug/app-debug.apk`. Verified 2026-12-14: 33.7 MB APK containing `assets/vocabulary.sqlite` (13.98 MB).
+- `app/build.gradle.kts` copies `dataset/vocabulary.sqlite` from the repo root into a generated assets dir at build time (a `Copy` task wired into `preBuild`) — never duplicate the DB into `app/src`.
+- Status: Gradle + `MainActivity` placeholder only. No repositories, Room entities, SRS, or UI screens yet — resolve `docs/backend-design.md` §10 first.
 - Do not change the `dataset/vocabulary.sqlite` schema while the app design depends on it unless agreed in chat (`db_metadata` was approved 2026-11-25).
