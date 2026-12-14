@@ -1,5 +1,6 @@
 package com.englishapp.data.learning
 
+import androidx.room.withTransaction
 import com.englishapp.data.db.learning.LearningDatabase
 import com.englishapp.data.db.learning.LearningStateEntity
 import com.englishapp.data.db.learning.ReviewHistoryEntity
@@ -8,37 +9,43 @@ import com.englishapp.domain.model.LearningStatus
 import com.englishapp.domain.model.ReviewRecord
 import com.englishapp.domain.model.ReviewType
 import com.englishapp.domain.repository.LearningRepository
-import kotlinx.coroutines.CoroutineDispatcher
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 
+/**
+ * No dispatcher is injected here on purpose: suspend DAO calls already run on Room's query
+ * executor, and `withTransaction` binds its block to the transaction's own context. Wrapping a
+ * DAO call in `withContext(io)` would move it off that context and break transaction atomicity.
+ */
 class RoomLearningRepository(
-    private val database: LearningDatabase,
-    private val io: CoroutineDispatcher = Dispatchers.IO
+    private val database: LearningDatabase
 ) : LearningRepository {
 
     private val states = database.learningStateDao()
     private val history = database.reviewHistoryDao()
 
     override suspend fun state(senseId: Long, reviewType: ReviewType): LearningState? =
-        withContext(io) { states.get(senseId, reviewType.wire)?.toModel() }
+        states.get(senseId, reviewType.wire)?.toModel()
 
     override suspend fun save(state: LearningState) {
-        withContext(io) { states.upsert(state.toEntity()) }
+        states.upsert(state.toEntity())
     }
 
-    override suspend fun record(record: ReviewRecord): Long =
-        withContext(io) { history.append(record.toEntity()) }
+    override suspend fun record(record: ReviewRecord): Long = history.append(record.toEntity())
 
-    override suspend fun dueCount(now: Long): Int = withContext(io) { states.dueCount(now) }
+    override suspend fun dueCount(now: Long): Int = states.dueCount(now)
 
-    override suspend fun trackedCount(): Int = withContext(io) { states.trackedCount() }
+    override suspend fun trackedCount(): Int = states.trackedCount()
 
     override suspend fun dueSenseIds(now: Long, reviewType: ReviewType, limit: Int): List<Long> =
-        withContext(io) { states.dueSenseIds(now, reviewType.wire, limit) }
+        states.dueSenseIds(now, reviewType.wire, limit)
+
+    override suspend fun trackedSenseIds(reviewType: ReviewType): Set<Long> =
+        states.senseIdsForType(reviewType.wire).toSet()
 
     override suspend fun history(senseId: Long, limit: Int): List<ReviewRecord> =
-        withContext(io) { history.recentFor(senseId, limit).map { it.toModel() } }
+        history.recentFor(senseId, limit).map { it.toModel() }
+
+    override suspend fun <T> transaction(block: suspend () -> T): T =
+        database.withTransaction { block() }
 }
 
 private fun LearningStateEntity.toModel() = LearningState(

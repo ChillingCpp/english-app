@@ -54,3 +54,20 @@ data class QueueSeedCounts(
     val totalSenses: Int,
     val totalExamples: Int
 )
+
+/** Minimal sense row used when walking the dictionary to fill a session (Spec §18). */
+data class SenseRef(
+    val senseId: Long,
+    val wordId: Long,
+    val word: String,
+    val meaningVi: String,
+    val pos: String?,
+    val senseOrder: Int
+)
+
+/** One row of `sense_aliases`; [verified] is the WordNet-exact (1) vs. Lesk candidate (0) tier. */
+data class SenseAlias(
+    val alias: String,
+    val kind: String?,
+    val verified: Boolean
+)

@@ -3,6 +3,8 @@ package com.englishapp.domain.repository
 import com.englishapp.domain.model.Context
 import com.englishapp.domain.model.Example
 import com.englishapp.domain.model.QueueSeedCounts
+import com.englishapp.domain.model.SenseAlias
+import com.englishapp.domain.model.SenseRef
 import com.englishapp.domain.model.Word
 import com.englishapp.domain.model.WordSummary
 
@@ -34,4 +36,17 @@ interface DictionaryRepository {
 
     /** `db_metadata.dictionary_version`, used by the asset update check (Spec §21). */
     suspend fun dictionaryVersion(): String?
+
+    /**
+     * A page of senses ordered by headword then `sense_order`, for filling a new-item queue
+     * (Spec §18). Paged because the caller — not this repository — knows which senses are
+     * already tracked in `learning.db`; nothing is materialised beyond the page.
+     */
+    suspend fun firstSenses(limit: Int, offset: Int = 0): List<SenseRef>
+
+    /** Synonyms of one sense, strongest tier first. Empty when the sense has none. */
+    suspend fun aliases(senseId: Long): List<SenseAlias>
+
+    /** One sense by id, or null when absent — used when materialising a due card. */
+    suspend fun senseById(senseId: Long): SenseRef?
 }

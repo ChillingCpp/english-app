@@ -310,8 +310,27 @@ examples) and the same SRS loop without a network.
 | 0 | Gradle skeleton, `MainActivity` placeholder, project-local toolchain (`tools/install-android-sdk.ps1`, `tools/env.ps1`), DB asset copy wired into `preBuild` | `assembleDebug` green; APK 33.7 MB with `assets/vocabulary.sqlite` (13.98 MB) |
 | 1 | `domain/model/Dictionary.kt`, `domain/repository/DictionaryRepository.kt`, `data/db/VocabularyDatabase.kt` (asset install keyed on `versionCode`, atomic temp-then-rename), `data/dictionary/SqliteDictionaryRepository.kt` | 13 Robolectric tests green against the shipped DB (counts, version, exact/prefix/case-insensitive search, LIKE-wildcard escaping, senses+contexts, accepted-answer join) |
 | 2 | `domain/model/Learning.kt` (`ReviewType`, `LearningStatus`, `LearningState`, `ReviewRecord`), `domain/repository/LearningRepository.kt`, `data/db/learning/` (entities carrying the exact `learning_state` / `review_history` column names, two DAOs, `LearningDatabase`), `data/learning/RoomLearningRepository.kt` | 11 Robolectric tests green on a **real on-disk** DB, incl. close-and-reopen persistence, `UNIQUE(sense_id, review_type)` upsert, due ordering, append-only history |
+| 3 | `domain/model/Evaluation.kt` (`AnswerSet`, `AnswerOutcome`, `MatchSource`, `Rating`, `RatingPolicy`), `domain/model/Review.kt` (`ReviewItem`, `QueueConfig`, `ReviewSubmission`, `ReviewOutcome`), `domain/service/` (`AnswerEvaluatorService`, `SrsScheduler` + `ReviewResult`, `ReviewService`), `data/evaluation/DefaultAnswerEvaluator.kt`, `domain/srs/Sm2Scheduler.kt`, `data/review/DefaultReviewService.kt`, plus `DictionaryRepository.firstSenses/senseById/aliases` and `LearningRepository.trackedSenseIds/transaction` | 28 new tests, **52 total green** (13 dictionary, 11 Room, 8 evaluator, 8 SM-2, 12 review service) |
 
-Notes for the next phase (`AnswerEvaluatorService` + `SrsScheduler`):
+Notes for the next phase (UI + ViewModels):
+
+- `ReviewService.submit` is atomic through `LearningRepository.transaction` → `Room.withTransaction`.
+  Because of that `RoomLearningRepository` takes **no dispatcher**: suspend DAO calls already run on
+  Room's own executor, and wrapping them in `withContext(io)` moves work off the transaction context
+  and breaks atomicity.
+- ViewModels own input and therefore own `presentedAt` / `answeredAt` / `firstAttemptTimeMs` /
+  `attemptCount`; they hand those in through `ReviewSubmission`. `ReviewService` never reads a clock
+  for those — only its injected `clock` for the scheduling timestamp.
+- `Rating`: typed modes derive it from speed (`RatingPolicy.fromTiming`, 1.5 s → EASY, 5 s → GOOD,
+  slower → HARD, wrong → AGAIN); `flashcard` passes `selfRating` because there is nothing to grade.
+- `allowSynonyms = true` only for `VI_EN`. A cloze uses `accepted_answers`, which describe one
+  sentence; `sense_aliases` describe a whole meaning and would accept the wrong word.
+- A session targets exactly **one** `ReviewType` (`QueueConfig.reviewType`). Mixing modes would show
+  the same word twice, since progress is tracked per (sense, reviewType).
+- `DefaultAnswerEvaluator(acceptCandidateSynonyms = false)` keeps the unverified alias tier off; flip
+  it per instance if the ~6 % unverified candidates ever become acceptable.
+
+Notes carried from phase 2:
 
 - `LearningDatabase.get(context)` is a process-wide singleton; `openForTest(context, name)` is the
   test seam and uses a real file, never in-memory, so persistence is genuinely exercised.

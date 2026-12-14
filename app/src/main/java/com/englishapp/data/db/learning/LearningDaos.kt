@@ -26,6 +26,9 @@ interface LearningStateDao {
 
     @Query("SELECT DISTINCT sense_id FROM learning_state")
     suspend fun trackedSenseIds(): List<Long>
+
+    @Query("SELECT sense_id FROM learning_state WHERE review_type = :reviewType")
+    suspend fun senseIdsForType(reviewType: String): List<Long>
 }
 
 @Dao

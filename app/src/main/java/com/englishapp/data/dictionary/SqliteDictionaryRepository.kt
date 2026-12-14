@@ -7,6 +7,8 @@ import com.englishapp.domain.model.Context
 import com.englishapp.domain.model.Example
 import com.englishapp.domain.model.QueueSeedCounts
 import com.englishapp.domain.model.Sense
+import com.englishapp.domain.model.SenseAlias
+import com.englishapp.domain.model.SenseRef
 import com.englishapp.domain.model.Word
 import com.englishapp.domain.model.WordSummary
 import com.englishapp.domain.repository.DictionaryRepository
@@ -113,6 +115,38 @@ class SqliteDictionaryRepository(
     override suspend fun dictionaryVersion(): String? = withContext(io) {
         db.rawQuery("SELECT value FROM db_metadata WHERE key = 'dictionary_version' LIMIT 1", null)
             .firstOrNull { it.getString(0) }
+    }
+
+    override suspend fun firstSenses(limit: Int, offset: Int): List<SenseRef> = withContext(io) {
+        if (limit <= 0) return@withContext emptyList()
+        db.rawQuery(
+            "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order " +
+                "FROM senses s JOIN words w ON w.id = s.word_id " +
+                "ORDER BY w.word, s.sense_order, s.id LIMIT ? OFFSET ?",
+            arrayOf(limit.toString(), offset.toString())
+        ).collect {
+            SenseRef(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
+                it.getString(4), it.getInt(5))
+        }
+    }
+
+    override suspend fun aliases(senseId: Long): List<SenseAlias> = withContext(io) {
+        db.rawQuery(
+            "SELECT alias, kind, verified FROM sense_aliases WHERE sense_id = ? " +
+                "ORDER BY verified DESC, alias",
+            arrayOf(senseId.toString())
+        ).collect { SenseAlias(it.getString(0), it.getString(1), it.getInt(2) == 1) }
+    }
+
+    override suspend fun senseById(senseId: Long): SenseRef? = withContext(io) {
+        db.rawQuery(
+            "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order " +
+                "FROM senses s JOIN words w ON w.id = s.word_id WHERE s.id = ?",
+            arrayOf(senseId.toString())
+        ).firstOrNull {
+            SenseRef(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
+                it.getString(4), it.getInt(5))
+        }
     }
 
     // -------------------------------------------------------------- helpers ----

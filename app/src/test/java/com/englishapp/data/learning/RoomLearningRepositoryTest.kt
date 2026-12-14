@@ -6,7 +6,6 @@ import com.englishapp.domain.model.LearningState
 import com.englishapp.domain.model.LearningStatus
 import com.englishapp.domain.model.ReviewRecord
 import com.englishapp.domain.model.ReviewType
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -49,7 +48,7 @@ class RoomLearningRepositoryTest {
 
     private fun open() {
         database = LearningDatabase.openForTest(context, dbName)
-        repo = RoomLearningRepository(database, Dispatchers.Unconfined)
+        repo = RoomLearningRepository(database)
     }
 
     private fun stateOf(

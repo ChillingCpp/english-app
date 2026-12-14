@@ -1,0 +1,179 @@
+package com.englishapp.data.review
+
+import com.englishapp.domain.model.AnswerOutcome
+import com.englishapp.domain.model.AnswerSet
+import com.englishapp.domain.model.Example
+import com.englishapp.domain.model.QueueConfig
+import com.englishapp.domain.model.Rating
+import com.englishapp.domain.model.RatingPolicy
+import com.englishapp.domain.model.ReviewItem
+import com.englishapp.domain.model.ReviewOutcome
+import com.englishapp.domain.model.ReviewRecord
+import com.englishapp.domain.model.ReviewSubmission
+import com.englishapp.domain.model.ReviewType
+import com.englishapp.domain.model.SenseRef
+import com.englishapp.domain.repository.DictionaryRepository
+import com.englishapp.domain.repository.LearningRepository
+import com.englishapp.domain.service.AnswerEvaluatorService
+import com.englishapp.domain.service.ReviewResult
+import com.englishapp.domain.service.ReviewService
+import com.englishapp.domain.service.SrsScheduler
+
+/**
+ * Joins the two databases by plain sense ids (Spec §2) — the dictionary is read-only, the user
+ * database is the only thing written.
+ *
+ * A session targets exactly one [ReviewType], because progress is tracked per (sense, reviewType)
+ * and mixing modes in one queue would show the same word twice.
+ */
+class DefaultReviewService(
+    private val dictionary: DictionaryRepository,
+    private val learning: LearningRepository,
+    private val evaluator: AnswerEvaluatorService,
+    private val scheduler: SrsScheduler,
+    private val clock: () -> Long = System::currentTimeMillis
+) : ReviewService {
+
+    override suspend fun buildQueue(config: QueueConfig): List<ReviewItem> {
+        val now = clock()
+        val items = ArrayList<ReviewItem>(config.dueLimit + config.newLimit)
+        val queued = HashSet<Long>()
+
+        for (senseId in learning.dueSenseIds(now, config.reviewType, config.dueLimit)) {
+            if (!queued.add(senseId)) continue
+            itemFor(senseId, config.reviewType, isNew = false)?.let(items::add)
+        }
+
+        if (config.newLimit > 0) {
+            val tracked = learning.trackedSenseIds(config.reviewType)
+            var offset = 0
+            while (items.count { it.isNew } < config.newLimit) {
+                val page = dictionary.firstSenses(PAGE_SIZE, offset)
+                if (page.isEmpty()) break
+                for (ref in page) {
+                    if (items.count { it.isNew } >= config.newLimit) break
+                    if (ref.senseId in tracked || !queued.add(ref.senseId)) continue
+                    itemFor(ref.senseId, config.reviewType, isNew = true, ref = ref)
+                        ?.let(items::add)
+                }
+                offset += PAGE_SIZE
+            }
+        }
+        return items
+    }
+
+    override suspend fun submit(
+        item: ReviewItem,
+        submission: ReviewSubmission
+    ): ReviewOutcome {
+        val now = clock()
+        val retrievalMs = submission.firstAttemptTimeMs
+            ?: (submission.answeredAt - submission.presentedAt).takeIf { it >= 0 }
+
+        val isCorrect: Boolean
+        val matchedAnswer: String?
+        val rating: Rating
+
+        if (item.reviewType == ReviewType.FLASHCARD) {
+            // Self-report: there is nothing to grade, the learner names the button.
+            rating = submission.selfRating ?: Rating.GOOD
+            isCorrect = rating != Rating.AGAIN
+            matchedAnswer = null
+        } else {
+            val outcome = evaluator.evaluate(
+                expected = item.answer,
+                userAnswer = submission.userAnswer.orEmpty(),
+                allowSynonyms = item.reviewType == ReviewType.VI_EN
+            )
+            isCorrect = outcome is AnswerOutcome.Correct
+            matchedAnswer = (outcome as? AnswerOutcome.Correct)?.matchedAnswer
+            rating = submission.selfRating ?: RatingPolicy.fromTiming(isCorrect, retrievalMs)
+        }
+
+        val result = ReviewResult(isCorrect, rating, retrievalMs)
+        val normalized = submission.userAnswer?.let(evaluator::normalize)
+
+        return learning.transaction {
+            val existing = learning.state(item.senseId, item.reviewType)
+                ?: scheduler.newFor(item.senseId, item.reviewType, now)
+            val next = scheduler.nextState(existing, result, now)
+            val historyId = learning.record(
+                ReviewRecord(
+                    senseId = item.senseId,
+                    exampleId = item.exampleId,
+                    reviewType = item.reviewType,
+                    presentedAt = submission.presentedAt,
+                    answeredAt = submission.answeredAt,
+                    retrievalTimeMs = retrievalMs,
+                    firstAttemptTimeMs = submission.firstAttemptTimeMs,
+                    userAnswer = submission.userAnswer,
+                    normalizedAnswer = normalized,
+                    isCorrect = isCorrect,
+                    matchedAnswer = matchedAnswer,
+                    attemptCount = submission.attemptCount,
+                    validRetrievalCount = if (isCorrect) 1 else 0
+                )
+            )
+            learning.save(next)
+            ReviewOutcome(isCorrect, matchedAnswer, rating, next, historyId)
+        }
+    }
+
+    // -------------------------------------------------------------- helpers ----
+
+    private suspend fun itemFor(
+        senseId: Long,
+        reviewType: ReviewType,
+        isNew: Boolean,
+        ref: SenseRef? = null
+    ): ReviewItem? {
+        val sense = ref ?: dictionary.senseById(senseId) ?: return null
+        var example: Example? = null
+        if (reviewType == ReviewType.CONTEXT_EN) {
+            example = dictionary.getExamples(senseId).firstOrNull { it.blankSentence.isNotBlank() }
+                ?: return null // no cloze sentence means this card cannot exist
+        }
+
+        val answer = when (reviewType) {
+            ReviewType.FLASHCARD, ReviewType.EN_VI ->
+                AnswerSet(primary = sense.meaningVi)
+
+            ReviewType.VI_EN -> {
+                val aliases = dictionary.aliases(senseId)
+                AnswerSet(
+                    primary = sense.word,
+                    synonyms = aliases.filter { it.verified }.map { it.alias },
+                    candidateSynonyms = aliases.filterNot { it.verified }.map { it.alias }
+                )
+            }
+
+            ReviewType.CONTEXT_EN -> AnswerSet(
+                primary = example!!.answer,
+                accepted = example.acceptedAnswers
+            )
+        }
+
+        val prompt = when (reviewType) {
+            ReviewType.FLASHCARD, ReviewType.EN_VI -> sense.word
+            ReviewType.VI_EN -> sense.meaningVi
+            ReviewType.CONTEXT_EN -> example!!.blankSentence
+        }
+
+        return ReviewItem(
+            senseId = sense.senseId,
+            wordId = sense.wordId,
+            word = sense.word,
+            meaningVi = sense.meaningVi,
+            reviewType = reviewType,
+            isNew = isNew,
+            promptText = prompt,
+            answer = answer,
+            exampleId = example?.id,
+            cloze = example?.blankSentence
+        )
+    }
+
+    private companion object {
+        const val PAGE_SIZE = 200
+    }
+}

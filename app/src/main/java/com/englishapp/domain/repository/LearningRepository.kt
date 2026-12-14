@@ -25,5 +25,11 @@ interface LearningRepository {
     /** Due sense ids for one review type, earliest deadline first, capped at [limit]. */
     suspend fun dueSenseIds(now: Long, reviewType: ReviewType, limit: Int): List<Long>
 
+    /** Sense ids already having a row for [reviewType]; used to skip them when seeding new cards. */
+    suspend fun trackedSenseIds(reviewType: ReviewType): Set<Long>
+
     suspend fun history(senseId: Long, limit: Int = 50): List<ReviewRecord>
+
+    /** Runs [block] in one database transaction — grading must not half-commit (Spec §38). */
+    suspend fun <T> transaction(block: suspend () -> T): T
 }
