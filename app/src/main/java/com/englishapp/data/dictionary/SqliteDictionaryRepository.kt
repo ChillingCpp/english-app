@@ -1,0 +1,205 @@
+package com.englishapp.data.dictionary
+
+import android.database.Cursor
+import android.database.sqlite.SQLiteDatabase
+import com.englishapp.data.db.VocabularyDatabase
+import com.englishapp.domain.model.Context
+import com.englishapp.domain.model.Example
+import com.englishapp.domain.model.QueueSeedCounts
+import com.englishapp.domain.model.Sense
+import com.englishapp.domain.model.Word
+import com.englishapp.domain.model.WordSummary
+import com.englishapp.domain.repository.DictionaryRepository
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+/**
+ * SQLite-backed [DictionaryRepository] over the read-only `vocabulary.sqlite` copy.
+ *
+ * Search runs two bounded queries — exact then prefix — and merges them, so a common prefix never
+ * materialises the dictionary (Spec §4). Case-insensitivity comes from `COLLATE NOCASE`, which is
+ * ASCII-only in SQLite; headwords are ASCII, so that is sufficient.
+ */
+class SqliteDictionaryRepository(
+    private val database: VocabularyDatabase,
+    private val io: CoroutineDispatcher = Dispatchers.IO
+) : DictionaryRepository {
+
+    private val db: SQLiteDatabase get() = database.raw()
+
+    override suspend fun search(query: String, limit: Int): List<WordSummary> = withContext(io) {
+        val trimmed = query.trim()
+        if (trimmed.isEmpty()) return@withContext emptyList()
+
+        val exact = db.rawQuery(
+            "$SEARCH_SELECT WHERE w.word = ? COLLATE NOCASE $SEARCH_ORDER LIMIT ?",
+            arrayOf(trimmed, limit.toString())
+        )
+        val prefix = db.rawQuery(
+            "$SEARCH_SELECT WHERE w.word LIKE ? ESCAPE '\\' AND w.word <> ? COLLATE NOCASE " +
+                "$SEARCH_ORDER LIMIT ?",
+            arrayOf(escapeLike(trimmed) + "%", trimmed, limit.toString())
+        )
+
+        val ordered = LinkedHashMap<String, WordSummary>()
+        exact.collect(toSummary).forEach { ordered[it.word] = it }
+        prefix.collect(toSummary).forEach { ordered.putIfAbsent(it.word, it) }
+        ordered.values.take(limit)
+    }
+
+    override suspend fun getWord(word: String): Word? = withContext(io) {
+        val head = db.rawQuery(
+            "SELECT id, word, pronunciation, cefr, part_of_speech, word_source FROM words " +
+                "WHERE word = ? COLLATE NOCASE LIMIT 1",
+            arrayOf(word.trim())
+        ).firstOrNull { Head(it.getLong(0), it.getString(1), it.getString(2),
+            it.getString(3), it.getString(4), it.getString(5)) } ?: return@withContext null
+
+        val senses = db.rawQuery(
+            "SELECT id, word_id, meaning_vi, pos, sense_order FROM senses " +
+                "WHERE word_id = ? ORDER BY sense_order, id",
+            arrayOf(head.id.toString())
+        ).collect { Sense(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
+            it.getInt(4), emptyList()) }
+        if (senses.isEmpty()) return@withContext null
+
+        val contexts = contextsFor(senses.map { it.id })
+        Word(
+            id = head.id,
+            word = head.word,
+            pronunciation = head.pronunciation,
+            cefr = head.cefr,
+            partOfSpeech = head.partOfSpeech,
+            wordSource = head.wordSource,
+            senses = senses.map { it.copy(contexts = contexts[it.id].orEmpty()) }
+        )
+    }
+
+    override suspend fun getExamples(senseId: Long): List<Example> = withContext(io) {
+        val rows = db.rawQuery(
+            "SELECT id, sense_id, sentence, blank_sentence, answer FROM examples " +
+                "WHERE sense_id = ? ORDER BY id",
+            arrayOf(senseId.toString())
+        ).collect { ExampleRow(it.getLong(0), it.getLong(1), it.getString(2),
+            it.getString(3), it.getString(4)) }
+        if (rows.isEmpty()) return@withContext emptyList()
+
+        val accepted = acceptedAnswersFor(rows.map { it.id })
+        rows.map {
+            Example(it.id, it.senseId, it.sentence, it.blankSentence, it.answer,
+                accepted[it.id].orEmpty())
+        }
+    }
+
+    override suspend fun contextById(id: Long): Context? = withContext(io) {
+        db.rawQuery("SELECT id, name FROM contexts WHERE id = ?", arrayOf(id.toString()))
+            .firstOrNull { Context(it.getLong(0), it.getString(1)) }
+    }
+
+    override suspend fun allContexts(): List<Context> = withContext(io) {
+        db.rawQuery("SELECT id, name FROM contexts ORDER BY name", null)
+            .collect { Context(it.getLong(0), it.getString(1)) }
+    }
+
+    override suspend fun counts(): QueueSeedCounts = withContext(io) {
+        QueueSeedCounts(
+            totalWords = scalar("SELECT COUNT(*) FROM words"),
+            totalSenses = scalar("SELECT COUNT(*) FROM senses"),
+            totalExamples = scalar("SELECT COUNT(*) FROM examples")
+        )
+    }
+
+    override suspend fun dictionaryVersion(): String? = withContext(io) {
+        db.rawQuery("SELECT value FROM db_metadata WHERE key = 'dictionary_version' LIMIT 1", null)
+            .firstOrNull { it.getString(0) }
+    }
+
+    // -------------------------------------------------------------- helpers ----
+
+    /** One query for every sense's contexts, grouped in memory — avoids N+1. */
+    private fun contextsFor(senseIds: List<Long>): Map<Long, List<Context>> {
+        if (senseIds.isEmpty()) return emptyMap()
+        val sql = "SELECT sc.sense_id, c.id, c.name FROM sense_contexts sc " +
+            "JOIN contexts c ON c.id = sc.context_id " +
+            "WHERE sc.sense_id IN (${placeholders(senseIds)}) ORDER BY c.name"
+        val grouped = HashMap<Long, MutableList<Context>>()
+        db.rawQuery(sql, senseIds.map(Long::toString).toTypedArray()).collect {
+            grouped.getOrPut(it.getLong(0)) { mutableListOf() }
+                .add(Context(it.getLong(1), it.getString(2)))
+        }
+        return grouped
+    }
+
+    private fun acceptedAnswersFor(exampleIds: List<Long>): Map<Long, List<String>> {
+        if (exampleIds.isEmpty()) return emptyMap()
+        val sql = "SELECT example_id, answer FROM accepted_answers " +
+            "WHERE example_id IN (${placeholders(exampleIds)}) ORDER BY id"
+        val grouped = HashMap<Long, MutableList<String>>()
+        db.rawQuery(sql, exampleIds.map(Long::toString).toTypedArray()).collect {
+            grouped.getOrPut(it.getLong(0)) { mutableListOf() }.add(it.getString(1))
+        }
+        return grouped
+    }
+
+    private fun placeholders(ids: List<Long>): String = ids.joinToString(",") { "?" }
+
+    private fun scalar(sql: String): Int =
+        db.rawQuery(sql, null).firstOrNull { it.getInt(0) } ?: 0
+
+    /** `LIKE` treats `%` and `_` as wildcards; a typed query must not become a pattern. */
+    private fun escapeLike(input: String): String =
+        input.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+
+    private data class Head(
+        val id: Long,
+        val word: String,
+        val pronunciation: String?,
+        val cefr: String?,
+        val partOfSpeech: String?,
+        val wordSource: String?
+    )
+
+    private data class ExampleRow(
+        val id: Long,
+        val senseId: Long,
+        val sentence: String,
+        val blankSentence: String,
+        val answer: String
+    )
+
+    private companion object {
+        const val SEARCH_SELECT = """
+            SELECT w.id, w.word, w.pronunciation, w.cefr, w.part_of_speech,
+                   (SELECT COUNT(*) FROM senses s WHERE s.word_id = w.id),
+                   (SELECT s.meaning_vi FROM senses s WHERE s.word_id = w.id
+                    ORDER BY s.sense_order, s.id LIMIT 1)
+            FROM words w
+        """
+        const val SEARCH_ORDER = "ORDER BY w.word"
+
+        val toSummary: (Cursor) -> WordSummary = {
+            WordSummary(
+                id = it.getLong(0),
+                word = it.getString(1),
+                pronunciation = it.getString(2),
+                cefr = it.getString(3),
+                partOfSpeech = it.getString(4),
+                senseCount = it.getInt(5),
+                firstMeaningVi = it.getString(6) ?: ""
+            )
+        }
+    }
+}
+
+/** Materialises every row of the cursor and closes it. */
+private fun <T> Cursor.collect(map: (Cursor) -> T): List<T> = use { cursor ->
+    val out = ArrayList<T>(cursor.count.coerceAtLeast(0))
+    while (cursor.moveToNext()) out.add(map(cursor))
+    out
+}
+
+/** Returns the mapped first row, or null for an empty cursor; always closes. */
+private fun <T> Cursor.firstOrNull(map: (Cursor) -> T): T? = use { cursor ->
+    if (cursor.moveToFirst()) map(cursor) else null
+}

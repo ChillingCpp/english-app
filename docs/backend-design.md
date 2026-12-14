@@ -1,6 +1,6 @@
 # Backend Design — Android Offline Learning App (Option A + Kotlin)
 
-Status: **PLANNING / DOCUMENT ONLY — no Android code written yet as of 2026-10-20.**
+Status: **IN PROGRESS — Phase 1 (`DictionaryRepository`) implemented 2026-12-14; Gradle skeleton builds.**
 Decision owner: user. Decision recorded: Android offline app, backend embedded in the app
 (orientation A), tech stack **Kotlin + Room/SQLite**, per `English Learning App — Implementation
 Specification.md` (abbreviated below as **Spec**; section numbers reference that doc).
@@ -251,19 +251,23 @@ Behavior details:
 
 ## 10. Open questions for the user (before/while coding)
 
-> **Status 2026-12-13** — answers recorded in `need_review/04_next_plan/decisions_needed.md`:
-> 4-level rating (`again/hard/good/easy`); one review card per screen, with a progress bar and
-> counts/completion; Android 10 baseline (`minSdk 29`); no fixed daily new-item default is required
-> (the queue cap stays configurable). Still to confirm: exact `targetSdk` / Kotlin / Compose / Room
-> versions. Q5 is resolved: `db_metadata` + the indexes are already in the schema; pre-release
-> rebuilds keep the same `dictionary_version`, and from the first shipped app every content change
-> bumps it.
+> **Status 2026-12-14 — RESOLVED, all questions closed.** Toolchain pinned and verified against
+> the published AAR metadata (§4 of the shipped `app/build.gradle.kts`): AGP 8.13.2, Gradle 8.14.9,
+> Kotlin 2.4.21, KSP 2.3.15, Compose BOM 2025.11.01 (ui 1.9.5 / material3 1.4.0), Room 2.8.5,
+> `compileSdk 36`, `targetSdk 33`, `minSdk 29`, JVM target 17.
+> Answers from `need_review/04_next_plan/decisions_needed.md`: 4-level rating
+> (`again/hard/good/easy`); one review card per screen, with a progress bar and counts/completion;
+> Android 10 baseline (`minSdk 29`); no fixed daily new-item default (the queue cap stays
+> configurable). `db_metadata` + the indexes are already in the schema; pre-release rebuilds keep the
+> same `dictionary_version`, and from the first shipped app every content change bumps it.
+> Implementation may proceed without further confirmation.
 
-1. Daily new-item default cap (Spec §18 example suggests ~15/day) — confirm numeric default.
-2. Flashcard rating granularity: binary (recalled/not) or 4-level (again/hard/good/easy)?
-3. Any UI/UX decisions for Review screens (one-review-per-screen flow?) and Progress metrics
-   (counts only, or streak/heatmap too)?
-4. Kotlin/Compose minimum SDK & target devices; install of Room version pinning.
+1. ~~Daily new-item default cap~~ — **resolved 2026-12-13**: no fixed default; `QueueConfig` cap
+   stays configurable, UI steers toward a small daily queue.
+2. ~~Flashcard rating granularity~~ — **resolved 2026-12-13**: 4-level `again/hard/good/easy`.
+3. ~~Review screen UX / progress metrics~~ — **resolved 2026-12-13**: one card per screen; progress
+   bar plus counts/completion (no streak/heatmap in MVP).
+4. ~~Kotlin/Compose/SDK pinning~~ — **resolved 2026-12-14**: see the status block above.
 5. ~~Confirm pipeline follow-up timing for `db_metadata` + the 3 indexes (§4) — never silently mixed.~~
    **Resolved 2026-12-13:** `db_metadata` + the indexes are already in place. No `dictionary_version`
    bump while pre-release; from the first shipped app onward every content change bumps it. Never
@@ -298,3 +302,17 @@ Deliberately out of scope (Parroto-only, needs online/AI/microphone):
 
 Our differentiator: fully offline, dictionary-grade content (4,966 words / 24,057 senses / 42,818
 examples) and the same SRS loop without a network.
+
+## 12. Implementation log
+
+| Phase | What exists | Verified |
+|---|---|---|
+| 0 | Gradle skeleton, `MainActivity` placeholder, project-local toolchain (`tools/install-android-sdk.ps1`, `tools/env.ps1`), DB asset copy wired into `preBuild` | `assembleDebug` green; APK 33.7 MB with `assets/vocabulary.sqlite` (13.98 MB) |
+| 1 | `domain/model/Dictionary.kt`, `domain/repository/DictionaryRepository.kt`, `data/db/VocabularyDatabase.kt` (asset install keyed on `versionCode`, atomic temp-then-rename), `data/dictionary/SqliteDictionaryRepository.kt` | 13 Robolectric tests green against the shipped DB (counts, version, exact/prefix/case-insensitive search, LIKE-wildcard escaping, senses+contexts, accepted-answer join) |
+
+Notes for the next phase (`learning.db`):
+
+- `VocabularyDatabase.get(context, versionCode)` is a process-wide singleton; `learning.db` must stay
+  a separate Room database — never add user tables to the read-only file.
+- `DictionaryRepository` is `suspend`-based and dispatches to `Dispatchers.IO` (injectable for tests).
+- Search merges an exact query with a prefix query in memory, so results stay bounded by `limit`.
