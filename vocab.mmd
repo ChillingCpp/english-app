@@ -1,6 +1,6 @@
 %% vocabulary.sqlite — schema snapshot 2026-12-13
 %% Counts: 4,966 words · 24,057 senses · 42,818 examples
-%%         12,192 accepted_answers · 1,261 sense_aliases
+%%         12,192 accepted_answers · 1,917 sense_aliases
 %%         37,963 sense_contexts · 158 contexts · dictionary_version = 2
 erDiagram
     WORDS ||--o{ SENSES : "has"
@@ -65,7 +65,7 @@ erDiagram
         INTEGER sense_id FK "senses.id"
         TEXT alias "synonym / variant"
         TEXT kind "synonym | derived"
-        INTEGER verified "1 = WordNet synonym"
+        INTEGER verified "1 = safe, 0 = audited candidate"
     }
 
     SOURCES {

@@ -75,7 +75,9 @@ contexts(id, name UNIQUE, created_at)
 sense_contexts(id, sense_id, context_id, UNIQUE(sense_id, context_id))
 examples(id, sense_id→senses, sentence, blank_sentence, answer, source_id, created_at)
 accepted_answers(id, example_id→examples, answer)   -- 12,192 rows in the 2026-12-10 build; appends only
-sense_aliases(id, sense_id→senses, alias, kind, verified, created_at)  -- 1,261 WordNet synonyms / 784 senses
+sense_aliases(id, sense_id→senses, alias, kind, verified, created_at)
+    -- 1,261 WordNet synonyms / 784 senses (verified=1)
+    -- + 656 Lesk-disambiguated candidates / 403 senses (verified=0)
 sources(id, source_type, source_name, verified, created_at)
 ```
 
@@ -101,8 +103,11 @@ change do **not** require a `dictionary_version` bump (user decision 2026-12-13)
 shipped app onward, every content change must bump it (see §7).
 
 **Accepted answers vs sense aliases:** `accepted_answers` stores alternative forms of the *example's own
-answer* and only applies to that sentence. `sense_aliases` stores synonyms of the *sense* (WordNet,
-`kind='synonym'`, `verified=1`) and is produced by `build_sense_aliases.py`. Evaluation order:
+answer* and only applies to that sentence. `sense_aliases` stores synonyms of the *sense* and is produced by
+`build_sense_aliases.py` in two tiers: `verified=1` (`kind='synonym'`, single-synset WordNet words, safe) and
+`verified=0` (`kind='synonym-disambiguated'`, Lesk-picked synset for polysemous words, audited at ~94% precision
+on a 100-row sample). The app should accept `verified=1` freely and gate `verified=0` behind a flag until
+re-audited. Evaluation order:
 normalize → `example.answer` → that example's `accepted_answers` → `sense_aliases` (word-recall modes only)
 → explicit "I was right" override. Cloze/blank answers never accept a sense synonym.
 

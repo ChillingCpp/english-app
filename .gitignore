@@ -21,3 +21,6 @@ gen_parts/
 
 # Context generation scratch (regenerate by re-running the 3 agent runs; final output is contexts_final.json)
 ctx_parts/
+
+# sense_aliases candidate audit (regenerate with build_sense_aliases.py)
+sense_aliases_audit.csv
