@@ -309,8 +309,20 @@ examples) and the same SRS loop without a network.
 |---|---|---|
 | 0 | Gradle skeleton, `MainActivity` placeholder, project-local toolchain (`tools/install-android-sdk.ps1`, `tools/env.ps1`), DB asset copy wired into `preBuild` | `assembleDebug` green; APK 33.7 MB with `assets/vocabulary.sqlite` (13.98 MB) |
 | 1 | `domain/model/Dictionary.kt`, `domain/repository/DictionaryRepository.kt`, `data/db/VocabularyDatabase.kt` (asset install keyed on `versionCode`, atomic temp-then-rename), `data/dictionary/SqliteDictionaryRepository.kt` | 13 Robolectric tests green against the shipped DB (counts, version, exact/prefix/case-insensitive search, LIKE-wildcard escaping, senses+contexts, accepted-answer join) |
+| 2 | `domain/model/Learning.kt` (`ReviewType`, `LearningStatus`, `LearningState`, `ReviewRecord`), `domain/repository/LearningRepository.kt`, `data/db/learning/` (entities carrying the exact `learning_state` / `review_history` column names, two DAOs, `LearningDatabase`), `data/learning/RoomLearningRepository.kt` | 11 Robolectric tests green on a **real on-disk** DB, incl. close-and-reopen persistence, `UNIQUE(sense_id, review_type)` upsert, due ordering, append-only history |
 
-Notes for the next phase (`learning.db`):
+Notes for the next phase (`AnswerEvaluatorService` + `SrsScheduler`):
+
+- `LearningDatabase.get(context)` is a process-wide singleton; `openForTest(context, name)` is the
+  test seam and uses a real file, never in-memory, so persistence is genuinely exercised.
+- `learning_state` rows are created lazily: `state()` returning `null` **is** the "new item" signal.
+  Never seed 24,057 rows at install.
+- `LearningState`/`ReviewRecord` are domain types; the entity stores `review_type`/`status` as the
+  lowercase wire strings (`en_vi`, `relearning`, …) via `ReviewType.fromWire`/`wire`.
+- Exported schema lives in `app/schemas/…/1.json` — commit it and bump `@Database(version=…)` with a
+  migration whenever the schema changes.
+
+Notes carried from phase 1:
 
 - `VocabularyDatabase.get(context, versionCode)` is a process-wide singleton; `learning.db` must stay
   a separate Room database — never add user tables to the read-only file.

@@ -1,0 +1,29 @@
+package com.englishapp.domain.repository
+
+import com.englishapp.domain.model.LearningState
+import com.englishapp.domain.model.ReviewRecord
+import com.englishapp.domain.model.ReviewType
+
+/**
+ * Persistence for the user-data database only. No dictionary content is read here; the two
+ * databases are joined in the service layer by plain sense ids (Spec §2).
+ */
+interface LearningRepository {
+
+    /** `null` means the pair is still "new" — rows are created lazily on first review. */
+    suspend fun state(senseId: Long, reviewType: ReviewType): LearningState?
+
+    suspend fun save(state: LearningState)
+
+    /** Append-only: never updates or deletes previous rows (Spec §17). */
+    suspend fun record(record: ReviewRecord): Long
+
+    suspend fun dueCount(now: Long): Int
+
+    suspend fun trackedCount(): Int
+
+    /** Due sense ids for one review type, earliest deadline first, capped at [limit]. */
+    suspend fun dueSenseIds(now: Long, reviewType: ReviewType, limit: Int): List<Long>
+
+    suspend fun history(senseId: Long, limit: Int = 50): List<ReviewRecord>
+}
