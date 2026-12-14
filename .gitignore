@@ -1,18 +1,15 @@
-dataset/dictionary.db
-
-# Python build artifacts
+# Python pipeline (db_building/) — database build inputs and scratch
+db_building/dataset/dictionary.db
+db_building/dataset/test_vocab.sqlite
 __pycache__/
 *.pyc
 
 # Throwaway test artifacts (delete before the final import; never commit)
 test_batch/
 test_report.json
-dataset/test_vocab.sqlite
 
-# Validator report (regenerate with `py validate_batches.py`)
+# Reports (regenerate with `py validate_batches.py` / `py import_to_db.py`)
 validation_report.json
-
-# Importer report (regenerate with `py import_to_db.py`)
 import_report.json
 
 # Generation scratch (regenerate with make_gen_chunks.py; final output is batch_output/)
@@ -26,14 +23,17 @@ ctx_parts/
 sense_aliases_audit.csv
 
 # ---------------------------------------------------------------- Android ----
-# Project-local toolchain installed by tools/install-android-sdk.ps1
-.tooling/
-local.properties
+# Project-local toolchain installed by app_dev/tools/install-android-sdk.ps1
+app_dev/.tooling/
+app_dev/local.properties
 
 # Gradle
+app_dev/.gradle/
 .gradle/
 build/
+app_dev/build/
 !gradle/wrapper/gradle-wrapper.jar
+app_dev/gradle/wrapper/gradle-wrapper.jar
 captures/
 .kotlin/
 
@@ -43,10 +43,9 @@ captures/
 .DS_Store
 
 # Android build outputs
-app/build/
-app/release/
+app_dev/app/build/
+app_dev/app/release/
 *.apk
 *.aab
 *.jks
 *.keystore
-
