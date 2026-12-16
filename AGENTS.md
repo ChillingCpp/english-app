@@ -31,8 +31,9 @@ Spec authority: `Content Generation Task Specification.md` is the guide, but use
 - Validate batches (the only release gate; exit 0 = clean):
   `py validate_batches.py` · `--batches 41-67` · `--details 5` · `--quiet` · `--no-report`
 - Rebuild the DB from `batch_output/`:
-  `$env:VOCAB_DICT_VERSION="2"; py create_vocabulary_db.py; py import_to_db.py; py build_sense_aliases.py`
+  `$env:VOCAB_DICT_VERSION="2"; py create_vocabulary_db.py; py import_to_db.py; py build_sense_aliases.py; py build_entry_ref.py`
 - `build_sense_aliases.py` fills `sense_aliases` from WordNet (`py -m pip install wn`; `py -m wn download oewn:2023`). It must run after every rebuild because `create_vocabulary_db.py` wipes the table.
+- `build_entry_ref.py` fills `entry_ref`: exactly one canonical sense per Oxford entry (5,001 lines of `words.txt`), joining POS/CEFR from `need_review/01_word_extraction/pdf_entries_5000.csv`. It must also run after every rebuild (same reason). Hand decisions live in `entry_ref_curation.json` (keyed by 1-based `words.txt` line); `--dry-run` reports, and every run rewrites the audit sheet `entry_ref_review.csv`. Current: 4,973 `ready` + 28 `flagged` (grammar-note-only glosses such as "Quá khứ phân… của lose", or homographs whose meaning `dictionary.db` lacks — e.g. `rock (music)`, `mine (belongs to me)`).
 - Any script that prints Vietnamese must set `sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')` first, or it dies on cp1252.
 
 ## Rebuilding the DB: two traps

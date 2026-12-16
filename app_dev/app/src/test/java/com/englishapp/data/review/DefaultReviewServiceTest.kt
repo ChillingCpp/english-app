@@ -2,6 +2,8 @@ package com.englishapp.data.review
 
 import com.englishapp.data.evaluation.DefaultAnswerEvaluator
 import com.englishapp.domain.model.Context
+import com.englishapp.domain.model.ContextCount
+import com.englishapp.domain.model.SenseRelation
 import com.englishapp.domain.model.Example
 import com.englishapp.domain.model.LearningState
 import com.englishapp.domain.model.LearningStatus
@@ -230,6 +232,18 @@ class DefaultReviewServiceTest {
         override suspend fun aliases(senseId: Long) = aliasRows[senseId].orEmpty()
 
         override suspend fun senseById(senseId: Long) = senses.firstOrNull { it.senseId == senseId }
+
+        override suspend fun relations(senseId: Long): List<SenseRelation> = emptyList()
+
+        override suspend fun contextsWithCounts(): List<ContextCount> = emptyList()
+
+        override suspend fun sensesByContextAndLevel(
+            contextId: Long,
+            cefr: String
+        ): List<SenseRef> = emptyList()
+
+        override suspend fun levelCountsForContext(contextId: Long): Map<String, Int> =
+            emptyMap()
 
         private fun sorted() = senses.sortedWith(
             compareBy({ it.word }, { it.senseOrder }, { it.senseId })

@@ -1,6 +1,8 @@
 package com.englishapp.presentation.search
 
 import com.englishapp.domain.model.Context
+import com.englishapp.domain.model.ContextCount
+import com.englishapp.domain.model.SenseRelation
 import com.englishapp.domain.model.Example
 import com.englishapp.domain.model.QueueSeedCounts
 import com.englishapp.domain.model.SenseAlias
@@ -102,5 +104,17 @@ class SearchViewModelTest {
         override suspend fun firstSenses(limit: Int, offset: Int): List<SenseRef> = emptyList()
         override suspend fun aliases(senseId: Long): List<SenseAlias> = emptyList()
         override suspend fun senseById(senseId: Long): SenseRef? = null
+
+        override suspend fun relations(senseId: Long): List<SenseRelation> = emptyList()
+
+        override suspend fun contextsWithCounts(): List<ContextCount> = emptyList()
+
+        override suspend fun sensesByContextAndLevel(
+            contextId: Long,
+            cefr: String
+        ): List<SenseRef> = emptyList()
+
+        override suspend fun levelCountsForContext(contextId: Long): Map<String, Int> =
+            emptyMap()
     }
 }

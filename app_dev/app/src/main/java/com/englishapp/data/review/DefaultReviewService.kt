@@ -121,11 +121,11 @@ class DefaultReviewService(
 
     // -------------------------------------------------------------- helpers ----
 
-    private suspend fun itemFor(
+    override suspend fun itemFor(
         senseId: Long,
         reviewType: ReviewType,
         isNew: Boolean,
-        ref: SenseRef? = null
+        ref: SenseRef?
     ): ReviewItem? {
         val sense = ref ?: dictionary.senseById(senseId) ?: return null
         var example: Example? = null

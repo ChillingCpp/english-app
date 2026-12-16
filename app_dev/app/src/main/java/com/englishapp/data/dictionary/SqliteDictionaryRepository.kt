@@ -4,11 +4,13 @@ import android.database.Cursor
 import android.database.sqlite.SQLiteDatabase
 import com.englishapp.data.db.VocabularyDatabase
 import com.englishapp.domain.model.Context
+import com.englishapp.domain.model.ContextCount
 import com.englishapp.domain.model.Example
 import com.englishapp.domain.model.QueueSeedCounts
 import com.englishapp.domain.model.Sense
 import com.englishapp.domain.model.SenseAlias
 import com.englishapp.domain.model.SenseRef
+import com.englishapp.domain.model.SenseRelation
 import com.englishapp.domain.model.Word
 import com.englishapp.domain.model.WordSummary
 import com.englishapp.domain.repository.DictionaryRepository
@@ -19,9 +21,10 @@ import kotlinx.coroutines.withContext
 /**
  * SQLite-backed [DictionaryRepository] over the read-only `vocabulary.sqlite` copy.
  *
- * Search runs two bounded queries — exact then prefix — and merges them, so a common prefix never
- * materialises the dictionary (Spec §4). Case-insensitivity comes from `COLLATE NOCASE`, which is
- * ASCII-only in SQLite; headwords are ASCII, so that is sufficient.
+ * Search runs two bounded queries — exact then prefix — and merges them, so a
+ * common prefix never materialises the dictionary (Spec §4). Case-insensitivity
+ * comes from `COLLATE NOCASE`, which is ASCII-only in SQLite; headwords are ASCII,
+ * so that is sufficient.
  */
 class SqliteDictionaryRepository(
     private val database: VocabularyDatabase,
@@ -55,15 +58,23 @@ class SqliteDictionaryRepository(
             "SELECT id, word, pronunciation, cefr, part_of_speech, word_source FROM words " +
                 "WHERE word = ? COLLATE NOCASE LIMIT 1",
             arrayOf(word.trim())
-        ).firstOrNull { Head(it.getLong(0), it.getString(1), it.getString(2),
-            it.getString(3), it.getString(4), it.getString(5)) } ?: return@withContext null
+        ).firstOrNull {
+            Head(
+                it.getLong(0), it.getString(1), it.getString(2),
+                it.getString(3), it.getString(4), it.getString(5)
+            )
+        } ?: return@withContext null
 
         val senses = db.rawQuery(
-            "SELECT id, word_id, meaning_vi, pos, sense_order FROM senses " +
+            "SELECT id, word_id, meaning_vi, pos, sense_order, cefr FROM senses " +
                 "WHERE word_id = ? ORDER BY sense_order, id",
             arrayOf(head.id.toString())
-        ).collect { Sense(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
-            it.getInt(4), emptyList()) }
+        ).collect {
+            Sense(
+                it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
+                it.getInt(4), it.getString(5), emptyList()
+            )
+        }
         if (senses.isEmpty()) return@withContext null
 
         val contexts = contextsFor(senses.map { it.id })
@@ -83,14 +94,14 @@ class SqliteDictionaryRepository(
             "SELECT id, sense_id, sentence, blank_sentence, answer FROM examples " +
                 "WHERE sense_id = ? ORDER BY id",
             arrayOf(senseId.toString())
-        ).collect { ExampleRow(it.getLong(0), it.getLong(1), it.getString(2),
-            it.getString(3), it.getString(4)) }
+        ).collect {
+            ExampleRow(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3), it.getString(4))
+        }
         if (rows.isEmpty()) return@withContext emptyList()
 
         val accepted = acceptedAnswersFor(rows.map { it.id })
         rows.map {
-            Example(it.id, it.senseId, it.sentence, it.blankSentence, it.answer,
-                accepted[it.id].orEmpty())
+            Example(it.id, it.senseId, it.sentence, it.blankSentence, it.answer, accepted[it.id].orEmpty())
         }
     }
 
@@ -102,6 +113,15 @@ class SqliteDictionaryRepository(
     override suspend fun allContexts(): List<Context> = withContext(io) {
         db.rawQuery("SELECT id, name FROM contexts ORDER BY name", null)
             .collect { Context(it.getLong(0), it.getString(1)) }
+    }
+
+    override suspend fun contextsWithCounts(): List<ContextCount> = withContext(io) {
+        db.rawQuery(
+            "SELECT c.id, c.name, COUNT(sc.sense_id) FROM contexts c " +
+                "JOIN sense_contexts sc ON sc.context_id = c.id " +
+                "GROUP BY c.id, c.name ORDER BY COUNT(sc.sense_id) DESC, c.name",
+            null
+        ).collect { ContextCount(it.getLong(0), it.getString(1), it.getInt(2)) }
     }
 
     override suspend fun counts(): QueueSeedCounts = withContext(io) {
@@ -120,13 +140,15 @@ class SqliteDictionaryRepository(
     override suspend fun firstSenses(limit: Int, offset: Int): List<SenseRef> = withContext(io) {
         if (limit <= 0) return@withContext emptyList()
         db.rawQuery(
-            "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order " +
+            "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order, s.cefr " +
                 "FROM senses s JOIN words w ON w.id = s.word_id " +
                 "ORDER BY w.word, s.sense_order, s.id LIMIT ? OFFSET ?",
             arrayOf(limit.toString(), offset.toString())
         ).collect {
-            SenseRef(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
-                it.getString(4), it.getInt(5))
+            SenseRef(
+                it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
+                it.getString(4), it.getInt(5), it.getString(6)
+            )
         }
     }
 
@@ -140,18 +162,55 @@ class SqliteDictionaryRepository(
 
     override suspend fun senseById(senseId: Long): SenseRef? = withContext(io) {
         db.rawQuery(
-            "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order " +
+            "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order, s.cefr " +
                 "FROM senses s JOIN words w ON w.id = s.word_id WHERE s.id = ?",
             arrayOf(senseId.toString())
         ).firstOrNull {
-            SenseRef(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
-                it.getString(4), it.getInt(5))
+            SenseRef(
+                it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
+                it.getString(4), it.getInt(5), it.getString(6)
+            )
         }
     }
 
-    // -------------------------------------------------------------- helpers ----
+    override suspend fun relations(senseId: Long): List<SenseRelation> = withContext(io) {
+        db.rawQuery(
+            "SELECT related_word, relation_type FROM sense_relations WHERE sense_id = ? " +
+                "ORDER BY relation_type, related_word",
+            arrayOf(senseId.toString())
+        ).collect { SenseRelation(it.getString(0), it.getString(1)) }
+    }
 
-    /** One query for every sense's contexts, grouped in memory — avoids N+1. */
+    override suspend fun sensesByContextAndLevel(contextId: Long, cefr: String): List<SenseRef> =
+        withContext(io) {
+            db.rawQuery(
+                "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order, s.cefr " +
+                    "FROM senses s " +
+                    "JOIN words w ON w.id = s.word_id " +
+                    "JOIN sense_contexts sc ON sc.sense_id = s.id " +
+                    "WHERE sc.context_id = ? AND s.cefr = ? " +
+                    "ORDER BY w.word, s.sense_order, s.id",
+                arrayOf(contextId.toString(), cefr)
+            ).collect {
+                SenseRef(
+                    it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
+                    it.getString(4), it.getInt(5), it.getString(6)
+                )
+            }
+        }
+
+    override suspend fun levelCountsForContext(contextId: Long): Map<String, Int> = withContext(io) {
+        db.rawQuery(
+            "SELECT s.cefr, COUNT(*) FROM senses s " +
+                "JOIN sense_contexts sc ON sc.sense_id = s.id " +
+                "WHERE sc.context_id = ? AND s.cefr IS NOT NULL GROUP BY s.cefr",
+            arrayOf(contextId.toString())
+        ).collect { it.getString(0) to it.getInt(1) }.toMap()
+    }
+
+    // --------------------------------------------------------------- helpers ----
+
+    /** One query for every sense's contexts, grouped in memory to avoid N+1. */
     private fun contextsFor(senseIds: List<Long>): Map<Long, List<Context>> {
         if (senseIds.isEmpty()) return emptyMap()
         val sql = "SELECT sc.sense_id, c.id, c.name FROM sense_contexts sc " +
@@ -159,8 +218,7 @@ class SqliteDictionaryRepository(
             "WHERE sc.sense_id IN (${placeholders(senseIds)}) ORDER BY c.name"
         val grouped = HashMap<Long, MutableList<Context>>()
         db.rawQuery(sql, senseIds.map(Long::toString).toTypedArray()).collect {
-            grouped.getOrPut(it.getLong(0)) { mutableListOf() }
-                .add(Context(it.getLong(1), it.getString(2)))
+            grouped.getOrPut(it.getLong(0)) { mutableListOf() }.add(Context(it.getLong(1), it.getString(2)))
         }
         return grouped
     }
@@ -178,8 +236,7 @@ class SqliteDictionaryRepository(
 
     private fun placeholders(ids: List<Long>): String = ids.joinToString(",") { "?" }
 
-    private fun scalar(sql: String): Int =
-        db.rawQuery(sql, null).firstOrNull { it.getInt(0) } ?: 0
+    private fun scalar(sql: String): Int = db.rawQuery(sql, null).firstOrNull { it.getInt(0) } ?: 0
 
     /** `LIKE` treats `%` and `_` as wildcards; a typed query must not become a pattern. */
     private fun escapeLike(input: String): String =
@@ -214,26 +271,24 @@ class SqliteDictionaryRepository(
 
         val toSummary: (Cursor) -> WordSummary = {
             WordSummary(
-                id = it.getLong(0),
-                word = it.getString(1),
-                pronunciation = it.getString(2),
-                cefr = it.getString(3),
-                partOfSpeech = it.getString(4),
-                senseCount = it.getInt(5),
-                firstMeaningVi = it.getString(6) ?: ""
+                it.getLong(0),
+                it.getString(1),
+                it.getString(2),
+                it.getString(3),
+                it.getString(4),
+                it.getInt(5),
+                it.getString(6).orEmpty()
             )
         }
     }
 }
 
-/** Materialises every row of the cursor and closes it. */
-private fun <T> Cursor.collect(map: (Cursor) -> T): List<T> = use { cursor ->
-    val out = ArrayList<T>(cursor.count.coerceAtLeast(0))
-    while (cursor.moveToNext()) out.add(map(cursor))
+private inline fun <T> Cursor.collect(mapper: (Cursor) -> T): List<T> = use { cursor ->
+    val out = ArrayList<T>(cursor.count)
+    while (cursor.moveToNext()) out.add(mapper(cursor))
     out
 }
 
-/** Returns the mapped first row, or null for an empty cursor; always closes. */
-private fun <T> Cursor.firstOrNull(map: (Cursor) -> T): T? = use { cursor ->
-    if (cursor.moveToFirst()) map(cursor) else null
+private inline fun <T> Cursor.firstOrNull(mapper: (Cursor) -> T): T? = use { cursor ->
+    if (cursor.moveToNext()) mapper(cursor) else null
 }

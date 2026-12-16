@@ -24,7 +24,8 @@ data class SearchUiState(
 )
 
 /**
- * Debounced by hand (`delay` + job cancel) because `Flow.debounce` still needs an opt-in annotation.
+ * Debounced by hand (`delay` + job cancel) because `Flow.debounce` needs an
+ * opt-in annotation.
  */
 class SearchViewModel(
     private val dictionary: DictionaryRepository,
@@ -40,24 +41,34 @@ class SearchViewModel(
     fun onQueryChange(query: String) {
         _state.update { it.copy(query = query) }
         searchJob?.cancel()
-
         if (query.isBlank()) {
             _state.update { it.copy(results = emptyList(), loading = false, searched = false) }
             return
         }
-
         searchJob = viewModelScope.launch {
             delay(DEBOUNCE_MS)
-            _state.update { it.copy(loading = true) }
-            val results = try {
-                withContext(io) { dictionary.search(query.trim(), limit) }
-            } catch (e: CancellationException) {
-                throw e
-            } catch (e: Exception) {
-                emptyList()
-            }
-            _state.update { it.copy(results = results, loading = false, searched = true) }
+            runSearch(query)
         }
+    }
+
+    /** Runs the current query immediately, for the keyboard Search action. */
+    fun search() {
+        val query = _state.value.query
+        if (query.isBlank()) return
+        searchJob?.cancel()
+        searchJob = viewModelScope.launch { runSearch(query) }
+    }
+
+    private suspend fun runSearch(query: String) {
+        _state.update { it.copy(loading = true) }
+        val results = try {
+            withContext(io) { dictionary.search(query.trim(), limit) }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            emptyList()
+        }
+        _state.update { it.copy(results = results, loading = false, searched = true) }
     }
 
     private companion object {

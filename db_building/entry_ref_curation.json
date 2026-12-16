@@ -1,0 +1,451 @@
+{
+ "about": "Hand decisions for build_entry_ref.py, keyed by 1-based line number in dictionary/words.txt. Every entry not listed here is picked automatically (POS match, grammar notes last, then sense_order).",
+ "overrides": [
+  {
+   "line": 153,
+   "entry": "arm",
+   "pdf": "arm n. A1",
+   "sense_order": 1
+  },
+  {
+   "line": 225,
+   "entry": "bank (money)",
+   "pdf": "bank (money) n. A1",
+   "sense_order": 7
+  },
+  {
+   "line": 226,
+   "entry": "bank (river)",
+   "pdf": "bank (river) n. B1",
+   "sense_order": 2
+  },
+  {
+   "line": 243,
+   "entry": "bear (deal with)",
+   "pdf": "bear (deal with) v. B2",
+   "sense_order": 2
+  },
+  {
+   "line": 244,
+   "entry": "bear (animal)",
+   "pdf": "bear (animal) n. A2",
+   "sense_order": 10
+  },
+  {
+   "line": 297,
+   "entry": "blow",
+   "pdf": "blow v. A2",
+   "sense_order": 9
+  },
+  {
+   "line": 1050,
+   "entry": "fine",
+   "pdf": "fine adj. A1",
+   "sense_order": 3
+  },
+  {
+   "line": 1054,
+   "entry": "firm",
+   "pdf": "firm n. B2",
+   "sense_order": 1
+  },
+  {
+   "line": 1058,
+   "entry": "fit",
+   "pdf": "fit v., adj. A2",
+   "sense_order": 9
+  },
+  {
+   "line": 1427,
+   "entry": "IT",
+   "pdf": "IT n. B1",
+   "sense_order": 8
+  },
+  {
+   "line": 1428,
+   "entry": "it",
+   "pdf": "it pron. A1",
+   "sense_order": 1
+  },
+  {
+   "line": 1452,
+   "entry": "just",
+   "pdf": "just adv. A1",
+   "sense_order": 7
+  },
+  {
+   "line": 1463,
+   "entry": "kind (type)",
+   "pdf": "kind (type) n. A1",
+   "sense_order": 2
+  },
+  {
+   "line": 1464,
+   "entry": "kind (caring)",
+   "pdf": "kind (caring) adj. B1",
+   "sense_order": 8
+  },
+  {
+   "line": 1487,
+   "entry": "last1 (final)",
+   "pdf": "last1 (final) det. A1, adv., n. A2",
+   "sense_order": 7
+  },
+  {
+   "line": 1488,
+   "entry": "last1 (taking time)",
+   "pdf": "last1 (taking time) v. A2",
+   "sense_order": 14
+  },
+  {
+   "line": 1532,
+   "entry": "light (from the sun/a lamp)",
+   "pdf": "light (from the sun/a lamp) n., adj. A1, v. A2",
+   "sense_order": 1
+  },
+  {
+   "line": 1533,
+   "entry": "light (not heavy)",
+   "pdf": "light (not heavy) adj. A2",
+   "sense_order": 24
+  },
+  {
+   "line": 1534,
+   "entry": "like (similar)",
+   "pdf": "like (similar) prep. A1",
+   "sense_order": 1
+  },
+  {
+   "line": 1535,
+   "entry": "like (find sb/sth pleasant)",
+   "pdf": "like (find sb/sth pleasant) v. A1, n. B1",
+   "sense_order": 3
+  },
+  {
+   "line": 1601,
+   "entry": "March",
+   "pdf": "March n. A1",
+   "sense_order": 1
+  },
+  {
+   "line": 1618,
+   "entry": "May",
+   "pdf": "May n. A1",
+   "sense_order": 6
+  },
+  {
+   "line": 1619,
+   "entry": "may",
+   "pdf": "may modal v. A2",
+   "sense_order": 1
+  },
+  {
+   "line": 1658,
+   "entry": "mine (hole in the ground)",
+   "pdf": "mine (hole in the ground) n. B1",
+   "sense_order": 1
+  },
+  {
+   "line": 1739,
+   "entry": "net",
+   "pdf": "net n. B1",
+   "sense_order": 1
+  },
+  {
+   "line": 1771,
+   "entry": "novel",
+   "pdf": "novel n. A2",
+   "sense_order": 2
+  },
+  {
+   "line": 1986,
+   "entry": "pop",
+   "pdf": "pop n., adj. A2",
+   "sense_order": 1
+  },
+  {
+   "line": 2041,
+   "entry": "principal",
+   "pdf": "principal n. B1, adj. B2",
+   "sense_order": 4
+  },
+  {
+   "line": 2115,
+   "entry": "race (competition)",
+   "pdf": "race (competition) n., v. A2",
+   "sense_order": 8
+  },
+  {
+   "line": 2116,
+   "entry": "race (of people)",
+   "pdf": "race (of people) n. B1",
+   "sense_order": 2
+  },
+  {
+   "line": 2227,
+   "entry": "rest (remaining part)",
+   "pdf": "rest (remaining part) n. A2",
+   "sense_order": 17
+  },
+  {
+   "line": 2228,
+   "entry": "rest (sleep/relax)",
+   "pdf": "rest (sleep/relax) n., v. A2",
+   "sense_order": 1
+  },
+  {
+   "line": 2253,
+   "entry": "rock (stone)",
+   "pdf": "rock (stone) n. A2",
+   "sense_order": 1
+  },
+  {
+   "line": 2299,
+   "entry": "say",
+   "pdf": "say v. A1",
+   "sense_order": 3
+  },
+  {
+   "line": 2319,
+   "entry": "second1 (next after the first)",
+   "pdf": "second1 (next after the first) det./ number A1, adv. A2",
+   "sense_order": 1
+  },
+  {
+   "line": 2320,
+   "entry": "second1 (unit of time)",
+   "pdf": "second1 (unit of time) n. A1",
+   "sense_order": 4
+  },
+  {
+   "line": 2354,
+   "entry": "set (put)",
+   "pdf": "set (put) v. B1",
+   "sense_order": 16
+  },
+  {
+   "line": 2355,
+   "entry": "set (group)",
+   "pdf": "set (group) n. B1",
+   "sense_order": 1
+  },
+  {
+   "line": 2388,
+   "entry": "shoot",
+   "pdf": "shoot v. B1",
+   "sense_order": 11
+  },
+  {
+   "line": 2488,
+   "entry": "sound",
+   "pdf": "sound n., v. A1",
+   "sense_order": 1
+  },
+  {
+   "line": 2503,
+   "entry": "spell",
+   "pdf": "spell v. A1",
+   "sense_order": 4
+  },
+  {
+   "line": 2543,
+   "entry": "stick (push into/attach)",
+   "pdf": "stick (push into/attach) v. B1",
+   "sense_order": 11
+  },
+  {
+   "line": 2544,
+   "entry": "stick (piece of wood)",
+   "pdf": "stick (piece of wood) n. B1",
+   "sense_order": 1
+  },
+  {
+   "line": 2734,
+   "entry": "top",
+   "pdf": "top n., adj. A2",
+   "sense_order": 1
+  },
+  {
+   "line": 2736,
+   "entry": "total",
+   "pdf": "total adj., n. B1",
+   "sense_order": 1
+  },
+  {
+   "line": 2917,
+   "entry": "well",
+   "pdf": "well adv., adj., exclam. A1",
+   "sense_order": 2
+  },
+  {
+   "line": 3113,
+   "entry": "arm",
+   "pdf": "arm v. C1",
+   "sense_order": 6
+  },
+  {
+   "line": 3202,
+   "entry": "blow",
+   "pdf": "blow n. B2",
+   "sense_order": 1
+  },
+  {
+   "line": 3433,
+   "entry": "counter (long flat surface)",
+   "pdf": "counter (long flat surface) n. B2",
+   "sense_order": 1
+  },
+  {
+   "line": 3434,
+   "entry": "counter (argue against)",
+   "pdf": "counter (argue against) v. C1",
+   "sense_order": 13
+  },
+  {
+   "line": 3747,
+   "entry": "fine",
+   "pdf": "fine n., v. C1",
+   "sense_order": 21
+  },
+  {
+   "line": 3751,
+   "entry": "firm",
+   "pdf": "firm adj. B2",
+   "sense_order": 2
+  },
+  {
+   "line": 3754,
+   "entry": "fit",
+   "pdf": "fit n. C1",
+   "sense_order": 8
+  },
+  {
+   "line": 3835,
+   "entry": "grave (for dead person)",
+   "pdf": "grave (for dead person) n. C1",
+   "sense_order": 1
+  },
+  {
+   "line": 3836,
+   "entry": "grave (serious)",
+   "pdf": "grave (serious) adj. C1",
+   "sense_order": 9
+  },
+  {
+   "line": 4030,
+   "entry": "just",
+   "pdf": "just adj. C1",
+   "sense_order": 1
+  },
+  {
+   "line": 4118,
+   "entry": "march",
+   "pdf": "march n., v. C1",
+   "sense_order": 8
+  },
+  {
+   "line": 4213,
+   "entry": "net",
+   "pdf": "net adj. C1",
+   "sense_order": 12
+  },
+  {
+   "line": 4234,
+   "entry": "novel",
+   "pdf": "novel adj. C1",
+   "sense_order": 1
+  },
+  {
+   "line": 4347,
+   "entry": "pop",
+   "pdf": "pop v. C1",
+   "sense_order": 10
+  },
+  {
+   "line": 4389,
+   "entry": "principal",
+   "pdf": "principal adj. B2, n. C1",
+   "sense_order": 1
+  },
+  {
+   "line": 4586,
+   "entry": "say",
+   "pdf": "say n. C1",
+   "sense_order": 2
+  },
+  {
+   "line": 4626,
+   "entry": "shoot",
+   "pdf": "shoot n. C1",
+   "sense_order": 1
+  },
+  {
+   "line": 4668,
+   "entry": "sound",
+   "pdf": "sound adj. C1",
+   "sense_order": 7
+  },
+  {
+   "line": 4685,
+   "entry": "spell",
+   "pdf": "spell n. C1",
+   "sense_order": 1
+  },
+  {
+   "line": 4728,
+   "entry": "strip (long narrow piece)",
+   "pdf": "strip (long narrow piece) n. C1",
+   "sense_order": 1
+  },
+  {
+   "line": 4729,
+   "entry": "strip (remove clothes/a layer)",
+   "pdf": "strip (remove clothes/a layer) v. C1",
+   "sense_order": 7
+  },
+  {
+   "line": 4857,
+   "entry": "total",
+   "pdf": "total v. C1",
+   "sense_order": 4
+  },
+  {
+   "line": 4972,
+   "entry": "well",
+   "pdf": "well n. C1",
+   "sense_order": 18
+  }
+ ],
+ "no_canonical_sense": [
+  {
+   "line": 812,
+   "entry": "driving",
+   "pdf": "driving n. A2",
+   "reason": "DB has only 'Dạng phân hiện tại danh động (gerund) của drive.' - grammar note, no noun meaning"
+  },
+  {
+   "line": 1657,
+   "entry": "mine (belongs to me)",
+   "pdf": "mine (belongs to me) pron. A2",
+   "reason": "pronoun 'mine' has no gloss in dictionary.db; only the pit/mine senses exist"
+  },
+  {
+   "line": 2254,
+   "entry": "rock (music)",
+   "pdf": "rock (music) n. A2",
+   "reason": "no 'nhạc rock' gloss in dictionary.db; only stone senses exist"
+  },
+  {
+   "line": 3600,
+   "entry": "driving",
+   "pdf": "driving adj. C1",
+   "reason": "same single grammar-note sense as driving n.; no adjective meaning in DB"
+  },
+  {
+   "line": 4854,
+   "entry": "top",
+   "pdf": "top v. C1",
+   "reason": "verb 'top' has no sense in DB (word 'top' has a single noun sense)"
+  }
+ ]
+}

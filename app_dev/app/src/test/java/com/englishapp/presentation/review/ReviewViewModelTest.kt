@@ -8,6 +8,7 @@ import com.englishapp.domain.model.ReviewItem
 import com.englishapp.domain.model.ReviewOutcome
 import com.englishapp.domain.model.ReviewSubmission
 import com.englishapp.domain.model.ReviewType
+import com.englishapp.domain.model.SenseRef
 import com.englishapp.domain.service.ReviewService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -68,23 +69,31 @@ class ReviewViewModelTest {
     }
 
     @Test
-    fun `typed submit sends the answer and the measured retrieval time`() = runTest(dispatcher) {
+    fun `typed submit reveals and the learner's rating is what gets persisted`() = runTest(dispatcher) {
         val service = FakeService(listOf(item(1, ReviewType.EN_VI)))
         val vm = viewModel(service)
         vm.start(ReviewType.EN_VI)
         advanceUntilIdle()
 
-        now += 1_500
-        vm.onInputChange("  ng")
-        now += 500
-        vm.onInputChange("  nghĩa1 ")
+        now = 1_001_500
+        vm.onInputChange("ngh")
+        now = 1_002_500
+        vm.onInputChange("nghĩa1")
         vm.submit()
         advanceUntilIdle()
 
+        // Nothing is graded until a rating is picked (SuperTask #8).
+        assertTrue(service.submissions.isEmpty())
+        assertTrue(vm.state.value.revealed)
+
+        vm.rate(Rating.GOOD)
+        advanceUntilIdle()
+
         val submitted = service.submissions.single()
-        assertEquals("  nghĩa1 ", submitted.userAnswer)
-        assertEquals(1_500L, submitted.firstAttemptTimeMs)
-        assertEquals(2_000L, submitted.answeredAt - submitted.presentedAt)
+        assertEquals("nghĩa1", submitted.userAnswer)
+        assertEquals(1_000L, submitted.firstAttemptTimeMs)
+        assertEquals(2_500L, submitted.answeredAt - submitted.presentedAt)
+        assertEquals(Rating.GOOD, submitted.selfRating)
         assertTrue(vm.state.value.answered)
     }
 
@@ -96,7 +105,7 @@ class ReviewViewModelTest {
         advanceUntilIdle()
 
         vm.onInputChange("nghĩa1")
-        vm.submit()
+        vm.rate(Rating.EASY)
         advanceUntilIdle()
         vm.next()
 
@@ -128,18 +137,20 @@ class ReviewViewModelTest {
     }
 
     @Test
-    fun `double submit only records once`() = runTest(dispatcher) {
+    fun `double rate only records once`() = runTest(dispatcher) {
         val service = FakeService(listOf(item(1, ReviewType.EN_VI)))
         val vm = viewModel(service)
         vm.start(ReviewType.EN_VI)
         advanceUntilIdle()
 
         vm.onInputChange("nghĩa1")
-        vm.submit()
-        vm.submit()
+        vm.rate(Rating.GOOD)
+        advanceUntilIdle()
+        vm.rate(Rating.EASY)
         advanceUntilIdle()
 
         assertEquals(1, service.submissions.size)
+        assertEquals(Rating.GOOD, service.submissions.single().selfRating)
     }
 
     @Test
@@ -178,6 +189,13 @@ class ReviewViewModelTest {
             lastConfig = config
             return items
         }
+
+        override suspend fun itemFor(
+            senseId: Long,
+            reviewType: ReviewType,
+            isNew: Boolean,
+            ref: SenseRef?
+        ): ReviewItem? = items.firstOrNull { it.senseId == senseId }
 
         override suspend fun submit(
             item: ReviewItem,

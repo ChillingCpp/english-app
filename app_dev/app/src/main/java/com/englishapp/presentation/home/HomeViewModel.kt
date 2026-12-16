@@ -2,6 +2,7 @@ package com.englishapp.presentation.home
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.englishapp.domain.model.ContextCount
 import com.englishapp.domain.model.ReviewType
 import com.englishapp.domain.repository.DictionaryRepository
 import com.englishapp.domain.repository.LearningRepository
@@ -20,12 +21,13 @@ data class HomeUiState(
     val totalExamples: Int = 0,
     val due: Map<ReviewType, Int> = emptyMap(),
     val tracked: Map<ReviewType, Int> = emptyMap(),
-    val dictionaryVersion: String? = null
+    val dictionaryVersion: String? = null,
+    val contexts: List<ContextCount> = emptyList()
 ) {
     val studied: Int get() = tracked.values.maxOrNull() ?: 0
 }
 
-/** Dashboard numbers. Everything is a `COUNT(*)`, the dictionary is never materialised (Spec §4). */
+/** Dashboard numbers plus the topic list for the study hierarchy (Spec §4, §8). */
 class HomeViewModel(
     private val dictionary: DictionaryRepository,
     private val learning: LearningRepository,
@@ -42,7 +44,7 @@ class HomeViewModel(
 
     fun refresh() {
         viewModelScope.launch {
-            // First touch of `dictionary` installs the 14 MB asset copy — never on the main thread.
+            // First touch of `dictionary` installs the asset copy, never on the main thread.
             val loaded = withContext(io) {
                 val counts = dictionary.counts()
                 val now = clock()
@@ -53,7 +55,8 @@ class HomeViewModel(
                     totalExamples = counts.totalExamples,
                     due = ReviewType.entries.associateWith { learning.dueCount(now, it) },
                     tracked = ReviewType.entries.associateWith { learning.trackedSenseIds(it).size },
-                    dictionaryVersion = runCatching { dictionary.dictionaryVersion() }.getOrNull()
+                    dictionaryVersion = runCatching { dictionary.dictionaryVersion() }.getOrNull(),
+                    contexts = dictionary.contextsWithCounts()
                 )
             }
             _state.value = loaded
