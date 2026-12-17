@@ -14,6 +14,9 @@ Cùng cấp với `SuperTask.md`. Đây là **kế hoạch**, chưa thực thi. 
 | senses thiếu example | 0 (mọi sense có ≥1) |
 | senses thiếu context | 0 |
 | Giai đoạn hiện tại | **P0 — chờ user duyệt mẫu trong `reports.md`** |
+| Kết quả 10 nhóm mẫu | `reports.md`: 173 → **69 sense** (gộp 59, xoá hẳn 46) |
+| Ngưỡng xoá mới (2026-12-17) | sense cổ/ít dùng mà OALD xếp **C2** ⇒ xoá hẳn, không gộp |
+| CEFR theo nghĩa | đặc tả riêng ở `CEFR_prediction.md` (cùng cấp) — 3 nguồn OALD + Cambridge + Oxford Dictionary |
 
 Chưa chạy câu UPDATE/DELETE nào trên DB. Hash trên là bằng chứng.
 
@@ -29,11 +32,13 @@ Ví dụ: `(A, B)` → `A`; `(C, D)` → `C`; nhóm ≥3 `(A, B, C)` → `A`; nh
 
 **Ngoài phạm vi:** không xoá `words`, không đổi `words.cefr`, không sửa `batch_output/`, không sửa `batch_input/`, không đụng `contexts`, `sources`, `db_metadata.schema_version`.
 
-## 3. Định nghĩa "tương đương" — 3 tầng
+> **Tác vụ liên quan nhưng tách riêng:** việc **gán CEFR theo từng sense** (`senses.cefr`) và **flag nghĩa không phân loại được** được đặc tả ở **`CEFR_prediction.md`** (cùng cấp). Mục **Tầng D** dưới đây chỉ *tiêu thụ* kết quả CEFR đó để quyết định xoá/giữ, không tự tính CEFR.
+
+## 3. Định nghĩa "tương đương" — tầng A/B/C (gộp) + tầng D (xoá hẳn)
 
 Gộp chỉ khi **cùng `pos`** (khác pos ⇒ khác nghĩa, không gộp kể cả gloss giống hệt).
 
-> **Ngoại lệ đã được user duyệt 2026-12-17 — `chip`**: gộp 23 → 5 sense, mỗi sense gộp **trộn N và V** và nhận `pos = 'N,V'` (chi tiết + cảnh báo hiển thị trong `reports.md` Nhóm 1). Mọi từ khác vẫn theo quy tắc same-pos cho tới khi user nói khác.
+> **Ngoại lệ trộn N/V đã được user duyệt 2026-12-17 — `chip`**: gộp 23 → 5 sense, mỗi sense gộp **trộn N và V** và nhận `pos = 'N,V'` (chi tiết + cảnh báo hiển thị trong `reports.md` Nhóm 1). **`deal`** cũng dùng cùng ngoại lệ cho 2 nhóm lớn đầu (`pos = 'N,V'`/`'V,N'`) — xem `reports.md` Nhóm 3. Mọi từ khác vẫn theo quy tắc same-pos cho tới khi user nói khác.
 
 ### Tầng A — trùng chuẩn hoá (tự động, độ tin 100%)
 
@@ -48,10 +53,14 @@ Token hoá tiếng Việt, bỏ stopword (`sự, cái, làm, của, được, ..
 
 ### Tầng C — tương đương ngữ nghĩa (thủ công, cần đối chiếu)
 
-Hai gloss khác chữ nhưng cùng một nghĩa. Đối chiếu 2 nguồn:
+Hai gloss khác chữ nhưng cùng một nghĩa. Đối chiếu các nguồn:
 
 1. `db_building/dataset/wordnet_dictionary/` (WordNet 3.0 + `index.sense`), map `pos` → `n/v/a/r`.
 2. `db_building/dataset/ref/thichhoc-en-vi/*.jsonl` — từ điển Anh–Việt **độc lập** (155,139 mục, CC BY-SA 4.0). Tra **trước khi** sửa gloss/sense. Cách tra ở mục 3.1.
+3. **Cambridge Dictionary** — `dictionary.cambridge.org/dictionary/english/{word}`: tra **nghĩa tiếng Anh** (theo từng sense) để xác nhận hai gloss Việt cùng trỏ về một nghĩa.
+4. **Oxford Dictionary (OALD)** — `oxfordlearnersdictionaries.com/definition/english/{word}_{n}`: tra nghĩa tiếng Anh theo sense + signpost; đối chiếu chéo với Cambridge.
+
+Tra ở nguồn 3–4 **chỉ để xác nhận sense** (giống tầng C), **không** dùng để gán CEFR — gán CEFR theo nghĩa thuộc `CEFR_prediction.md`. Nếu Cambridge và Oxford **tách nghĩa khác nhau** (2 sense riêng) ⇒ **không gộp**, giống quy tắc 1 synset ↔ 1 sense dưới đây.
 
 > **KHÔNG dùng `dictionary.db`.** Đó chính là nguồn `minhqnd/dictionary` đã sinh ra `vocabulary.sqlite`; đối chiếu bằng nó là vòng tròn, không kiểm chứng được gì.
 
@@ -90,6 +99,44 @@ Mỗi dòng JSONL: `headword`, `pos`, `senses_vi[]`, `senses_en[]`, `gloss_en[]`
 
 **Giới hạn chất lượng:** dữ liệu này có lỗi (bị cắt phụ âm đầu: `bào, tiện` → `tiện`, `thăm kiến`; nhiều sense chỉ còn 1 từ). **Không chép gloss từ nó vào DB** — chỉ dùng để xác nhận hai gloss cùng nhóm nghĩa. Ca mơ hồ ⇒ hỏi user, không tự quyết.
 
+### Tầng D — xoá hẳn theo độ phổ biến (2026-12-17)
+
+Luật xoá **hẳn** (không gộp) một sense khi đồng thời:
+
+1. Nghĩa **cổ/ít dùng** trong tiếng Anh hiện đại, **và**
+2. OALD xếp sense đó tới **C2** (bậc cao nhất, dưới chuẩn người học).
+
+Căn cứ (3 từ điển chuẩn, được công nhận rộng rãi — chi tiết ở mục 3.2 và `CEFR_prediction.md`):
+
+1. **Oxford (OALD)** — `oxfordlearnersdictionaries.com`, thuộc tính `cefr` **theo từng sense** (`.../definition/english/{word}_{n}`) + `ox3000`. Nguồn chính.
+2. **Cambridge Dictionary** — `dictionary.cambridge.org`, nhãn CEFR (A1–C2) theo nghĩa. Đối chiếu chéo.
+3. **Oxford Dictionary** (`oxforddictionaries.com`) — tra nghĩa + mức phổ thông để xác nhận.
+4. Phụ trợ: danh sách sense của LDOCE.
+
+Sense không có trong các nguồn trên ⇒ xoá (Tầng D) **nếu** đồng thời cổ/ít dùng; sense cổ nhưng **không đạt C2** ⇒ gộp nếu tương đương, không xoá. nếu nghĩa của từ ( sense ) không thể phân loại theo `cefr`  thì flag lại, danh sách riêng
+
+Áp trong mẫu: `count` 3158 (OALD `count_2` #4 crime = C2) ⇒ xoá; `deal` 3552/3553 (gỗ *dæl*, cổ) ⇒ xoá.
+
+Sense bị xoá hẳn **không** nằm trong `_merge_map` (không có anchor): xử lý ở **B0** — xoá con rồi xoá sense; bền qua rebuild bằng key `review_flags.json` (`word|sense_order-1`).
+
+### 3.2. CEFR theo nghĩa — nguồn tham chiếu (xem `CEFR_prediction.md`)
+
+Việc **gán/phân loại CEFR cho từng sense** được đặc tả đầy đủ trong **`CEFR_prediction.md`** (cùng cấp với file này). Tóm tắt để hiểu Tầng D:
+
+- CEFR **không** lấy từ bảng `words`/`cefr_map.json` — đó là word-level, lấy mức **dễ nhất**, là lỗi gốc làm `deal` = A2 trong khi sense "gỗ" thực ra là C2.
+- **Ba từ điển chuẩn** dùng đối chiếu chéo (đều được công nhận rộng rãi):
+
+  | Từ điển | Domain / URL | Nhãn CEFR | Vai trò |
+  |---|---|---|---|
+  | **Oxford (OALD)** | `oxfordlearnersdictionaries.com/definition/english/{word}_{n}` | thuộc tính `cefr` **theo từng sense** (`a1..c2`) + `ox3000` | nguồn chính (R1) |
+  | **Cambridge Dictionary** | `dictionary.cambridge.org/dictionary/english/{word}` | nhãn A1–C2 theo nghĩa | đối chiếu chéo với OALD |
+  | **Oxford Dictionary** | `oxforddictionaries.com` | — (tra nghĩa + mức phổ thông) | xác nhận |
+  | Longman (LDOCE) | `ldoceonline.com` | sense list + tần suất S1/S2/W1 | phụ trợ |
+
+- Lệch mức giữa OALD và Cambridge ⇒ lấy mức **cao hơn** (an toàn cho người học) + ghi `reason` để user duyệt; **không** tự hạ mức.
+- Sense cổ/ít dùng mà **OALD xếp C2** (khớp Cambridge) ⇒ **xoá hẳn** (Tầng D ở trên).
+- Không nguồn nào phân loại được ⇒ `senses.cefr = NULL` + **flag** trong `review_flags.json`, key `word|sense_order-1`.
+
 ## 4. Quy tắc gộp (merge policy)
 
 | Trường | Quy tắc |
@@ -99,7 +146,7 @@ Mỗi dòng JSONL: `headword`, `pos`, `senses_vi[]`, `senses_en[]`, `gloss_en[]`
 | `pos` | Bắt buộc giống nhau |
 | `cefr` | `MIN` của nhóm (mức phổ thông nhất — theo yêu cầu CEFR gán ở sense) |
 | `sense_order` | Anchor giữ chỗ; sau khi xoá, đánh lại 1..n liên tục cho từ đó |
-| `examples` | Hợp nhất, **khử trùng theo `sentence`**; giữ `blank_sentence`/`answer`/`source_id` nguyên |
+| `examples` | Hợp nhất, **khử trùng theo `sentence`**; giữ `blank_sentence`/`answer`/`source_id` nguyên. Quy tắc 2026-12-17: **giữ đúng 1 example / sense** (MIN `id`) |
 | `accepted_answers` | Đi theo `example_id`, không đổi |
 | `sense_aliases` | Hợp nhất, `INSERT OR IGNORE` (unique `sense_id, alias`); giữ `verified` cao nhất |
 | `sense_contexts` | Hợp nhất, `INSERT OR IGNORE` |
@@ -107,17 +154,56 @@ Mỗi dòng JSONL: `headword`, `pos`, `senses_vi[]`, `senses_en[]`, `gloss_en[]`
 | `entry_ref.sense_id` | `UPDATE` trỏ về anchor trước khi xoá sense |
 | `senses.status` | Anchor giữ nguyên (`ready`) |
 | Xoá sense | `DELETE` sau khi đã repoint + union xong, trong **một transaction** |
+| Xoá **hẳn** (Tầng D) | không gộp; xoá `examples`/`accepted_answers`/`sense_aliases`/`sense_contexts`/`sense_relations` của sense rồi `DELETE FROM senses`; thêm 1 key `review_flags.json` để bền qua rebuild |
 
-## 5. Quy trình SQL (6 bước, chạy trong 1 transaction)
+## 5. Quy trình SQL (7 bước B0–B6, chạy trong 1 transaction)
 
-Bảng tạm ánh xạ, dùng chung cho mọi nhóm:
+Bảng tạm ánh xạ gộp (**59 dòng** cho 10 nhóm mẫu — sinh trực tiếp từ `reports.md`):
 
 ```sql
 CREATE TEMP TABLE _merge_map (old_sense_id INTEGER PRIMARY KEY, anchor_sense_id INTEGER NOT NULL);
 INSERT INTO _merge_map (old_sense_id, anchor_sense_id) VALUES
-  (2380, 2375), (3163, 3160), (3565, 3559), (4284, 4274), (7806, 7805),
-  (10951, 10950), (11579, 11577), (14641, 14635), (21670, 21669),
-  (4126, 4123), (4130, 4123);
+  -- chip
+  (2365,2364),(2366,2364),(2371,2364),(2372,2364),(2373,2364),(2374,2364),
+  (2375,2364),(2376,2364),(2379,2364),(2380,2364),(2381,2364),
+  (2368,2367),(2377,2367),(2370,2369),(2382,2369),(2383,2369),(2384,2369),(2386,2385),
+  -- count
+  (3157,3156),(3163,3160),(3164,3161),
+  -- deal
+  (3557,3556),(3562,3556),(3563,3556),(3564,3556),(3567,3556),
+  (3555,3558),(3559,3558),(3560,3558),(3561,3558),(3565,3558),
+  -- dress / iron
+  (4284,4274),(4286,4276),(4279,4278),(7795,7794),(7796,7794),(7802,7801),(7806,7805),
+  -- point / propose
+  (10943,10942),(10946,10942),(10951,10950),(10968,10964),
+  (11576,11573),(11578,11574),(11579,11577),
+  -- stamp / poll / double
+  (14630,14629),(14641,14635),(14640,14639),(21668,21667),(21670,21669),
+  (4122,4110),(4124,4110),(4131,4110),(4132,4110),(4114,4112),(4121,4112),
+  (4127,4117),(4126,4123),(4130,4123);
+```
+
+Danh sách **xoá hẳn** Tầng D (**46** sense = 45 key mới ở §3 + `chip|14` đã có):
+
+```sql
+CREATE TEMP TABLE _hard_del (sense_id INTEGER PRIMARY KEY);
+INSERT INTO _hard_del VALUES
+  (2378),(3158),(3159),(3552),(3553),(4273),(4281),(4283),(7799),(7803),(7804),
+  (10945),(10947),(10948),(10956),(10958),(10959),(10960),(10962),(10963),(10965),(10967),(10971),
+  (14634),(14638),
+  (21664),(21666),(21671),(21672),(21673),(21674),(21675),(21676),(21677),(21678),(21679),(21680),
+  (4113),(4118),(4119),(4120),(4125),(4128),(4129),(4133),(4134);
+```
+
+**B0 — xoá hẳn sense Tầng D (không gộp)**
+
+```sql
+DELETE FROM accepted_answers WHERE example_id IN (SELECT id FROM examples WHERE sense_id IN (SELECT sense_id FROM _hard_del));
+DELETE FROM examples         WHERE sense_id IN (SELECT sense_id FROM _hard_del);
+DELETE FROM sense_aliases    WHERE sense_id IN (SELECT sense_id FROM _hard_del);
+DELETE FROM sense_contexts   WHERE sense_id IN (SELECT sense_id FROM _hard_del);
+DELETE FROM sense_relations  WHERE sense_id IN (SELECT sense_id FROM _hard_del);
+DELETE FROM senses           WHERE id       IN (SELECT sense_id FROM _hard_del);
 ```
 
 **B1 — repoint dữ liệu con về anchor**
@@ -149,6 +235,10 @@ INSERT OR IGNORE INTO sense_relations (sense_id, related_word, relation_type, ve
 DELETE FROM examples
  WHERE sense_id IN (SELECT anchor_sense_id FROM _merge_map)
    AND id NOT IN (SELECT MIN(id) FROM examples GROUP BY sense_id, sentence);
+-- quy tắc 2026-12-17: mỗi sense giữ đúng 1 example (MIN id)
+DELETE FROM examples
+ WHERE sense_id IN (SELECT anchor_sense_id FROM _merge_map)
+   AND id NOT IN (SELECT MIN(id) FROM examples GROUP BY sense_id);
 ```
 
 **B4 — cập nhật gloss/cefr của anchor**
@@ -179,7 +269,7 @@ UPDATE senses SET sense_order = (SELECT rn FROM ranked WHERE ranked.id = senses.
 **Kiểm tra sau commit**
 
 ```sql
-SELECT COUNT(*) FROM senses;                                            -- kỳ vọng 24046
+SELECT COUNT(*) FROM senses;                                            -- kỳ vọng 23953 (10 nhóm mẫu: 24,057 − 104)
 SELECT COUNT(*) FROM senses WHERE id NOT IN (SELECT sense_id FROM examples);  -- kỳ vọng 0
 SELECT word_id, COUNT(*) FROM senses GROUP BY word_id, meaning_vi HAVING COUNT(*) > 1;  -- kỳ vọng 0
 PRAGMA integrity_check;                                                 -- kỳ vọng ok
@@ -207,7 +297,7 @@ Ghi `db_building/logs/logs.md` (chưa dùng ở giai đoạn này; thư mục ch
 |---|---|---|
 | P0 | Đo đạc, viết `combines_task.md` + `reports.md` 10 nhóm mẫu | ❌ |
 | P1 | User duyệt mẫu, chốt policy gloss/CEFR | ❌ |
-| P2 | Chạy thật 10 nhóm mẫu + log + verify | ✅ |
+| P2 | Chạy thật 10 nhóm mẫu (173 → 69 sense) + log + verify | ✅ |
 | P3 | Tầng A toàn bộ (12 nhóm) | ✅ |
 | P4 | Tầng B (353 nhóm) — duyệt tay từng nhóm trước khi chạy, chia lô 50 nhóm/lần | ✅ |
 | P5 | Tầng C — thủ công, đối chiếu WordNet + `ref/thichhoc-en-vi` | ✅ |
@@ -238,11 +328,12 @@ Ghi `db_building/logs/logs.md` (chưa dùng ở giai đoạn này; thư mục ch
 
 ## 10. Nghiệm thu
 
-- `senses`: 24,057 → 24,046 sau 10 nhóm mẫu (giảm 11).
+- `senses`: 24,057 → **23,953** sau 10 nhóm mẫu (gộp 59 + xoá hẳn 46 − 1 sense `vi mạch` mới = −104).
 - 0 sense thiếu example, 0 sense thiếu context.
 - 0 nhóm còn `(word_id, pos, gloss chuẩn hoá)` trùng nhau.
 - `examples` không mất dòng nào ngoài trùng `sentence` trong cùng sense.
 - `entry_ref` giữ 4,973 dòng `sense_id NOT NULL`.
+- `review_flags.json`: +45 key mới (591 → 636) cho 46 sense xoá hẳn (`chip|14` đã có sẵn).
 - `PRAGMA integrity_check` = `ok`.
 - Mỗi nhóm gộp có 1 block trong `db_building/logs/logs.md`.
 - Không file nào trong repo tham chiếu `dictionary.db` như nguồn đối chiếu.

@@ -9,6 +9,7 @@
 | Alias trùng sau gộp | dedupe giữ 1 (chỉ `iron`: `press` ×2 → 1) |
 | Example | **đúng 1 câu / sense** (câu đầu theo `id` của anchor) |
 | Lọc sense Nhóm 2–10 | chỉ giữ sense có trong OALD/LDOCE; không có trong cả hai → xoá |
+| Xoá hẳn sense cổ/hiếm | sense cổ, ít dùng mà OALD xếp tới **C2** → xoá, không gộp |
 | `weigh` #16795/#16799 | không gộp |
 | R1 (`sense_merges.json`) | chưa duyệt, chưa làm |
 
@@ -19,8 +20,8 @@
 | Nhóm | Từ | Batch | pos, CEFR | Trước | Sau | Gộp | Xoá |
 |---|---|---|---|---|---|---|---|
 | 1 | `chip` | 6 | N,V, A2 | 23 | **5** | 18 | 1 |
-| 2 | `count` | 9 | V, A2 | 10 | **7** | 2 | 1 |
-| 3 | `deal` | 9 | V, A2 | 16 | **9** | 7 | 0 |
+| 2 | `count` | 9 | V, A2 | 10 | **5** | 3 | 2 |
+| 3 | `deal` | 9 | V, A2 | 16 | **4** | 10 | 2 |
 | 4 | `dress` | 11 | V, A1 | 15 | **9** | 3 | 3 |
 | 5 | `iron` | 19 | V, B1 | 13 | **6** | 4 | 3 |
 | 6 | `point` | 27 | N, A1 | 30 | **14** | 4 | 12 |
@@ -28,7 +29,7 @@
 | 8 | `stamp` | 34 | V, A2 | 14 | **9** | 3 | 2 |
 | 9 | `poll` | 58 | V, C1 | 19 | **5** | 2 | 12 |
 | 10 | `double` | 11 | V, A2 | 26 | **8** | 9 | 9 |
-| | **Tổng** | | | **173** | **76** | **55** | **43** |
+| | **Tổng** | | | **173** | **69** | **59** | **46** |
 
 ---
 
@@ -67,79 +68,67 @@ chip là quyết định riêng đã chốt trước đó: 23 → 5 sense, trộ
 
 ---
 
-## Nhóm 2 — `count` (V, A2): 10 → **6 sense**
+## Nhóm 2 — `count` (V, A2): 10 → **5 sense**
 
 **Gộp**
 
 | Anchor | Gộp từ (id) | Gloss đích | pos |
 |---|---|---|---|
 | **3156** | 3157 | Sự đếm; tổng số. | N |
-| **3160** | 3163, ?, ?| Đếm, tính. | V |
+| **3160** | 3163 | Đếm, tính. | V |
+| **3161** | 3164 | Kể cả, gồm cả, tính đến, kể đến. | V |
 
 **Xoá hẳn**
 
 | id | order | gloss | lý do | flag |
 |---|---|---|---|---|
-| 3159 | 5 | Sự hoãn họp (khi chỉ có dưới 40 nghị viên có mặt) (nghị viện Anh) ((cũng) count-out). | Nghi thức hoãn họp của Hạ viện Anh (dưới 40 nghị viên); không có trong OALD/LDOCE. | `count|4` |
+| 3158 | 4 | Điểm trong lời buộc tội. | OALD `count_2` #4 (Điểm trong lời buộc tội / crime) = **C2** — nghĩa cổ, hiếm; theo quy tắc xoá C2. | `count|3` |
+| 3159 | 5 | Sự hoãn họp (khi chỉ có dưới 40 nghị viên có mặt) (nghị viện Anh) ((cũng) count-out). | Nghi thức hoãn họp của Hạ viện Anh (dưới 40 nghị viên); cổ, không có trong OALD/LDOCE. | `count|4` |
 
-Bền qua rebuild: thêm **1** key trên vào `review_flags.json`.
+Bền qua rebuild: thêm **2** key trên vào `review_flags.json`.
 
 **Kết quả: 5 sense**
 
 | order | gloss | cefr | example |
 |---|---|---|---|
 | 1 | Bá tước (không phải ở Anh) ((xem) earl). | A2 | The French count lived in a large stone castle overlooking the valley. |
-| 2 | Sự đếm; tính toán, tỉnh vào, tổng số. | B1 | The teacher did a quick count of the students before the bus departed. |
-| 3 | Điểm trong lời buộc tội. | B1 | The suspect was found guilty on the first count of theft. |
+| 2 | Sự đếm; tổng số. | B1 | The teacher did a quick count of the students before the bus departed. |
+| 3 | Đếm, tính. | A2 | Our little son can already count from one to twenty in English. |
 | 4 | Kể cả, gồm cả, tính đến, kể đến. | B1 | There are twelve people coming to dinner if you count the children. |
 | 5 | Coi là, coi như, chom là. | B1 | I count myself lucky to have such supportive friends during hard times. |
 
 ---
 
-## Nhóm 3 — `deal` (V, A2): 16 → **9 sense**
+## Nhóm 3 — `deal` (V, A2): 16 → **4 sense**
 
 **Gộp**
 
 | Anchor | Gộp từ (id) | Gloss đích | pos |
 |---|---|---|---|
-| **3552** | 3553 | Gỗ tùng, gỗ thông; tấm ván gỗ từ loại gỗ này. | N |
-| **3555** | 3559, 3565 | Sự chia bài, lượt chia bài; chia bài. | N,V |
-| **3557** | 3567 | Cách đối xử; đối xử, đối đãi. | N,V |
-| **3560** | 3561 | Ban cho; giáng cho (một đòn). | V |
-| **3562** | 3563, 3564 | Giao du, giao dịch, buôn bán (với). | V |
+| **3556** | 3557, 3562, 3563, 3564, 3567 | Sự giao dịch, sự thoả thuận mua bán; cách đối xử, đối đãi; giao du, giao thiệp với; buôn bán (với). | N,V |
+| **3558** | 3555, 3559, 3560, 3561, 3565 | Phân phát, phân phối; chia (bài); ban cho, giáng cho (một đòn). | V,N |
+| **3566** | — | Giải quyết; đối phó (thường đi với with). | V |
+| **3554** | — | Số lượng (a great/good deal of). | N |
 
-**Xoá hẳn:** : không
+**Xoá hẳn**
 
+| id | order | gloss | lý do | flag |
+|---|---|---|---|---|
+| 3552 | 1 | Gỗ tùng, gỗ thông. | `deal` = gỗ tùng, gỗ thông: từ cổ (dæl), nay chỉ còn trong nghề mộc/xây dựng Anh. | `deal|0` |
+| 3553 | 2 | Tấm ván cây. | `deal` = tấm ván gỗ: cùng gốc cổ với 3552. | `deal|1` |
 
-**Kết quả: 9 sense**
+Bền qua rebuild: thêm **2** key trên vào `review_flags.json`.
+
+**Kết quả: 4 sense**
 
 | order | gloss | cefr | example |
 |---|---|---|---|
-| 1 | Gỗ tùng, gỗ thông; tấm ván gỗ từ loại gỗ này. | A2 | The carpenter used cheap deal to build the simple bookshelves. |
-| 2 | Số lượng. | B1 | Learning a new language takes a great deal of patience and practice. |
-| 3 | Sự chia bài, lượt chia bài; chia bài. | B1 | Whose turn is it for the next deal in this card game? |
-| 4 | Sự giao dịch, sự thoả thuận mua bán; sự thông đồng ám muội; việc làm bất lương. | B1 | Both companies signed a deal to share the new software. |
-| 8 | Giao du, giao dịch, buôn bán (với). | B1 | I prefer not to deal with people who never keep their promises. |
-| 5 | Cách đối xử; đối xử, đối đãi. | B1 | Workers are asking for a fair deal and safer working hours. |
-| 6 | phân phát, phân phối. | A2 | The manager will deal out the new tasks to each team member this morning. |
-| 7 | Ban cho; giáng cho (một đòn). | B1 | Life can deal us unexpected challenges, so we have to stay strong. |
-| 9 | Giải quyết; đối phó. | B1 | We need to deal with this customer complaint before the end of the day. |
+| 1 | Số lượng (a great/good deal of). | B1 | Learning a new language takes a great deal of patience and practice. |
+| 2 | Sự giao dịch, sự thoả thuận mua bán; cách đối xử, đối đãi; giao du, giao thiệp với; buôn bán (với). | B1 | Both companies signed a deal to share the new software. |
+| 3 | Phân phát, phân phối; chia (bài); ban cho, giáng cho (một đòn). | A2 | The manager will deal out the new tasks to each team member this morning. |
+| 4 | Giải quyết; đối phó (thường đi với with). | B1 | We need to deal with this customer complaint before the end of the day. |
 
-expected: 
-**xóa hẳn** : 
-| id | order | gloss | lý do | flag |
-|---|---|---|---|---|
-| ? | ? | Gỗ tùng, gỗ thông; tấm ván gỗ | Từ gốc cổ (dæl - phần gỗ được xẻ ra thành tấm ván), nay chủ yếu dùng trong ngành mộc/xây dựng ở Anh. | ? |
-id, order, flag do tôi khong nhớ nên để trống.
-
-| Nhóm nghĩa lớn |	Các nghĩa thành phần (theo thứ tự gốc) |	Giải thích sự liên kết |	Ví dụ tiêu biểu |
-|---|---|---|---|
-|1. Thoả thuận, giao dịch & Đối xử (Trọng tâm trong kinh doanh, xã hội) |	4. Sự giao dịch, thoả thuận mua bán (hoặc thông đồng). 5. Cách đối xử, đối đãi. 8. Giao du, giao dịch, buôn bán (với ai).	| Bắt nguồn từ hành động qua lại giữa các bên: thiết lập thoả thuận (4), duy trì mối quan hệ làm ăn (8) và cách hai bên đối xử với nhau trong thoả thuận đó (5).	| Both companies signed a deal to share the new software. (4) Workers are asking for a fair deal. (5)|
-| 2. Chia, phân phát & Ban cho (Hành động chuyển giao từ một nguồn) | 	3. Sự chia bài, lượt chia bài; chia bài. 6. Phân phát, phân phối. 7. Ban cho; giáng cho (một đòn/thử thách). |	Đều mang nét nghĩa gốc là "chia phần": chia bài trên bàn (3), phân phát công việc/tài nguyên (6), hoặc mở rộng ẩn dụ thành cuộc đời "chia/ban" cho ta may mắn hay thử thách (7). |	The manager will deal out the new tasks. (6)  Life can deal us unexpected challenges. (7)|
-| 3. Giải quyết, xử lý vấn đề |	9. Giải quyết; đối phó (thường đi với with). |	Phát triển từ việc "xử lý các giao dịch/công việc" sang nghĩa xử lý, giải quyết một tình huống, rắc rối hoặc khiếu nại cụ thể. |	We need to deal with this customer complaint. (9) |
-| 4. Số lượng |	2. Số lượng (thường dùng a great/good deal of). |• Số lượng (2): Bắt nguồn từ "một phần được chia ra" \(\rightarrow \) một lượng lớn.| 	It takes a great deal of patience. (2)|
-
-
+deal gộp trộn N/V cho 2 nhóm lớn đầu (ngoại lệ kiểu `chip`): hành động chia/ban và quan hệ giao dịch dùng chung N và V.
 
 ---
 
@@ -404,15 +393,15 @@ Bền qua rebuild: thêm **9** key trên vào `review_flags.json`.
 
 # 3. review_flags.json cần thêm
 
-Hiện tại **591** flag. `chip|14` đã có sẵn; thêm **42** key dưới đây → **633**:
+Hiện tại **591** flag. `chip|14` đã có sẵn; thêm **45** key dưới đây → **636**:
 
 ```
-`count|4`, `dress|1`, `dress|9`, `dress|11`, `iron|5`, `iron|9`, `iron|10`, `point|3`
-`point|5`, `point|6`, `point|14`, `point|16`, `point|17`, `point|18`, `point|20`, `point|21`
-`point|23`, `point|25`, `point|29`, `stamp|6`, `stamp|10`, `poll|2`, `poll|4`, `poll|9`
-`poll|10`, `poll|11`, `poll|12`, `poll|13`, `poll|14`, `poll|15`, `poll|16`, `poll|17`
-`poll|18`, `double|4`, `double|9`, `double|10`, `double|11`, `double|16`, `double|19`, `double|20`
-`double|24`, `double|25`
+`count|3`, `count|4`, `deal|0`, `deal|1`, `dress|1`, `dress|9`, `dress|11`, `iron|5`
+`iron|9`, `iron|10`, `point|3`, `point|5`, `point|6`, `point|14`, `point|16`, `point|17`
+`point|18`, `point|20`, `point|21`, `point|23`, `point|25`, `point|29`, `stamp|6`, `stamp|10`
+`poll|2`, `poll|4`, `poll|9`, `poll|10`, `poll|11`, `poll|12`, `poll|13`, `poll|14`
+`poll|15`, `poll|16`, `poll|17`, `poll|18`, `double|4`, `double|9`, `double|10`, `double|11`
+`double|16`, `double|19`, `double|20`, `double|24`, `double|25`
 ```
 
 Key = index 0-based trong `batch_output` = `sense_order − 1`; B6 đánh lại order không đổi key. Importer bỏ qua sense bị flag; sense đã gộp thì phải gộp bằng SQL (`combines_task.md` §5) vì flag không xoá được sense đã có example.
@@ -422,21 +411,21 @@ Key = index 0-based trong `batch_output` = `sense_order − 1`; B6 đánh lại 
 | Mục | Trước | Sau | Δ |
 |---|---|---|---|
 | words | 4,966 | **4,966** | 0 |
-| senses | 24,057 | **23,960** | -97 |
-| examples | 42,818 | **42,581** | -237 |
-| sense có ≥2 example | 18,001 | **17,932** | -69 |
-| sense có đúng 1 example | 6,056 | **6,126** | +70 |
-| sense_contexts | 37,963 | **37,843** | -120 |
-| sense_relations | 78,266 | **77,953** | -313 |
+| senses | 24,057 | **23,953** | -104 |
+| examples | 42,818 | **42,574** | -244 |
+| sense có ≥2 example | 18,001 | **17,939** | -62 |
+| sense có đúng 1 example | 6,056 | **6,119** | +63 |
+| sense_contexts | 37,963 | **37,930** | -33 |
+| sense_relations | 78,266 | **78,144** | -122 |
 | entry_ref có sense_id | 4,973 | **4,973** | 0 |
-| sense_aliases | 1,917 | **1,912** | -5 |
+| sense_aliases | 1,917 | **1,914** | -3 |
 | sense thiếu example | 0 | **0** | 0 |
 
-Quy tắc 1 example/sense mới áp cho 10 từ này (76 sense). Áp cho cả 24k sense là thay đổi tầm rebuild — chưa làm.
+Quy tắc 1 example/sense mới áp cho 10 từ này (69 sense). Áp cho cả 24k sense là thay đổi tầm rebuild — chưa làm.
 
 # 5. Trạng thái
 
 - `vocabulary.sqlite`: **chưa đụng** (hash như trên).
 - `batch_input/`, `batch_output/`: chưa sửa (sense `vi mạch` của chip sẽ thêm khi thực thi).
-- `review_flags.json`: vẫn 591 flag; 42 key ở §3 **chưa ghi**.
+- `review_flags.json`: vẫn 591 flag; 45 key ở §3 **chưa ghi**.
 - Chờ bạn `chốt` trước khi chạy SQL/import.
