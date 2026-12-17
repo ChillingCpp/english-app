@@ -5,7 +5,7 @@
 | Quyết định | Giá trị |
 |---|---|
 | Gloss đích | viết lại sạch nhất, bỏ ngoặc/lỗi cắt chữ |
-| CEFR | giữ đúng mức `build_sense_cefr.py` gán cho anchor; không bịa mức mới |
+| CEFR | tính lại theo `CEFR_prediction.md`: OALD/Cambridge **per-sense**, lệch ⇒ mức cao hơn; **đậm** = đổi so với DB |
 | Alias trùng sau gộp | dedupe giữ 1 (chỉ `iron`: `press` ×2 → 1) |
 | Example | **đúng 1 câu / sense** (câu đầu theo `id` của anchor) |
 | Lọc sense Nhóm 2–10 | chỉ giữ sense có trong OALD/LDOCE; không có trong cả hai → xoá |
@@ -157,8 +157,8 @@ Bền qua rebuild: thêm **3** key trên vào `review_flags.json`.
 | order | gloss | cefr | example |
 |---|---|---|---|
 | 1 | Quần áo. | A1 | The invitation asks guests to wear formal dress to the evening ceremony. |
-| 2 | Mặc quần áo, ăn mặc. | A2 | Every morning, I help my little brother dress before we walk to school. |
-| 3 | Băng bó, đắp thuốc (người bị thương, vết thương). | A2 | The nurse came into the room to clean and dress the patient's burn. |
+| 2 | Mặc quần áo, ăn mặc. | **A1** | Every morning, I help my little brother dress before we walk to school. |
+| 3 | Băng bó, đắp thuốc (người bị thương, vết thương). | **C1** | The nurse came into the room to clean and dress the patient's burn. |
 | 4 | Sửa lại hàng ngũ cho thẳng hàng; bày biện (mặt hàng). | A2 | The sergeant ordered the soldiers to dress their ranks before the general arrived. |
 | 5 | Sắm quần áo (cho một vở kịch). | A2 | The theater hired a famous designer to dress the actors for the historical play. |
 | 6 | Đẽo gọt (gỗ, đá), mài giũa; hồ (vải), thuộc (da). | A2 | Skilled masons use heavy chisels to dress rough blocks of stone for the bridge. |
@@ -193,7 +193,7 @@ Bền qua rebuild: thêm **3** key trên vào `review_flags.json`.
 | order | gloss | cefr | example |
 |---|---|---|---|
 | 1 | Sắt; chất sắt (trong máu, thức ăn, thuốc bổ); đồ sắt. | B1 | Rich deposits of iron ore were discovered beneath the northern hills. |
-| 2 | Bàn là. | B2 | Be careful not to touch the hot iron while it is plugged into the wall. |
+| 2 | Bàn là. | **B1** | Be careful not to touch the hot iron while it is plugged into the wall. |
 | 3 | Xiềng, bàn đạp (ngựa); cái giá (để nắn chân vẹo...). | B2 | In the old prison museum, visitors can see heavy leg irons displayed in glass cases. |
 | 4 | Bằng sắt. | B2 | An ornate iron gate stands at the entrance to the botanical garden. |
 | 5 | Cứng cỏi, sắt đá; nhẫn tâm. | B2 | She showed an iron will by finishing the marathon despite a painful ankle injury. |
@@ -239,14 +239,14 @@ Bền qua rebuild: thêm **12** key trên vào `review_flags.json`.
 | 3 | Chấm, dấu chấm, điểm. | A2 | Remember to place a decimal point between the whole number and the fraction. |
 | 4 | Điểm (trong thi đấu, bài kiểm tra). | A2 | She lost one point on the spelling test for forgetting a capital letter. |
 | 5 | Điểm, vấn đề, mặt. | A2 | You made a very good point about saving water during the meeting. |
-| 6 | Điểm, địa điểm, chỗ, hướng, phương. | A2 | The old train station serves as the starting point for most city tours. |
-| 7 | Lúc. | A2 | At this point in the movie, the hero finally discovers the truth. |
-| 8 | Nét nổi bật, điểm trọng tâm, điểm cốt yếu, điểm lý thú (câu chuyện, câu nói đùa... ). | A2 | I did not laugh because I completely missed the point of the joke. |
+| 6 | Điểm, địa điểm, chỗ, hướng, phương. | **B1** | The old train station serves as the starting point for most city tours. |
+| 7 | Lúc. | **B1** | At this point in the movie, the hero finally discovers the truth. |
+| 8 | Nét nổi bật, điểm trọng tâm, điểm cốt yếu, điểm lý thú (câu chuyện, câu nói đùa... ). | **B1** | I did not laugh because I completely missed the point of the joke. |
 | 9 | Poang (đơn vị đo cỡ chữ bằng 0, 0138 insơ). | A2 | Please set the body text to twelve point so the brochure is easy to read. |
 | 10 | Vót nhọn (bút chì... ). | A2 | Artists often point their charcoal pencils with a small knife for fine sketching. |
-| 11 | Chỉ, trỏ, nhắm, chĩa (vào). | A2 | It is considered rude to point your finger directly at strangers. |
+| 11 | Chỉ, trỏ, nhắm, chĩa (vào). | **B1** | It is considered rude to point your finger directly at strangers. |
 | 12 | Trét vữa (kẽ gạch, đá xây). | A2 | The mason will point the gaps between the old bricks with fresh mortar. |
-| 13 | Hướng về. | A2 | The wooden signpost arrows point straight toward the mountain trail. |
+| 13 | Hướng về. | **B1** | The wooden signpost arrows point straight toward the mountain trail. |
 | 14 | Hướng sự chú ý vào, lưu ý vào; chỉ ra, chỉ cho thấy, vạch ra. | A2 | Let me point out one small mistake in the travel schedule. |
 
 ---
@@ -268,9 +268,9 @@ Bền qua rebuild: thêm **12** key trên vào `review_flags.json`.
 | order | gloss | cefr | example |
 |---|---|---|---|
 | 1 | Đề nghị, đề xuất, đưa ra; tiến cử, đề cử. | B2 | The committee plans to propose several changes to the safety rules next week. |
-| 2 | Có ý định, dự định, lấy làm mục đích. | C1 | In his essay, the thinker seeks to propose truth as the highest goal of inquiry. |
+| 2 | Có ý định, dự định, lấy làm mục đích. | **B2** | In his essay, the thinker seeks to propose truth as the highest goal of inquiry. |
 | 3 | Đề nghị nâng cốc chúc, đề nghị uống mừng. | C1 | The best man stood up to propose a toast to the bride and groom. |
-| 4 | Cầu hôn. | C1 | He bought a diamond ring because he wanted to propose marriage to his girlfriend. |
+| 4 | Cầu hôn. | **B2** | He bought a diamond ring because he wanted to propose marriage to his girlfriend. |
 
 ---
 
@@ -381,13 +381,13 @@ Bền qua rebuild: thêm **9** key trên vào `review_flags.json`.
 | order | gloss | cefr | example |
 |---|---|---|---|
 | 1 | Đôi, hai, kép. | A2 | We booked a double room at the hotel for two nights. |
-| 2 | Gập đôi, gập lại; bị gập đôi. | B1 | Use a double sheet of foil so the fish does not tear through. |
+| 2 | Gập đôi, gập lại; bị gập đôi. | **A2** | Use a double sheet of foil so the fish does not tear through. |
 | 3 | Nước đôi, hai mặt, hai nghĩa; giả dối, không thành thật, lá mặt, lá trái. | B1 | His compliment had a double meaning that made everyone uncomfortable. |
-| 4 | Gấp đôi, gấp hai (về lượng). | B1 | Workers receive double pay when they work on public holidays. |
+| 4 | Gấp đôi, gấp hai (về lượng). | **A2** | Workers receive double pay when they work on public holidays. |
 | 5 | bản giống hệt, bản sao lục, cái giống hệt (cái khác); người giống hệt (người khác). | B1 | Everyone says that my cousin is the exact double of my grandfather. |
-| 6 | Trận đánh đôi (bóng bàn, quần vợt). | B1 | She prefers playing doubles rather than singles in table tennis. |
-| 7 | Người đóng thay thế; đóng thay thế (cảnh nguy hiểm). | B1 | A trained stunt double jumped off the bridge instead of the lead actor. |
-| 8 | Làm gấp đôi, tăng gấp đôi, nhân gấp đôi. | B1 | We plan to double our production output by adding a second shift. |
+| 6 | Trận đánh đôi (bóng bàn, quần vợt). | **C1** | She prefers playing doubles rather than singles in table tennis. |
+| 7 | Người đóng thay thế; đóng thay thế (cảnh nguy hiểm). | **B2** | A trained stunt double jumped off the bridge instead of the lead actor. |
+| 8 | Làm gấp đôi, tăng gấp đôi, nhân gấp đôi. | **A2** | We plan to double our production output by adding a second shift. |
 
 ---
 
@@ -422,6 +422,8 @@ Key = index 0-based trong `batch_output` = `sense_order − 1`; B6 đánh lại 
 | sense thiếu example | 0 | **0** | 0 |
 
 Quy tắc 1 example/sense mới áp cho 10 từ này (69 sense). Áp cho cả 24k sense là thay đổi tầm rebuild — chưa làm.
+
+CEFR per-sense (`CEFR_prediction.md`): **15** ô đổi (đậm ở §2). Không sense nào còn lại đạt **C2** ⇒ luật xoá-C2 thêm **0** sense; 7 từ đều có trong `cefr_map.json` ⇒ **0** sense `NULL` mới.
 
 # 5. Trạng thái
 
