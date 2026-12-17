@@ -4,13 +4,8 @@ import com.englishapp.domain.model.LearningState
 import com.englishapp.domain.model.Rating
 import com.englishapp.domain.model.ReviewType
 
-/** One graded answer, already reduced to the inputs the scheduler needs. */
-data class ReviewResult(
-    val isCorrect: Boolean,
-    val rating: Rating,
-    val retrievalTimeMs: Long? = null,
-    val validRetrieval: Boolean = true
-)
+/** One graded answer, reduced to the only input the scheduler needs. */
+data class ReviewResult(val rating: Rating)
 
 /**
  * Pure scheduling maths, replaceable by design (Spec §15). Implementations must not touch storage

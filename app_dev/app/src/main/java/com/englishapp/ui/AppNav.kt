@@ -183,3 +183,9 @@ fun AppNav(container: AppContainer, modifier: Modifier = Modifier) {
 
 private fun modeOf(wire: String?): StudyMode =
     StudyMode.entries.firstOrNull { it.name == wire } ?: StudyMode.VI_EN
+
+/** The two study modes the hierarchy offers (SuperTask #6). */
+enum class StudyMode(val reviewType: ReviewType, val label: String) {
+    VI_EN(ReviewType.VI_EN, "Việt → Anh"),
+    FLASHCARD(ReviewType.FLASHCARD, "Thẻ ghi nhớ")
+}

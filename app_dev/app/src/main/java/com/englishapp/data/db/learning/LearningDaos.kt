@@ -24,9 +24,6 @@ interface LearningStateDao {
     @Query("SELECT sense_id FROM learning_state WHERE due_at <= :now AND review_type = :reviewType ORDER BY due_at LIMIT :limit")
     suspend fun dueSenseIds(now: Long, reviewType: String, limit: Int): List<Long>
 
-    @Query("SELECT DISTINCT sense_id FROM learning_state")
-    suspend fun trackedSenseIds(): List<Long>
-
     @Query("SELECT sense_id FROM learning_state WHERE review_type = :reviewType")
     suspend fun senseIdsForType(reviewType: String): List<Long>
 
@@ -39,12 +36,6 @@ interface ReviewHistoryDao {
 
     @Insert
     suspend fun append(record: ReviewHistoryEntity): Long
-
-    @Query("SELECT COUNT(*) FROM review_history WHERE sense_id = :senseId")
-    suspend fun countFor(senseId: Long): Int
-
-    @Query("SELECT COUNT(*) FROM review_history WHERE sense_id = :senseId AND is_correct = 1")
-    suspend fun correctCountFor(senseId: Long): Int
 
     @Query("SELECT * FROM review_history WHERE sense_id = :senseId ORDER BY answered_at DESC, id DESC LIMIT :limit")
     suspend fun recentFor(senseId: Long, limit: Int): List<ReviewHistoryEntity>

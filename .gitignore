@@ -1,6 +1,9 @@
 # Python pipeline (db_building/) - database build inputs and scratch
 db_building/dataset/dictionary.db
 db_building/dataset/test_vocab.sqlite
+db_building/dataset/wordnet_dictionary/
+db_building/dataset/ref/s
+
 # SQLite sidecars: the pipeline runs in WAL mode, these are not source files
 *.sqlite-wal
 *.sqlite-shm

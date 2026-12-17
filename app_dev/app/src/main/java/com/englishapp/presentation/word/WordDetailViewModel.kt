@@ -2,6 +2,7 @@ package com.englishapp.presentation.word
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.englishapp.domain.model.SenseRelation
 import com.englishapp.domain.model.Word
 import com.englishapp.domain.repository.DictionaryRepository
 import kotlinx.coroutines.CoroutineDispatcher
@@ -16,7 +17,7 @@ data class WordDetailUiState(
     val loading: Boolean = true,
     val word: Word? = null,
     /** senseId -> its display relations. */
-    val relations: Map<Long, List<com.englishapp.domain.model.SenseRelation>> = emptyMap(),
+    val relations: Map<Long, List<SenseRelation>> = emptyMap(),
     val error: String? = null
 )
 

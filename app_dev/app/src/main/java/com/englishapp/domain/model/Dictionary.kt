@@ -102,9 +102,7 @@ data class Lesson(
     val index: Int,
     val senses: List<SenseRef>
 ) {
-    val number: Int get() = index + 1
-    val wordCount: Int get() = senses.size
-    val title: String get() = "Bài $number · $wordCount từ"
+    val title: String get() = "Bài ${index + 1} · ${senses.size} từ"
 }
 
 /** CEFR levels, easiest first — the drill-down order under a context. */

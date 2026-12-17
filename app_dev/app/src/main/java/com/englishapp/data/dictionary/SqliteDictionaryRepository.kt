@@ -140,16 +140,9 @@ class SqliteDictionaryRepository(
     override suspend fun firstSenses(limit: Int, offset: Int): List<SenseRef> = withContext(io) {
         if (limit <= 0) return@withContext emptyList()
         db.rawQuery(
-            "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order, s.cefr " +
-                "FROM senses s JOIN words w ON w.id = s.word_id " +
-                "ORDER BY w.word, s.sense_order, s.id LIMIT ? OFFSET ?",
+            "$SENSE_SELECT ORDER BY w.word, s.sense_order, s.id LIMIT ? OFFSET ?",
             arrayOf(limit.toString(), offset.toString())
-        ).collect {
-            SenseRef(
-                it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
-                it.getString(4), it.getInt(5), it.getString(6)
-            )
-        }
+        ).collect(toSenseRef)
     }
 
     override suspend fun aliases(senseId: Long): List<SenseAlias> = withContext(io) {
@@ -162,15 +155,9 @@ class SqliteDictionaryRepository(
 
     override suspend fun senseById(senseId: Long): SenseRef? = withContext(io) {
         db.rawQuery(
-            "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order, s.cefr " +
-                "FROM senses s JOIN words w ON w.id = s.word_id WHERE s.id = ?",
+            "$SENSE_SELECT WHERE s.id = ?",
             arrayOf(senseId.toString())
-        ).firstOrNull {
-            SenseRef(
-                it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
-                it.getString(4), it.getInt(5), it.getString(6)
-            )
-        }
+        ).firstOrNull(toSenseRef)
     }
 
     override suspend fun relations(senseId: Long): List<SenseRelation> = withContext(io) {
@@ -184,19 +171,11 @@ class SqliteDictionaryRepository(
     override suspend fun sensesByContextAndLevel(contextId: Long, cefr: String): List<SenseRef> =
         withContext(io) {
             db.rawQuery(
-                "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, s.sense_order, s.cefr " +
-                    "FROM senses s " +
-                    "JOIN words w ON w.id = s.word_id " +
-                    "JOIN sense_contexts sc ON sc.sense_id = s.id " +
+                "$SENSE_SELECT JOIN sense_contexts sc ON sc.sense_id = s.id " +
                     "WHERE sc.context_id = ? AND s.cefr = ? " +
                     "ORDER BY w.word, s.sense_order, s.id",
                 arrayOf(contextId.toString(), cefr)
-            ).collect {
-                SenseRef(
-                    it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
-                    it.getString(4), it.getInt(5), it.getString(6)
-                )
-            }
+            ).collect(toSenseRef)
         }
 
     override suspend fun levelCountsForContext(contextId: Long): Map<String, Int> = withContext(io) {
@@ -269,6 +248,10 @@ class SqliteDictionaryRepository(
         """
         const val SEARCH_ORDER = "ORDER BY w.word"
 
+        /** Column list every [SenseRef] query reuses, so a new query cannot drift. */
+        const val SENSE_SELECT = "SELECT s.id, s.word_id, w.word, s.meaning_vi, s.pos, " +
+            "s.sense_order, s.cefr FROM senses s JOIN words w ON w.id = s.word_id"
+
         val toSummary: (Cursor) -> WordSummary = {
             WordSummary(
                 it.getLong(0),
@@ -278,6 +261,13 @@ class SqliteDictionaryRepository(
                 it.getString(4),
                 it.getInt(5),
                 it.getString(6).orEmpty()
+            )
+        }
+
+        val toSenseRef: (Cursor) -> SenseRef = {
+            SenseRef(
+                it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
+                it.getString(4), it.getInt(5), it.getString(6)
             )
         }
     }

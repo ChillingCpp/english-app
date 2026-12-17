@@ -61,37 +61,29 @@ class ReviewViewModel(
     private var started = false
 
     /** Review batch: due cards first, then unseen senses. */
-    fun start(reviewType: ReviewType) {
-        if (started) return
-        started = true
-        viewModelScope.launch {
-            _state.update { it.copy(loading = true, error = null) }
-            val items = withContext(io) {
-                runCatching { service.buildQueue(QueueConfig(reviewType, dueLimit, newLimit)) }
-            }
-            items.onSuccess { present(it) }
-                .onFailure { _state.update { s -> s.copy(loading = false, error = it.message) } }
-        }
+    fun start(reviewType: ReviewType) = begin {
+        service.buildQueue(QueueConfig(reviewType, dueLimit, newLimit))
     }
 
     /** Lesson: the words are already chosen and already shuffled by the service. */
     fun startLesson(contextId: Long, cefr: String, lessonIndex: Int, reviewType: ReviewType) {
-        if (started) return
-        started = true
-        val studyService = study
-        if (studyService == null) {
+        val service = study
+        if (service == null) {
             _state.update { it.copy(loading = false, error = "Thiếu dịch vụ bài học") }
             return
         }
+        begin { service.startLesson(contextId, cefr, lessonIndex, reviewType) }
+    }
+
+    /** Runs [load] once, so recomposition can never rebuild the same session. */
+    private fun begin(load: suspend () -> List<ReviewItem>) {
+        if (started) return
+        started = true
         viewModelScope.launch {
             _state.update { it.copy(loading = true, error = null) }
-            val items = withContext(io) {
-                runCatching {
-                    studyService.startLesson(contextId, cefr, lessonIndex, reviewType)
-                }
-            }
-            items.onSuccess { present(it) }
-                .onFailure { _state.update { s -> s.copy(loading = false, error = it.message) } }
+            withContext(io) { runCatching { load() } }
+                .onSuccess { present(it) }
+                .onFailure { e -> _state.update { it.copy(loading = false, error = e.message) } }
         }
     }
 

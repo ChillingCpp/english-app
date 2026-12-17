@@ -14,7 +14,7 @@ class Sm2SchedulerTest {
     private val day = 86_400_000L
 
     private fun review(state: com.englishapp.domain.model.LearningState, rating: Rating) =
-        scheduler.nextState(state, ReviewResult(rating != Rating.AGAIN, rating), now)
+        scheduler.nextState(state, ReviewResult(rating), now)
 
     private fun fresh() = scheduler.newFor(7L, ReviewType.VI_EN, now)
 

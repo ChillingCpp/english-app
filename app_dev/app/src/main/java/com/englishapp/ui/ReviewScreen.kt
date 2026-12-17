@@ -155,11 +155,7 @@ private fun ReviewCard(item: ReviewItem, revealed: Boolean) {
             modifier = Modifier.padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            val prompt = when (item.reviewType) {
-                ReviewType.CONTEXT_EN -> item.cloze ?: item.promptText
-                else -> item.promptText
-            }
-            Text(prompt, style = MaterialTheme.typography.headlineSmall)
+            Text(item.promptText, style = MaterialTheme.typography.headlineSmall)
             if (item.reviewType == ReviewType.FLASHCARD && revealed) {
                 Text(item.meaningVi, style = MaterialTheme.typography.titleMedium)
             }

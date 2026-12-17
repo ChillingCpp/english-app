@@ -13,8 +13,7 @@ data class ReviewItem(
     val isNew: Boolean,
     val promptText: String,
     val answer: AnswerSet,
-    val exampleId: Long? = null,
-    val cloze: String? = null
+    val exampleId: Long? = null
 )
 
 /** Session caps (Spec §18). There is no global fixed daily cap — the caller decides. */

@@ -40,21 +40,23 @@ class DefaultReviewService(
         val queued = HashSet<Long>()
 
         for (senseId in learning.dueSenseIds(now, config.reviewType, config.dueLimit)) {
-            if (!queued.add(senseId)) continue
-            itemFor(senseId, config.reviewType, isNew = false)?.let(items::add)
+            if (queued.add(senseId)) itemFor(senseId, config.reviewType, isNew = false)?.let(items::add)
         }
 
         if (config.newLimit > 0) {
             val tracked = learning.trackedSenseIds(config.reviewType)
+            var newCount = 0
             var offset = 0
-            while (items.count { it.isNew } < config.newLimit) {
+            while (newCount < config.newLimit) {
                 val page = dictionary.firstSenses(PAGE_SIZE, offset)
                 if (page.isEmpty()) break
                 for (ref in page) {
-                    if (items.count { it.isNew } >= config.newLimit) break
+                    if (newCount >= config.newLimit) break
                     if (ref.senseId in tracked || !queued.add(ref.senseId)) continue
-                    itemFor(ref.senseId, config.reviewType, isNew = true, ref = ref)
-                        ?.let(items::add)
+                    itemFor(ref.senseId, config.reviewType, isNew = true, ref = ref)?.let {
+                        items += it
+                        newCount++
+                    }
                 }
                 offset += PAGE_SIZE
             }
@@ -90,7 +92,7 @@ class DefaultReviewService(
             rating = submission.selfRating ?: RatingPolicy.fromTiming(isCorrect, retrievalMs)
         }
 
-        val result = ReviewResult(isCorrect, rating, retrievalMs)
+        val result = ReviewResult(rating)
         val normalized = submission.userAnswer?.let(evaluator::normalize)
 
         return learning.transaction {
@@ -172,8 +174,7 @@ class DefaultReviewService(
             isNew = isNew,
             promptText = prompt,
             answer = answer,
-            exampleId = example?.id,
-            cloze = example?.blankSentence
+            exampleId = example?.id
         )
     }
 

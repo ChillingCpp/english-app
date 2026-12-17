@@ -27,12 +27,7 @@ import com.englishapp.domain.model.ContextCount
 import com.englishapp.domain.model.ReviewType
 import com.englishapp.presentation.home.HomeViewModel
 
-/** The two study modes the hierarchy offers (SuperTask #6). */
-enum class StudyMode(val reviewType: ReviewType, val label: String) {
-    VI_EN(ReviewType.VI_EN, "Việt → Anh"),
-    FLASHCARD(ReviewType.FLASHCARD, "Thẻ ghi nhớ")
-}
-
+/** Home dashboard: dictionary stats, today's review batch, and the topic list. */
 @Composable
 fun HomeScreen(
     viewModel: HomeViewModel,
@@ -133,11 +128,4 @@ private fun ContextRow(context: ContextCount, onClick: () -> Unit) {
             }
         }
     }
-}
-
-private fun modeName(type: ReviewType): String = when (type) {
-    ReviewType.FLASHCARD -> "Thẻ"
-    ReviewType.EN_VI -> "Anh→Việt"
-    ReviewType.VI_EN -> "Việt→Anh"
-    ReviewType.CONTEXT_EN -> "Điền từ"
 }

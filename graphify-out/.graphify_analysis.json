@@ -1,0 +1,1298 @@
+{
+  "communities": {
+    "0": {
+      "label": "Review Modes & Rating",
+      "cohesion": 0.07451923076923077,
+      "size": 65,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_evaluation_defaultanswerevaluator",
+        "app_dev_app_src_main_java_com_englishapp_data_evaluation_defaultanswerevaluator_defaultanswerevaluator",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_duecount",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_duesenseids",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_history",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_state",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_trackedcount",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_trackedsenseids",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_transaction",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_tomodel",
+        "app_dev_app_src_main_java_com_englishapp_data_review_defaultreviewservice",
+        "app_dev_app_src_main_java_com_englishapp_data_review_defaultreviewservice_defaultreviewservice",
+        "app_dev_app_src_main_java_com_englishapp_data_review_defaultreviewservice_defaultreviewservice_buildqueue",
+        "app_dev_app_src_main_java_com_englishapp_data_review_defaultreviewservice_defaultreviewservice_itemfor",
+        "app_dev_app_src_main_java_com_englishapp_data_review_defaultreviewservice_defaultreviewservice_meaningalternatives",
+        "app_dev_app_src_main_java_com_englishapp_data_study_defaultstudyservice",
+        "app_dev_app_src_main_java_com_englishapp_data_study_defaultstudyservice_defaultstudyservice",
+        "app_dev_app_src_main_java_com_englishapp_data_study_defaultstudyservice_defaultstudyservice_startlesson",
+        "app_dev_app_src_main_java_com_englishapp_di_appcontainer",
+        "app_dev_app_src_main_java_com_englishapp_di_appcontainer_appcontainer",
+        "app_dev_app_src_main_java_com_englishapp_di_appcontainer_kt_volatile",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_learningstatus_fromwire",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_reviewtype",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_reviewtype_context_en",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_reviewtype_en_vi",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_reviewtype_flashcard",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_reviewtype_fromwire",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_reviewtype_vi_en",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_review_reviewitem",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_duecount",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_duesenseids",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_history",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_state",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_trackedcount",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_trackedsenseids",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_transaction"
+      ]
+    },
+    "1": {
+      "label": "ReviewViewModelTest.kt / SearchViewModelTest.kt / ReviewViewModel.kt",
+      "cohesion": 0.06327683615819209,
+      "size": 60,
+      "members": [
+        "advancetimeby",
+        "advanceuntilidle",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_wordsummary",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_search",
+        "app_dev_app_src_main_java_com_englishapp_presentation_appviewmodelfactory_appviewmodelfactory_create",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_kt_coroutinedispatcher",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_kt_stateflow",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_kt_viewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel_kt_coroutinedispatcher",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel_kt_stateflow",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel_kt_viewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel_searchuistate",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel_searchviewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel_searchviewmodel_onquerychange",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel_searchviewmodel_runsearch",
+        "app_dev_app_src_main_java_com_englishapp_presentation_search_searchviewmodel_searchviewmodel_search",
+        "app_dev_app_src_main_java_com_englishapp_presentation_word_worddetailviewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_word_worddetailviewmodel_kt_coroutinedispatcher",
+        "app_dev_app_src_main_java_com_englishapp_presentation_word_worddetailviewmodel_kt_stateflow",
+        "app_dev_app_src_main_java_com_englishapp_presentation_word_worddetailviewmodel_kt_viewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_word_worddetailviewmodel_worddetailviewmodel",
+        "app_dev_app_src_main_java_com_englishapp_ui_searchscreen_kt_composable",
+        "app_dev_app_src_main_java_com_englishapp_ui_searchscreen_searchscreen",
+        "app_dev_app_src_main_java_com_englishapp_ui_searchscreen_wordrow",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_kt_experimentalcoroutinesapi",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_kt_after",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_kt_before",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_kt_experimentalcoroutinesapi",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_kt_optin",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_kt_test",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_a_blank_query_clears_results_without_touching_the_repository",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_search",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_hit",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_only_the_last_keystroke_within_the_debounce_window_searches"
+      ]
+    },
+    "2": {
+      "label": "Review Session Flow",
+      "cohesion": 0.09209039548022599,
+      "size": 60,
+      "members": [
+        "alignment",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewuistate",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel_next",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel_oninputchange",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel_present",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel_reveal",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel_start",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel_startlesson",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel_submit",
+        "app_dev_app_src_main_java_com_englishapp_ui_homescreen",
+        "app_dev_app_src_main_java_com_englishapp_ui_homescreen_contextrow",
+        "app_dev_app_src_main_java_com_englishapp_ui_homescreen_homescreen",
+        "app_dev_app_src_main_java_com_englishapp_ui_homescreen_kt_composable",
+        "app_dev_app_src_main_java_com_englishapp_ui_homescreen_kt_modifier",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_answerinput",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_answerreveal",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_kt_composable",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_lessonscreen",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_modelabel",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_ratingbuttons",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_reviewcard",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_reviewscaffold",
+        "app_dev_app_src_main_java_com_englishapp_ui_reviewscreen_reviewscreen",
+        "app_dev_app_src_main_java_com_englishapp_ui_searchscreen",
+        "app_dev_app_src_main_java_com_englishapp_ui_studyscreens",
+        "app_dev_app_src_main_java_com_englishapp_ui_worddetailscreen",
+        "arrangement",
+        "button",
+        "card",
+        "circularprogressindicator",
+        "clickable",
+        "collectasstatewithlifecycle",
+        "column",
+        "dp",
+        "fillmaxsize",
+        "fillmaxwidth",
+        "filterchip",
+        "fontweight"
+      ]
+    },
+    "3": {
+      "label": "SM-2 Learning State",
+      "cohesion": 0.09049773755656108,
+      "size": 52,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_save",
+        "app_dev_app_src_main_java_com_englishapp_data_review_defaultreviewservice_defaultreviewservice_submit",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_rating",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_rating_again",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_rating_easy",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_rating_good",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_rating_hard",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_learningstate",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_learningstatus",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_learningstatus_learning",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_learningstatus_new",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_learningstatus_relearning",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_learningstatus_review",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_review",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_review_reviewoutcome",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_review_reviewsubmission",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_save",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_reviewservice",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_reviewservice_reviewservice_submit",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_srsscheduler",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_srsscheduler_reviewresult",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_srsscheduler_srsscheduler",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_srsscheduler_srsscheduler_newfor",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_srsscheduler_srsscheduler_nextstate",
+        "app_dev_app_src_main_java_com_englishapp_domain_srs_sm2scheduler",
+        "app_dev_app_src_main_java_com_englishapp_domain_srs_sm2scheduler_sm2scheduler",
+        "app_dev_app_src_main_java_com_englishapp_domain_srs_sm2scheduler_sm2scheduler_adjustease",
+        "app_dev_app_src_main_java_com_englishapp_domain_srs_sm2scheduler_sm2scheduler_newfor",
+        "app_dev_app_src_main_java_com_englishapp_domain_srs_sm2scheduler_sm2scheduler_nextstate",
+        "app_dev_app_src_main_java_com_englishapp_domain_srs_sm2scheduler_sm2scheduler_quality",
+        "app_dev_app_src_main_java_com_englishapp_domain_srs_sm2scheduler_sm2scheduler_ratingfactor",
+        "app_dev_app_src_main_java_com_englishapp_domain_srs_sm2scheduler_sm2scheduler_round2",
+        "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel_rate",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakelearning_save",
+        "app_dev_app_src_test_java_com_englishapp_domain_srs_sm2schedulertest",
+        "app_dev_app_src_test_java_com_englishapp_domain_srs_sm2schedulertest_kt_com",
+        "app_dev_app_src_test_java_com_englishapp_domain_srs_sm2schedulertest_kt_test",
+        "app_dev_app_src_test_java_com_englishapp_domain_srs_sm2schedulertest_sm2schedulertest",
+        "app_dev_app_src_test_java_com_englishapp_domain_srs_sm2schedulertest_sm2schedulertest_ease_never_drops_below_the_floor"
+      ]
+    },
+    "4": {
+      "label": "AppNav.kt / AppNav() / StudyBrowseViewModel.kt",
+      "cohesion": 0.06859903381642513,
+      "size": 46,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_study_defaultstudyservice_defaultstudyservice_levelcounts",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_levelcountsforcontext",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_studyservice_studyservice_levelcounts",
+        "app_dev_app_src_main_java_com_englishapp_presentation_appviewmodelfactory",
+        "app_dev_app_src_main_java_com_englishapp_presentation_appviewmodelfactory_appviewmodelfactory",
+        "app_dev_app_src_main_java_com_englishapp_presentation_study_studybrowseviewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_study_studybrowseviewmodel_kt_coroutinedispatcher",
+        "app_dev_app_src_main_java_com_englishapp_presentation_study_studybrowseviewmodel_kt_stateflow",
+        "app_dev_app_src_main_java_com_englishapp_presentation_study_studybrowseviewmodel_kt_viewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_study_studybrowseviewmodel_studybrowseuistate",
+        "app_dev_app_src_main_java_com_englishapp_presentation_study_studybrowseviewmodel_studybrowseviewmodel",
+        "app_dev_app_src_main_java_com_englishapp_presentation_study_studybrowseviewmodel_studybrowseviewmodel_loadlessons",
+        "app_dev_app_src_main_java_com_englishapp_presentation_study_studybrowseviewmodel_studybrowseviewmodel_loadlevels",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_appnav",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_kt_composable",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_kt_modifier",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_modeof",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_routes",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_routes_lesson",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_routes_lessons",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_routes_levels",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_routes_review",
+        "app_dev_app_src_main_java_com_englishapp_ui_appnav_routes_word",
+        "app_dev_app_src_main_java_com_englishapp_ui_homescreen_studymode",
+        "app_dev_app_src_main_java_com_englishapp_ui_homescreen_studymode_flashcard",
+        "app_dev_app_src_main_java_com_englishapp_ui_homescreen_studymode_vi_en",
+        "app_dev_app_src_main_java_com_englishapp_ui_studyscreens_kt_composable",
+        "app_dev_app_src_main_java_com_englishapp_ui_studyscreens_lessonlistscreen",
+        "app_dev_app_src_main_java_com_englishapp_ui_studyscreens_lessonrow",
+        "app_dev_app_src_main_java_com_englishapp_ui_studyscreens_levelscreen",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_levelcountsforcontext",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_levelcountsforcontext",
+        "cefr_levels",
+        "factory",
+        "mutablestateof",
+        "navargument",
+        "navhost",
+        "navtype",
+        "remember"
+      ]
+    },
+    "5": {
+      "label": "RoomLearningRepositoryTest.kt / SqliteDictionaryRepositoryTest / ReviewRecord",
+      "cohesion": 0.08888888888888889,
+      "size": 45,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_roomlearningrepository_record",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_learning_reviewrecord",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_learningrepository_learningrepository_record",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_kt_test",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_kt_volatile",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_contextbyid_and_allcontexts_read_the_topic_labels",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_counts_match_the_shipped_build",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_dictionary_version_is_read_from_db_metadata",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_getexamples_joins_accepted_answers_onto_the_owning_example",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_getexamples_returns_empty_for_an_absent_sense",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_getword_is_case_insensitive_and_tolerates_surrounding_spaces",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_getword_loads_senses_with_their_contexts",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_getword_returns_null_for_a_word_outside_the_dictionary",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_search_escapes_like_wildcards",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_search_finds_an_exact_word_first",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_search_is_case_insensitive",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_search_prefix_returns_every_match_and_keeps_the_exact_word_first",
+        "app_dev_app_src_test_java_com_englishapp_data_dictionary_sqlitedictionaryrepositorytest_sqlitedictionaryrepositorytest_search_returns_empty_for_an_unknown_query",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_a_pair_without_a_row_is_new",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_due_count_ignores_rows_scheduled_in_the_future",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_due_sense_ids_are_filtered_by_review_type",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_due_sense_ids_are_ordered_by_deadline_and_capped",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_history_is_appended_and_read_newest_first",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_history_of_another_sense_is_not_returned",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_history_rows_are_never_rewritten",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_kt_after",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_kt_before",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_kt_test",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_review_types_and_senses_are_independent",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_saved_state_round_trips_every_field",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_saving_the_same_pair_twice_updates_instead_of_duplicating",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_setup",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_stateof",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_teardown",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakelearning_record",
+        "assertnotnull",
+        "assertnull"
+      ]
+    },
+    "6": {
+      "label": "Room Learning Database",
+      "cohesion": 0.09024390243902439,
+      "size": 41,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao_duecount",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao_duecountfortype",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao_duesenseids",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao_get",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao_senseidsfortype",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao_trackedcount",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao_trackedsenseids",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_learningstatedao_upsert",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_reviewhistorydao",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_reviewhistorydao_append",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_reviewhistorydao_correctcountfor",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_reviewhistorydao_countfor",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdaos_reviewhistorydao_recentfor",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdatabase",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdatabase_kt_volatile",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdatabase_learningdatabase",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdatabase_learningdatabase_build",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdatabase_learningdatabase_get",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdatabase_learningdatabase_learningstatedao",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdatabase_learningdatabase_openfortest",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningdatabase_learningdatabase_reviewhistorydao",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningentities",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningentities_learningstateentity",
+        "app_dev_app_src_main_java_com_englishapp_data_db_learning_learningentities_reviewhistoryentity",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository",
+        "app_dev_app_src_main_java_com_englishapp_data_learning_roomlearningrepository_toentity",
+        "app_dev_app_src_test_java_com_englishapp_data_learning_roomlearningrepositorytest_open",
+        "columninfo",
+        "dao",
+        "database",
+        "entity",
+        "index",
+        "insert",
+        "onconflictstrategy",
+        "primarykey",
+        "query",
+        "room",
+        "roomdatabase"
+      ]
+    },
+    "7": {
+      "label": "Answer Evaluation",
+      "cohesion": 0.14039408866995073,
+      "size": 29,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_evaluation_defaultanswerevaluator_defaultanswerevaluator_evaluate",
+        "app_dev_app_src_main_java_com_englishapp_data_evaluation_defaultanswerevaluator_defaultanswerevaluator_matched",
+        "app_dev_app_src_main_java_com_englishapp_data_evaluation_defaultanswerevaluator_defaultanswerevaluator_normalize",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_answeroutcome",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_answeroutcome_correct",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_answeroutcome_incorrect",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_answerset",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_matchsource",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_matchsource_accepted",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_matchsource_candidate_synonym",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_matchsource_primary",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_matchsource_synonym",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_ratingpolicy",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_evaluation_ratingpolicy_fromtiming",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_answerevaluatorservice",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_answerevaluatorservice_answerevaluatorservice_evaluate",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_answerevaluatorservice_answerevaluatorservice_normalize",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest_accepted_answer_matches",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest_candidate_synonyms_only_match_when_explicitly_enabled",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest_normalize_composes_to_nfc",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest_normalize_keeps_diacritics",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest_normalize_lowercases_trims_and_collapses_whitespace",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest_partial_and_near_misses_are_rejected",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest_primary_match_wins",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_defaultanswerevaluatortest_synonyms_are_ignored_when_allowsynonyms_is_false",
+        "app_dev_app_src_test_java_com_englishapp_data_evaluation_defaultanswerevaluatortest_kt_test"
+      ]
+    },
+    "8": {
+      "label": "sql_query_example.ts / lookupWord() / getStatements()",
+      "cohesion": 0.12987012987012986,
+      "size": 22,
+      "members": [
+        "db_building_dataset_sql_query_example",
+        "db_building_dataset_sql_query_example_dictionarymeaning",
+        "db_building_dataset_sql_query_example_dictionarypronunciation",
+        "db_building_dataset_sql_query_example_dictionaryrelation",
+        "db_building_dataset_sql_query_example_dictionarytranslation",
+        "db_building_dataset_sql_query_example_getdb",
+        "db_building_dataset_sql_query_example_getstatements",
+        "db_building_dataset_sql_query_example_getsuggestions",
+        "db_building_dataset_sql_query_example_getworddata",
+        "db_building_dataset_sql_query_example_languageresult",
+        "db_building_dataset_sql_query_example_lookupresult",
+        "db_building_dataset_sql_query_example_lookupword",
+        "db_building_dataset_sql_query_example_multilookupresult",
+        "db_building_dataset_sql_query_example_normalizevietnamese",
+        "db_building_dataset_sql_query_example_pos_labels",
+        "db_building_dataset_sql_query_example_relation_labels",
+        "db_building_dataset_sql_query_example_sub_pos_labels",
+        "db_building_dataset_sql_test",
+        "ref_better_sqlite3",
+        "ref_lang_labels",
+        "ref_path",
+        "ref_vitest"
+      ]
+    },
+    "9": {
+      "label": "Example Chunk Generation Workflow / Oxford PDF Extraction (5000 entries) / 590 Review Flag Snapshot",
+      "cohesion": 0.10822510822510822,
+      "size": 22,
+      "members": [
+        "db_building_need_review_01_word_extraction_extraction_report_cefr_collapse",
+        "db_building_need_review_01_word_extraction_extraction_report_duplicates_kept",
+        "db_building_need_review_01_word_extraction_extraction_report_pdf_extraction",
+        "db_building_need_review_03_review_flags_readme_flag_snapshot",
+        "db_building_need_review_03_review_flags_readme_no_fake_example_principle",
+        "db_building_need_review_04_next_plan_backend_open_questions_backend_questions",
+        "db_building_need_review_04_next_plan_backend_open_questions_parroto_reference",
+        "db_building_need_review_04_next_plan_backend_open_questions_q5_dictionary_version",
+        "db_building_need_review_04_next_plan_decisions_needed_decision_cefr",
+        "db_building_need_review_04_next_plan_decisions_needed_decision_needs_review",
+        "db_building_need_review_04_next_plan_decisions_needed_decision_words_txt",
+        "db_building_need_review_readme_review_dossier",
+        "db_building_prompts_context_rules_context_label_rules",
+        "db_building_prompts_context_rules_label_vocabulary",
+        "db_building_prompts_context_rules_tsv_index_output",
+        "db_building_prompts_dispatch_template_subagent_dispatch",
+        "db_building_prompts_gen_examples_brief_accepted_answers_rule",
+        "db_building_prompts_gen_examples_brief_banned_template_sentences",
+        "db_building_prompts_gen_examples_brief_blank_sentence_contract",
+        "db_building_prompts_gen_examples_brief_example_chunk_workflow",
+        "db_building_prompts_gen_examples_brief_key_join_rule",
+        "db_building_prompts_gen_examples_brief_review_flag_escape_hatch"
+      ]
+    },
+    "10": {
+      "label": "DefaultReviewServiceTest.kt / QueueConfig / DefaultReviewServiceTest",
+      "cohesion": 0.3333333333333333,
+      "size": 21,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_domain_model_review_queueconfig",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_answer_is_normalised_before_it_is_stored",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_cloze_accepts_the_alternate_answer",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_cloze_cards_are_skipped_when_a_sense_has_no_example",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_correct_typed_answer_advances_the_card_and_is_recorded",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_flashcard_grades_the_self_report_not_the_text",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_meaning_recall_accepts_one_segment_of_a_compound_gloss",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_new_cards_honour_the_new_limit",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_new_cards_skip_senses_already_tracked_for_that_review_type",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_queue",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_queue_puts_due_cards_first_then_unseen_senses",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_service",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_state_and_history_are_both_written_on_submit",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_submit",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_word_recall_accepts_a_verified_synonym_but_meaning_recall_does_not",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_word_recall_cards_carry_the_verified_synonym_tier",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_wrong_answer_relearns_and_counts_a_lapse",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_kt_test",
+        "runblocking"
+      ]
+    },
+    "11": {
+      "label": "Topic Contexts",
+      "cohesion": 0.16374269005847952,
+      "size": 19,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase",
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase_kt_sqlitedatabase",
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase_kt_volatile",
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase_vocabularydatabase",
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase_vocabularydatabase_close",
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase_vocabularydatabase_get",
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase_vocabularydatabase_installifneeded",
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase_vocabularydatabase_open",
+        "app_dev_app_src_main_java_com_englishapp_data_db_vocabularydatabase_vocabularydatabase_raw",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_contextbyid",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_context",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_allcontexts",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_contextbyid",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_allcontexts",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_contextbyid",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_allcontexts",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_contextbyid",
+        "file",
+        "log"
+      ]
+    },
+    "12": {
+      "label": "Sense & Lesson Model",
+      "cohesion": 0.1895424836601307,
+      "size": 18,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_sensebyid",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_sensesbycontextandlevel",
+        "app_dev_app_src_main_java_com_englishapp_data_study_defaultstudyservice_defaultstudyservice_lessons",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_lesson",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_lessonsfrom",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_senseref",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_firstsenses",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_sensebyid",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_sensesbycontextandlevel",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_studyservice",
+        "app_dev_app_src_main_java_com_englishapp_domain_service_studyservice_studyservice_lessons",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_firstsenses",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_sensebyid",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_sensesbycontextandlevel",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_firstsenses",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_sensebyid",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_sensesbycontextandlevel"
+      ]
+    },
+    "13": {
+      "label": "io / sys / pathlib",
+      "cohesion": 0.1830065359477124,
+      "size": 18,
+      "members": [
+        "datetime",
+        "db_building_build_sense_cefr",
+        "db_building_build_sense_cefr_rationale_2",
+        "db_building_build_sense_relations",
+        "db_building_build_sense_relations_rationale_2",
+        "db_building_build_words_data",
+        "db_building_build_words_data_rationale_2",
+        "db_building_create_vocabulary_db",
+        "db_building_create_vocabulary_db_rationale_2",
+        "db_building_finalize_contexts",
+        "db_building_finalize_contexts_label_sort_key",
+        "db_building_finalize_contexts_rationale_2",
+        "db_building_merge_ctx_runs",
+        "db_building_merge_ctx_runs_rationale_2",
+        "db_building_show",
+        "io",
+        "pathlib",
+        "sys"
+      ]
+    },
+    "14": {
+      "label": "re / import_to_db.py / batch_validation.py",
+      "cohesion": 0.16993464052287582,
+      "size": 18,
+      "members": [
+        "db_building_batch_validation",
+        "db_building_batch_validation_clean_headword",
+        "db_building_batch_validation_has_trailing_sense_digit",
+        "db_building_batch_validation_headword_pattern",
+        "db_building_batch_validation_rationale_2",
+        "db_building_batch_validation_rationale_45",
+        "db_building_batch_validation_rationale_50",
+        "db_building_batch_validation_rationale_60",
+        "db_building_batch_validation_rationale_97",
+        "db_building_batch_validation_validate_example",
+        "db_building_batch_validation_validate_example_quality",
+        "db_building_import_to_db",
+        "db_building_import_to_db_clean_head",
+        "db_building_import_to_db_ctx_id",
+        "db_building_import_to_db_get_source_id",
+        "db_building_import_to_db_rationale_2",
+        "db_building_import_to_db_word_source",
+        "re"
+      ]
+    },
+    "15": {
+      "label": "merge_gen_examples.py / merge_batch() / main()",
+      "cohesion": 0.19607843137254902,
+      "size": 18,
+      "members": [
+        "db_building_batch_validation_rationale_134",
+        "db_building_batch_validation_validate_context_labels",
+        "db_building_merge_gen_examples",
+        "db_building_merge_gen_examples_expected_keys",
+        "db_building_merge_gen_examples_find_chunk_input",
+        "db_building_merge_gen_examples_load_json",
+        "db_building_merge_gen_examples_main",
+        "db_building_merge_gen_examples_merge_batch",
+        "db_building_merge_gen_examples_parse_batch_spec",
+        "db_building_merge_gen_examples_part_items",
+        "db_building_merge_gen_examples_rationale_103",
+        "db_building_merge_gen_examples_rationale_2",
+        "db_building_merge_gen_examples_rationale_260",
+        "db_building_merge_gen_examples_rationale_76",
+        "db_building_merge_gen_examples_rationale_86",
+        "db_building_merge_gen_examples_update_review_flags",
+        "db_building_merge_gen_examples_validate_part",
+        "os"
+      ]
+    },
+    "16": {
+      "label": "SQLite Dictionary Access",
+      "cohesion": 0.22058823529411764,
+      "size": 17,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_collect",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_kt_coroutinedispatcher",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_kt_sqlitedatabase",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_acceptedanswersfor",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_allcontexts",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_contextsfor",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_escapelike",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_examplerow",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_firstsenses",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_getexamples",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_levelcountsforcontext",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_placeholders",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_search",
+        "cursor",
+        "withcontext"
+      ]
+    },
+    "17": {
+      "label": "ReviewViewModelTest / FakeService / .viewModel()",
+      "cohesion": 0.3088235294117647,
+      "size": 17,
+      "members": [
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_kt_after",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_kt_before",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_kt_optin",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_kt_test",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_an_empty_queue_finishes_immediately",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_double_rate_only_records_once",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_fakeservice",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_flashcard_reveals_then_sends_a_self_rating_without_user_text",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_item",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_next_clears_the_answer_and_finishes_on_the_last_card",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_setup",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_start_builds_the_queue_and_stamps_the_card",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_start_is_idempotent_so_recomposition_cannot_rebuild_the_session",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_teardown",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_typed_submit_reveals_and_the_learner_s_rating_is_what_gets_persisted",
+        "app_dev_app_src_test_java_com_englishapp_presentation_review_reviewviewmodeltest_reviewviewmodeltest_viewmodel"
+      ]
+    },
+    "18": {
+      "label": "Learning State / SRS Engine (UI-independent) / Testing Requirements",
+      "cohesion": 0.18095238095238095,
+      "size": 15,
+      "members": [
+        "agents_app_container",
+        "agents_lazy_learning_state",
+        "app_dev_english_learning_app_implementation_specification_answer_normalization",
+        "app_dev_english_learning_app_implementation_specification_definition_of_done",
+        "app_dev_english_learning_app_implementation_specification_layered_architecture",
+        "app_dev_english_learning_app_implementation_specification_learning_state",
+        "app_dev_english_learning_app_implementation_specification_retrieval_time",
+        "app_dev_english_learning_app_implementation_specification_review_history",
+        "app_dev_english_learning_app_implementation_specification_review_selection",
+        "app_dev_english_learning_app_implementation_specification_sm2_algorithm",
+        "app_dev_english_learning_app_implementation_specification_spaced_repetition_engine",
+        "app_dev_english_learning_app_implementation_specification_testing_requirements",
+        "parroto_learning_status",
+        "supertask_four_level_rating",
+        "supertask_review_batch_50"
+      ]
+    },
+    "19": {
+      "label": "App Shell & Navigation",
+      "cohesion": 0.17142857142857143,
+      "size": 15,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_di_appcontainer_appcontainer_install",
+        "app_dev_app_src_main_java_com_englishapp_mainactivity",
+        "app_dev_app_src_main_java_com_englishapp_mainactivity_mainactivity",
+        "app_dev_app_src_main_java_com_englishapp_mainactivity_mainactivity_oncreate",
+        "app_dev_app_src_main_java_com_englishapp_ui_theme_theme",
+        "app_dev_app_src_main_java_com_englishapp_ui_theme_theme_englishapptheme",
+        "app_dev_app_src_main_java_com_englishapp_ui_theme_theme_kt_composable",
+        "bundle",
+        "componentactivity",
+        "darkcolorscheme",
+        "enableedgetoedge",
+        "issystemindarktheme",
+        "lightcolorscheme",
+        "scaffold",
+        "setcontent"
+      ]
+    },
+    "20": {
+      "label": "build_entry_ref.py / main() / sqlite3",
+      "cohesion": 0.2571428571428571,
+      "size": 15,
+      "members": [
+        "csv",
+        "db_building_build_entry_ref",
+        "db_building_build_entry_ref_apos",
+        "db_building_build_entry_ref_base_key",
+        "db_building_build_entry_ref_build_word_index",
+        "db_building_build_entry_ref_load_curation",
+        "db_building_build_entry_ref_load_entries",
+        "db_building_build_entry_ref_main",
+        "db_building_build_entry_ref_parse_cefr",
+        "db_building_build_entry_ref_parse_pos",
+        "db_building_build_entry_ref_pick_sense",
+        "db_building_build_entry_ref_rationale_2",
+        "db_building_build_entry_ref_rationale_68",
+        "db_building_build_entry_ref_resolve_word",
+        "sqlite3"
+      ]
+    },
+    "21": {
+      "label": "validate_batches.py / compare_batch() / main()",
+      "cohesion": 0.23076923076923078,
+      "size": 14,
+      "members": [
+        "argparse",
+        "collections",
+        "db_building_validate_batches",
+        "db_building_validate_batches_compare_batch",
+        "db_building_validate_batches_compare_batch_add",
+        "db_building_validate_batches_cross_word_duplicates",
+        "db_building_validate_batches_finish",
+        "db_building_validate_batches_load_json",
+        "db_building_validate_batches_main",
+        "db_building_validate_batches_parse_batch_spec",
+        "db_building_validate_batches_quality_code",
+        "db_building_validate_batches_rationale_2",
+        "db_building_validate_batches_rationale_242",
+        "db_building_validate_batches_rationale_88"
+      ]
+    },
+    "22": {
+      "label": "FakeDictionary / Example / SenseAlias",
+      "cohesion": 0.23076923076923078,
+      "size": 13,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_aliases",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_example",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_sensealias",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_aliases",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_getexamples",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_aliases",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_getexamples",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_search",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_sorted",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_aliases",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_getexamples"
+      ]
+    },
+    "23": {
+      "label": "Word / .getWord() / Sense",
+      "cohesion": 0.24358974358974358,
+      "size": 13,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_getword",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_head",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_sense",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_word",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_getword",
+        "app_dev_app_src_main_java_com_englishapp_presentation_word_worddetailviewmodel_kt_com",
+        "app_dev_app_src_main_java_com_englishapp_presentation_word_worddetailviewmodel_worddetailuistate",
+        "app_dev_app_src_main_java_com_englishapp_presentation_word_worddetailviewmodel_worddetailviewmodel_load",
+        "app_dev_app_src_main_java_com_englishapp_ui_worddetailscreen_kt_composable",
+        "app_dev_app_src_main_java_com_englishapp_ui_worddetailscreen_sensecard",
+        "app_dev_app_src_main_java_com_englishapp_ui_worddetailscreen_worddetailscreen",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_getword",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_getword"
+      ]
+    },
+    "24": {
+      "label": "json / make_gen_chunks.py / main()",
+      "cohesion": 0.2727272727272727,
+      "size": 12,
+      "members": [
+        "db_building_make_gen_chunks",
+        "db_building_make_gen_chunks_build_chunks",
+        "db_building_make_gen_chunks_chunk_payload",
+        "db_building_make_gen_chunks_examples_needed",
+        "db_building_make_gen_chunks_main",
+        "db_building_make_gen_chunks_output_is_complete",
+        "db_building_make_gen_chunks_parse_batch_spec",
+        "db_building_make_gen_chunks_rationale_2",
+        "db_building_make_gen_chunks_rationale_58",
+        "db_building_make_gen_chunks_rationale_63",
+        "db_building_make_gen_chunks_rationale_85",
+        "json"
+      ]
+    },
+    "25": {
+      "label": "Sense Model / vocabulary.sqlite Schema / Accepted Answers (validated set)",
+      "cohesion": 0.23636363636363636,
+      "size": 11,
+      "members": [
+        "agents_context_runs",
+        "agents_review_flags",
+        "agents_sense_aliases",
+        "agents_vocabulary_sqlite",
+        "app_dev_english_learning_app_implementation_specification_accepted_answers",
+        "app_dev_english_learning_app_implementation_specification_context_model",
+        "app_dev_english_learning_app_implementation_specification_example_model",
+        "app_dev_english_learning_app_implementation_specification_retrieval_breadth",
+        "app_dev_english_learning_app_implementation_specification_sense_model",
+        "supertask_relation_word",
+        "supertask_sense_merging"
+      ]
+    },
+    "26": {
+      "label": "Word Set → Lesson → Card Model / Parroto → Kotlin Port Plan / Learning Hierarchy: mode → context → CEFR → lesson",
+      "cohesion": 0.2,
+      "size": 11,
+      "members": [
+        "agents_entry_ref",
+        "app_dev_english_learning_app_implementation_specification_review_modes",
+        "parroto_five_study_modes",
+        "parroto_ipa",
+        "parroto_lesson_model",
+        "parroto_port_plan",
+        "parroto_review_session",
+        "supertask_cefr_on_sense",
+        "supertask_entry_ref_revert",
+        "supertask_learning_hierarchy",
+        "supertask_relearn_shuffle"
+      ]
+    },
+    "27": {
+      "label": "QueueSeedCounts / firstOrNull() / .counts()",
+      "cohesion": 0.23636363636363636,
+      "size": 11,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_firstornull",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_counts",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_dictionaryversion",
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_scalar",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_queueseedcounts",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_counts",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_dictionaryversion",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_counts",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_dictionaryversion",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_counts",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_dictionaryversion"
+      ]
+    },
+    "28": {
+      "label": "Relational Entity Structure (words/senses/contexts/examples/answers/sources) / Word → Sense → Context → Example Model / SQLite as Source of Truth",
+      "cohesion": 0.24444444444444444,
+      "size": 10,
+      "members": [
+        "db_building_content_generation_task_specification_context_labels",
+        "db_building_content_generation_task_specification_data_integrity",
+        "db_building_content_generation_task_specification_indexing_requirements",
+        "db_building_content_generation_task_specification_migration_tool",
+        "db_building_content_generation_task_specification_relational_entity_structure",
+        "db_building_content_generation_task_specification_scope_boundary",
+        "db_building_content_generation_task_specification_sqlite_source_of_truth",
+        "db_building_content_generation_task_specification_word_sense_context_example",
+        "db_building_docs_project_status_and_handoff_db_audit_table",
+        "db_building_need_review_04_next_plan_backend_design_parroto_reference"
+      ]
+    },
+    "29": {
+      "label": "Dictionary Repository Contract",
+      "cohesion": 0.2,
+      "size": 10,
+      "members": [
+        "db_building_content_generation_task_specification_retrieval_speed_metric",
+        "db_building_docs_project_status_and_handoff_track_b_blocked",
+        "db_building_need_review_04_next_plan_backend_design_dictionary_repository",
+        "db_building_need_review_04_next_plan_backend_design_implementation_log",
+        "db_building_need_review_04_next_plan_backend_design_lazy_learning_state",
+        "db_building_need_review_04_next_plan_backend_design_learning_db_schema",
+        "db_building_need_review_04_next_plan_backend_design_learning_state_table",
+        "db_building_need_review_04_next_plan_backend_design_review_history_table",
+        "db_building_need_review_04_next_plan_backend_design_three_database_artifacts",
+        "db_building_need_review_04_next_plan_project_status_track_b_blocked"
+      ]
+    },
+    "30": {
+      "label": "extract_cefr.py / build() / clean_head()",
+      "cohesion": 0.28888888888888886,
+      "size": 10,
+      "members": [
+        "db_building_extract_cefr",
+        "db_building_extract_cefr_build",
+        "db_building_extract_cefr_clean_head",
+        "db_building_extract_cefr_entries",
+        "db_building_extract_cefr_headword",
+        "db_building_extract_cefr_main",
+        "db_building_extract_cefr_rationale_2",
+        "db_building_extract_cefr_rationale_40",
+        "db_building_extract_cefr_rationale_58",
+        "pypdf"
+      ]
+    },
+    "31": {
+      "label": "build_sense_aliases.py / synset_bag() / tokens()",
+      "cohesion": 0.3055555555555556,
+      "size": 9,
+      "members": [
+        "db_building_build_sense_aliases",
+        "db_building_build_sense_aliases_in_vocab_aliases",
+        "db_building_build_sense_aliases_lemma_name",
+        "db_building_build_sense_aliases_rationale_1",
+        "db_building_build_sense_aliases_rationale_103",
+        "db_building_build_sense_aliases_synset_bag",
+        "db_building_build_sense_aliases_synsets_for",
+        "db_building_build_sense_aliases_tokens",
+        "wn"
+      ]
+    },
+    "32": {
+      "label": "vocabulary.sqlite Schema Contract / needs_review Word Status / Pipeline Completion State (2026-12-13)",
+      "cohesion": 0.25,
+      "size": 9,
+      "members": [
+        "db_building_docs_project_status_and_handoff_pipeline_completion_state",
+        "db_building_need_review_03_review_flags_review_flags_triage_legendary_fix",
+        "db_building_need_review_03_review_flags_review_flags_triage_needs_review_status",
+        "db_building_need_review_03_review_flags_review_flags_triage_product_decision_options",
+        "db_building_need_review_03_review_flags_review_flags_triage_review_flag",
+        "db_building_need_review_04_next_plan_backend_design_content_update_versioning",
+        "db_building_need_review_04_next_plan_backend_design_pre_release_versioning_decision",
+        "db_building_need_review_04_next_plan_backend_design_vocabulary_sqlite_contract",
+        "db_building_need_review_04_next_plan_project_status_pipeline_completion_state"
+      ]
+    },
+    "33": {
+      "label": "Content Generation Pipeline / Example Generation Workflow (chunk → part → merge → validate) / Vocabulary Pipeline (db_building)",
+      "cohesion": 0.25,
+      "size": 8,
+      "members": [
+        "agents_batch_validation",
+        "agents_example_generation",
+        "agents_hard_constraints",
+        "agents_two_project_layout",
+        "agents_vocabulary_pipeline",
+        "app_dev_english_learning_app_implementation_specification_content_generation_pipeline",
+        "app_dev_english_learning_app_implementation_specification_database_versioning",
+        "app_dev_english_learning_app_implementation_specification_offline_packaging"
+      ]
+    },
+    "34": {
+      "label": "Accepted Answers Contract / Answer Evaluation Order / Alias Gating / AnswerEvaluatorService",
+      "cohesion": 0.2857142857142857,
+      "size": 8,
+      "members": [
+        "db_building_content_generation_task_specification_accepted_answers_contract",
+        "db_building_content_generation_task_specification_contextual_active_recall",
+        "db_building_content_generation_task_specification_synonym_handling",
+        "db_building_need_review_04_next_plan_backend_design_answer_evaluation_order",
+        "db_building_need_review_04_next_plan_backend_design_answer_evaluator_service",
+        "db_building_need_review_04_next_plan_backend_design_normalization_rule",
+        "db_building_prompts_example_rules_accepted_answer_strictness",
+        "db_building_prompts_example_rules_blank_sentence_rule"
+      ]
+    },
+    "35": {
+      "label": "Core Product Principle (lightweight, offline-first, context-aware) / AI Is Not a Runtime Dependency / Parroto Information Architecture",
+      "cohesion": 0.3333333333333333,
+      "size": 7,
+      "members": [
+        "agents_ios_constraint",
+        "app_dev_english_learning_app_implementation_specification_core_product_principle",
+        "app_dev_english_learning_app_implementation_specification_no_runtime_ai",
+        "app_dev_english_learning_app_implementation_specification_offline_first",
+        "parroto_gamification",
+        "parroto_information_architecture",
+        "parroto_notebook"
+      ]
+    },
+    "36": {
+      "label": "query_meanings.py / get_word_info() / pick_pronunciation()",
+      "cohesion": 0.2857142857142857,
+      "size": 7,
+      "members": [
+        "db_building_query_meanings",
+        "db_building_query_meanings_get_word_info",
+        "db_building_query_meanings_pick_pronunciation",
+        "db_building_query_meanings_rationale_43",
+        "db_building_query_meanings_rationale_60",
+        "db_building_query_meanings_rationale_81",
+        "db_building_query_meanings_try_query"
+      ]
+    },
+    "37": {
+      "label": "ReviewService / SrsScheduler (SM-2) / Four-level Rating (again/hard/good/easy)",
+      "cohesion": 0.4,
+      "size": 6,
+      "members": [
+        "db_building_need_review_04_next_plan_backend_design_four_level_rating",
+        "db_building_need_review_04_next_plan_backend_design_review_service",
+        "db_building_need_review_04_next_plan_backend_design_review_types",
+        "db_building_need_review_04_next_plan_backend_design_srs_scheduler",
+        "db_building_need_review_04_next_plan_backend_design_testing_plan",
+        "db_building_need_review_04_next_plan_backend_design_transaction_atomicity"
+      ]
+    },
+    "38": {
+      "label": "Repository as Source of Truth / Agent Handoff Protocol / graphify Knowledge Graph",
+      "cohesion": 0.4,
+      "size": 5,
+      "members": [
+        "agents_graphify",
+        "app_dev_english_learning_app_implementation_specification_agent_handoff_protocol",
+        "app_dev_english_learning_app_implementation_specification_git_rules",
+        "app_dev_english_learning_app_implementation_specification_repository_source_of_truth",
+        "app_dev_english_learning_app_implementation_specification_task_state"
+      ]
+    },
+    "39": {
+      "label": "learning.db (separate Room database) / Dictionary Search (SQLite-backed) / Performance Requirements (low memory)",
+      "cohesion": 0.4,
+      "size": 5,
+      "members": [
+        "agents_learning_db",
+        "agents_room_repository_dispatcher",
+        "app_dev_english_learning_app_implementation_specification_dictionary_search",
+        "app_dev_english_learning_app_implementation_specification_performance_requirements",
+        "app_dev_english_learning_app_implementation_specification_word_model"
+      ]
+    },
+    "40": {
+      "label": "ContextCount / .contextsWithCounts() / .contextsWithCounts()",
+      "cohesion": 0.7,
+      "size": 5,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_contextswithcounts",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_contextcount",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_contextswithcounts",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_contextswithcounts",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_contextswithcounts"
+      ]
+    },
+    "41": {
+      "label": "SenseRelation / .relations() / .relations()",
+      "cohesion": 0.7,
+      "size": 5,
+      "members": [
+        "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository_relations",
+        "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_senserelation",
+        "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository_relations",
+        "app_dev_app_src_test_java_com_englishapp_data_review_defaultreviewservicetest_defaultreviewservicetest_fakedictionary_relations",
+        "app_dev_app_src_test_java_com_englishapp_presentation_search_searchviewmodeltest_searchviewmodeltest_fakedictionary_relations"
+      ]
+    },
+    "42": {
+      "label": "install-android-sdk.ps1 / Write-Ok() / Expand-SingleRoot()",
+      "cohesion": 0.6,
+      "size": 5,
+      "members": [
+        "app_dev_tools_install_android_sdk",
+        "app_dev_tools_install_android_sdk_expand_singleroot",
+        "app_dev_tools_install_android_sdk_get_verifiedfile",
+        "app_dev_tools_install_android_sdk_write_ok",
+        "app_dev_tools_install_android_sdk_write_step"
+      ]
+    },
+    "43": {
+      "label": "Quality Gate / status = needs_review / Chunk Workflow (make_gen_chunks → gen_parts → merge → validate) / Batch Processing (50–100 words)",
+      "cohesion": 0.4,
+      "size": 5,
+      "members": [
+        "db_building_content_generation_task_specification_batch_processing",
+        "db_building_content_generation_task_specification_do_not_hallucinate",
+        "db_building_content_generation_task_specification_quality_gate",
+        "db_building_docs_project_status_and_handoff_chunk_workflow",
+        "db_building_need_review_04_next_plan_project_status_chunk_workflow"
+      ]
+    },
+    "44": {
+      "label": "Sense Identification Rules / Vietnamese Meaning Rule / UTF-8 stdout Rule (cp1252 crash)",
+      "cohesion": 0.4,
+      "size": 5,
+      "members": [
+        "db_building_content_generation_task_specification_sense_identification_rule",
+        "db_building_content_generation_task_specification_vietnamese_meaning_rule",
+        "db_building_docs_project_status_and_handoff_utf8_stdout_rule",
+        "db_building_need_review_04_next_plan_project_status_utf8_stdout_rule",
+        "db_building_prompts_example_rules_sense_merge_rule"
+      ]
+    },
+    "45": {
+      "label": "Repo Cleanup Ledger & 4-Step Next Plan / Do-Not-Delete Tracked Set / Safe-to-Delete Scratch Set",
+      "cohesion": 0.4,
+      "size": 5,
+      "members": [
+        "db_building_need_review_04_next_plan_cleanup_ledger_cleanup_plan",
+        "db_building_need_review_04_next_plan_cleanup_ledger_keep_tracked_set",
+        "db_building_need_review_04_next_plan_cleanup_ledger_safe_delete_scratch",
+        "db_building_need_review_04_next_plan_cleanup_ledger_stale_docs_fix",
+        "db_building_need_review_04_next_plan_decisions_needed_decision_delete_files"
+      ]
+    },
+    "46": {
+      "label": "gradlew / gradlew script / die()",
+      "cohesion": 0.8333333333333334,
+      "size": 4,
+      "members": [
+        "app_dev_gradlew",
+        "app_dev_gradlew__entry",
+        "app_dev_gradlew_die",
+        "app_dev_gradlew_warn"
+      ]
+    },
+    "47": {
+      "label": "Example Sentence Requirements / Example Count Targets (2–3 / 3–5) / Example Selection Priority",
+      "cohesion": 0.6666666666666666,
+      "size": 4,
+      "members": [
+        "db_building_content_generation_task_specification_example_count_target",
+        "db_building_content_generation_task_specification_example_selection_priority",
+        "db_building_content_generation_task_specification_example_sentence_requirements",
+        "db_building_docs_project_status_and_handoff_banned_template_sentences"
+      ]
+    },
+    "48": {
+      "label": "Flag Category Taxonomy / Archaic/Obsolete Flag Category (301 senses) / Duplicate/Near-duplicate Gloss Category (62 senses)",
+      "cohesion": 0.6666666666666666,
+      "size": 3,
+      "members": [
+        "db_building_need_review_03_review_flags_review_flags_triage_archaic_obsolete",
+        "db_building_need_review_03_review_flags_review_flags_triage_duplicate_gloss",
+        "db_building_need_review_03_review_flags_review_flags_triage_flag_category_taxonomy"
+      ]
+    },
+    "49": {
+      "label": "app/build.gradle.kts / jvmtarget",
+      "cohesion": 1.0,
+      "size": 2,
+      "members": [
+        "app_dev_app_build_gradle",
+        "jvmtarget"
+      ]
+    },
+    "50": {
+      "label": "app_dev/build.gradle.kts",
+      "cohesion": 1.0,
+      "size": 1,
+      "members": [
+        "app_dev_build_gradle"
+      ]
+    },
+    "51": {
+      "label": "settings.gradle.kts",
+      "cohesion": 1.0,
+      "size": 1,
+      "members": [
+        "app_dev_settings_gradle"
+      ]
+    },
+    "52": {
+      "label": "env.ps1",
+      "cohesion": 1.0,
+      "size": 1,
+      "members": [
+        "app_dev_tools_env"
+      ]
+    },
+    "53": {
+      "label": "Source and Provenance",
+      "cohesion": 1.0,
+      "size": 1,
+      "members": [
+        "db_building_content_generation_task_specification_source_provenance"
+      ]
+    }
+  },
+  "god_nodes": [
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_domain_model_learning_reviewtype",
+      "label": "ReviewType",
+      "degree": 57
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_domain_repository_dictionaryrepository_dictionaryrepository",
+      "label": "DictionaryRepository",
+      "degree": 33
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_data_dictionary_sqlitedictionaryrepository_sqlitedictionaryrepository",
+      "label": "SqliteDictionaryRepository",
+      "degree": 30
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_domain_model_review_reviewitem",
+      "label": "ReviewItem",
+      "degree": 30
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_domain_model_review_queueconfig",
+      "label": "QueueConfig",
+      "degree": 26
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_senseref",
+      "label": "SenseRef",
+      "degree": 25
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_domain_model_dictionary_context",
+      "label": "Context",
+      "degree": 24
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_domain_model_learning_learningstate",
+      "label": "LearningState",
+      "degree": 24
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_presentation_review_reviewviewmodel_reviewviewmodel",
+      "label": "ReviewViewModel",
+      "degree": 24
+    },
+    {
+      "id": "app_dev_app_src_main_java_com_englishapp_di_appcontainer_appcontainer",
+      "label": "AppContainer",
+      "degree": 22
+    }
+  ],
+  "surprising_connections": [
+    {
+      "source": "CEFR Belongs to Sense, Not Word",
+      "target": "Sense Model",
+      "source_files": [
+        "SuperTask.md",
+        "app_dev/English Learning App — Implementation Specification.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities; peripheral node `CEFR Belongs to Sense, Not Word` unexpectedly reaches hub `Sense Model`"
+    },
+    {
+      "source": "iOS Is Impossible on Windows/Linux",
+      "target": "Core Product Principle (lightweight, offline-first, context-aware)",
+      "source_files": [
+        "AGENTS.md",
+        "app_dev/English Learning App — Implementation Specification.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `iOS Is Impossible on Windows/Linux` unexpectedly reaches hub `Core Product Principle (lightweight, offline-first, context-aware)`"
+    },
+    {
+      "source": "Gamification Layer (streak, quests, leaderboard, 11 games)",
+      "target": "Core Product Principle (lightweight, offline-first, context-aware)",
+      "source_files": [
+        "parroto.md",
+        "app_dev/English Learning App — Implementation Specification.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `Gamification Layer (streak, quests, leaderboard, 11 games)` unexpectedly reaches hub `Core Product Principle (lightweight, offline-first, context-aware)`"
+    },
+    {
+      "source": "entry_ref (one canonical sense per Oxford entry)",
+      "target": "Sense Model",
+      "source_files": [
+        "AGENTS.md",
+        "app_dev/English Learning App — Implementation Specification.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "review_flags.json Flagged-Sense Policy",
+      "target": "Sense Model",
+      "source_files": [
+        "AGENTS.md",
+        "app_dev/English Learning App — Implementation Specification.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `review_flags.json Flagged-Sense Policy` unexpectedly reaches hub `Sense Model`"
+    }
+  ],
+  "suggested_questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `ReviewType` connect `ReviewType / DictionaryRepository / ReviewItem` to `ReviewViewModelTest.kt / SearchViewModelTest.kt / ReviewViewModel.kt`, `ReviewScreen.kt / HomeScreen.kt / SearchScreen.kt`, `LearningState / Rating / .submit()`, `AppNav.kt / AppNav() / StudyBrowseViewModel.kt`, `RoomLearningRepositoryTest.kt / SqliteDictionaryRepositoryTest / ReviewRecord`, `LearningDatabase / RoomLearningRepository.kt / LearningStateDao`, `DefaultReviewServiceTest.kt / QueueConfig / DefaultReviewServiceTest`, `SenseRef / Dictionary.kt / Lesson`, `ReviewViewModelTest / FakeService / .viewModel()`?",
+      "why": "High betweenness centrality (0.089) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `PRIMARY`, `ACCEPTED`, `SYNONYM` to the rest of the system?",
+      "why": "52 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `ReviewType / DictionaryRepository / ReviewItem` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07451923076923077 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `DictionaryRepository` connect `ReviewType / DictionaryRepository / ReviewItem` to `ReviewViewModelTest.kt / SearchViewModelTest.kt / ReviewViewModel.kt`, `AppNav.kt / AppNav() / StudyBrowseViewModel.kt`, `ContextCount / .contextsWithCounts() / .contextsWithCounts()`, `SenseRelation / .relations() / .relations()`, `DefaultReviewServiceTest.kt / QueueConfig / DefaultReviewServiceTest`, `Context / VocabularyDatabase / VocabularyDatabase.kt`, `SenseRef / Dictionary.kt / Lesson`, `SqliteDictionaryRepository / SqliteDictionaryRepository.kt / collect()`, `FakeDictionary / Example / SenseAlias`, `Word / .getWord() / Sense`, `QueueSeedCounts / firstOrNull() / .counts()`?",
+      "why": "High betweenness centrality (0.047) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `ReviewViewModelTest.kt / SearchViewModelTest.kt / ReviewViewModel.kt` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.06327683615819209 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `AppContainer` connect `ReviewType / DictionaryRepository / ReviewItem` to `LearningState / Rating / .submit()`, `AppNav.kt / AppNav() / StudyBrowseViewModel.kt`, `LearningDatabase / RoomLearningRepository.kt / LearningStateDao`, `Context / VocabularyDatabase / VocabularyDatabase.kt`, `SqliteDictionaryRepository / SqliteDictionaryRepository.kt / collect()`, `MainActivity.kt / .onCreate() / Theme.kt`?",
+      "why": "High betweenness centrality (0.040) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `ReviewScreen.kt / HomeScreen.kt / SearchScreen.kt` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09209039548022599 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
