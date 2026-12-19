@@ -16,7 +16,7 @@ import org.robolectric.annotation.Config
  * Verifies the shipped `vocabulary.sqlite` through the real asset pipeline (Spec §9, "Dictionary
  * repo" row): exact/prefix/case-insensitive search and the example + accepted_answers join.
  *
- * The expected numbers below are the 2026-12-14 build (4,966 words / 24,057 senses / 42,818
+ * The expected numbers below are the current build (4,956 words / 24,057 senses / 42,818
  * examples). They are asserted so a silent content regression fails the build instead of shipping.
  */
 @RunWith(RobolectricTestRunner::class)
@@ -26,7 +26,7 @@ class SqliteDictionaryRepositoryTest {
     @Test
     fun `counts match the shipped build`() = runTest {
         val counts = repo.counts()
-        assertEquals(4_966, counts.totalWords)
+        assertEquals(4_956, counts.totalWords)
         assertEquals(24_057, counts.totalSenses)
         assertEquals(42_818, counts.totalExamples)
     }

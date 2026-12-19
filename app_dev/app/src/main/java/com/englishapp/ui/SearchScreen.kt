@@ -93,7 +93,7 @@ private fun WordRow(summary: WordSummary, onClick: () -> Unit) {
             }
             Text(summary.firstMeaningVi, style = MaterialTheme.typography.bodyMedium)
             Text(
-                listOfNotNull(summary.partOfSpeech, summary.cefr, "${summary.senseCount} nghĩa")
+                listOfNotNull(PartOfSpeech.label(summary.partOfSpeech), summary.cefr, "${summary.senseCount} nghĩa")
                     .joinToString(" · "),
                 style = MaterialTheme.typography.bodySmall
             )

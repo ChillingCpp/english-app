@@ -1,7 +1,12 @@
 package com.englishapp.presentation.review
 
+import com.englishapp.domain.model.AnswerOutcome
 import com.englishapp.domain.model.AnswerSet
 import com.englishapp.domain.model.LearningState
+import com.englishapp.domain.model.Lesson
+import com.englishapp.domain.model.LessonKey
+import com.englishapp.domain.model.LessonSession
+import com.englishapp.domain.model.MatchSource
 import com.englishapp.domain.model.QueueConfig
 import com.englishapp.domain.model.Rating
 import com.englishapp.domain.model.ReviewItem
@@ -10,6 +15,7 @@ import com.englishapp.domain.model.ReviewSubmission
 import com.englishapp.domain.model.ReviewType
 import com.englishapp.domain.model.SenseRef
 import com.englishapp.domain.service.ReviewService
+import com.englishapp.domain.service.StudyService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.StandardTestDispatcher
@@ -88,13 +94,17 @@ class ReviewViewModelTest {
 
         vm.rate(Rating.GOOD)
         advanceUntilIdle()
+        assertTrue(service.submissions.isEmpty())
+        assertEquals(Rating.GOOD, vm.state.value.selectedRating)
+        vm.next()
+        advanceUntilIdle()
 
         val submitted = service.submissions.single()
         assertEquals("nghĩa1", submitted.userAnswer)
         assertEquals(1_000L, submitted.firstAttemptTimeMs)
         assertEquals(2_500L, submitted.answeredAt - submitted.presentedAt)
         assertEquals(Rating.GOOD, submitted.selfRating)
-        assertTrue(vm.state.value.answered)
+        assertTrue(vm.state.value.finished)
     }
 
     @Test
@@ -108,11 +118,11 @@ class ReviewViewModelTest {
         vm.rate(Rating.EASY)
         advanceUntilIdle()
         vm.next()
+        advanceUntilIdle()
 
         val state = vm.state.value
         assertTrue(state.finished)
         assertEquals("", state.input)
-        assertNull(state.outcome)
         assertEquals(1f, state.progress)
         assertNull(state.current)
     }
@@ -129,6 +139,8 @@ class ReviewViewModelTest {
         assertTrue(vm.state.value.revealed)
 
         vm.rate(Rating.EASY)
+        advanceUntilIdle()
+        vm.next()
         advanceUntilIdle()
 
         val submitted = service.submissions.single()
@@ -149,8 +161,53 @@ class ReviewViewModelTest {
         vm.rate(Rating.EASY)
         advanceUntilIdle()
 
+        // Choosing a rating saves nothing, and the last choice wins.
+        assertTrue(service.submissions.isEmpty())
+        assertEquals(Rating.EASY, vm.state.value.selectedRating)
+
+        vm.next()
+        advanceUntilIdle()
+        vm.next()
+        advanceUntilIdle()
+
         assertEquals(1, service.submissions.size)
-        assertEquals(Rating.GOOD, service.submissions.single().selfRating)
+        assertEquals(Rating.EASY, service.submissions.single().selfRating)
+    }
+
+    @Test
+    fun `the rating can be changed until the learner presses next`() = runTest(dispatcher) {
+        val service = FakeService(listOf(item(1, ReviewType.EN_VI)))
+        val vm = viewModel(service)
+        vm.start(ReviewType.EN_VI)
+        advanceUntilIdle()
+
+        vm.reveal()
+        vm.rate(Rating.AGAIN)
+        assertEquals(Rating.AGAIN, vm.state.value.selectedRating)
+        vm.rate(Rating.HARD)
+        assertEquals(Rating.HARD, vm.state.value.selectedRating)
+        vm.rate(Rating.EASY)
+        assertEquals(Rating.EASY, vm.state.value.selectedRating)
+
+        vm.next()
+        advanceUntilIdle()
+
+        assertEquals(Rating.EASY, service.submissions.single().selfRating)
+        assertNull(vm.state.value.selectedRating)
+    }
+
+    @Test
+    fun `next without a rating records nothing and stays on the same card`() = runTest(dispatcher) {
+        val service = FakeService(listOf(item(1, ReviewType.EN_VI), item(2, ReviewType.EN_VI)))
+        val vm = viewModel(service)
+        vm.start(ReviewType.EN_VI)
+        advanceUntilIdle()
+
+        vm.next()
+        advanceUntilIdle()
+
+        assertTrue(service.submissions.isEmpty())
+        assertEquals(0, vm.state.value.index)
     }
 
     @Test
@@ -179,6 +236,84 @@ class ReviewViewModelTest {
         assertEquals(1, service.builds)
     }
 
+    @Test
+    fun `reveal tells the learner whether the typed answer is correct`() = runTest(dispatcher) {
+        val service = FakeService(listOf(item(1, ReviewType.EN_VI), item(2, ReviewType.EN_VI)))
+        val vm = viewModel(service)
+        vm.start(ReviewType.EN_VI)
+        advanceUntilIdle()
+
+        vm.onInputChange("sai rồi")
+        vm.submit()
+        advanceUntilIdle()
+
+        assertTrue(vm.state.value.revealed)
+        assertEquals(AnswerOutcome.Incorrect, vm.state.value.feedback)
+
+        vm.rate(Rating.AGAIN)
+        vm.next()
+        advanceUntilIdle()
+        vm.onInputChange("nghĩa2")
+        vm.submit()
+        advanceUntilIdle()
+
+        assertEquals(
+            AnswerOutcome.Correct("nghĩa2", MatchSource.PRIMARY),
+            vm.state.value.feedback
+        )
+    }
+
+    @Test
+    fun `a flashcard is revealed without grading a typed answer`() = runTest(dispatcher) {
+        val vm = viewModel(FakeService(listOf(item(1, ReviewType.FLASHCARD))))
+        vm.start(ReviewType.FLASHCARD)
+        advanceUntilIdle()
+
+        vm.reveal()
+        advanceUntilIdle()
+
+        assertTrue(vm.state.value.revealed)
+        assertNull(vm.state.value.feedback)
+    }
+
+    @Test
+    fun `a lesson counts studied words and a restart clears the lesson`() = runTest(dispatcher) {
+        val service = FakeService(emptyList())
+        val study = FakeStudy(listOf(item(1, ReviewType.VI_EN)))
+        val vm = ReviewViewModel(
+            service,
+            clock = { now },
+            dueLimit = 5,
+            newLimit = 5,
+            io = dispatcher,
+            study = study
+        )
+        val key = LessonKey(1L, "A1", 0, ReviewType.VI_EN)
+
+        vm.startLesson(key)
+        advanceUntilIdle()
+
+        assertTrue(vm.state.value.isLesson)
+        assertEquals(1, vm.state.value.lessonTotal)
+        assertEquals(0, vm.state.value.lessonCompleted)
+
+        vm.rate(Rating.GOOD)
+        advanceUntilIdle()
+        vm.next()
+        advanceUntilIdle()
+
+        assertEquals(key, service.submissions.single().lessonKey)
+        assertEquals(1, vm.state.value.lessonCompleted)
+        assertEquals(1f, vm.state.value.lessonProgress, 0.001f)
+
+        vm.restartLesson()
+        advanceUntilIdle()
+
+        assertEquals(1, study.resets)
+        assertEquals(2, study.starts)
+        assertEquals(0, vm.state.value.lessonCompleted)
+    }
+
     private class FakeService(private val items: List<ReviewItem>) : ReviewService {
         val submissions = mutableListOf<ReviewSubmission>()
         var lastConfig: QueueConfig? = null
@@ -196,6 +331,19 @@ class ReviewViewModelTest {
             isNew: Boolean,
             ref: SenseRef?
         ): ReviewItem? = items.firstOrNull { it.senseId == senseId }
+
+        override suspend fun itemsFor(
+            senses: List<SenseRef>,
+            reviewType: ReviewType,
+            isNew: Boolean
+        ): List<ReviewItem> = senses.mapNotNull { ref -> items.firstOrNull { it.senseId == ref.senseId } }
+
+        override suspend fun evaluate(item: ReviewItem, userAnswer: String): AnswerOutcome =
+            if (userAnswer.trim().equals(item.answer.primary, ignoreCase = true)) {
+                AnswerOutcome.Correct(item.answer.primary, MatchSource.PRIMARY)
+            } else {
+                AnswerOutcome.Incorrect
+            }
 
         override suspend fun submit(
             item: ReviewItem,
@@ -215,6 +363,31 @@ class ReviewViewModelTest {
                 ),
                 historyId = submissions.size.toLong()
             )
+        }
+    }
+
+    /** Lesson source for the lesson flow: hands out cards and counts restarts. */
+    private class FakeStudy(private val cards: List<ReviewItem>) : StudyService {
+        var starts = 0
+        var resets = 0
+
+        override suspend fun lessons(contextId: Long, cefr: String): List<Lesson> = emptyList()
+
+        override suspend fun levelCounts(contextId: Long): Map<String, Int> = emptyMap()
+
+        override suspend fun startLesson(key: LessonKey): LessonSession {
+            starts++
+            return LessonSession(key, cards, totalCount = cards.size, completedCount = 0)
+        }
+
+        override suspend fun lessonProgress(
+            contextId: Long,
+            cefr: String,
+            reviewType: ReviewType
+        ): Map<Int, Set<Long>> = emptyMap()
+
+        override suspend fun resetLesson(key: LessonKey) {
+            resets++
         }
     }
 }

@@ -52,3 +52,22 @@ data class ReviewHistoryEntity(
     @ColumnInfo(name = "attempt_count") val attemptCount: Int = 1,
     @ColumnInfo(name = "valid_retrieval_count") val validRetrievalCount: Int? = null
 )
+
+/**
+ * `lesson_progress` in `learning.db` — one row per word already studied inside a lesson.
+ *
+ * A word can be studied in several lessons (different topics, levels or modes), so the
+ * lesson identity is part of the key.
+ */
+@Entity(
+    tableName = "lesson_progress",
+    primaryKeys = ["context_id", "cefr", "lesson_index", "review_type", "sense_id"]
+)
+data class LessonProgressEntity(
+    @ColumnInfo(name = "context_id") val contextId: Long,
+    val cefr: String,
+    @ColumnInfo(name = "lesson_index") val lessonIndex: Int,
+    @ColumnInfo(name = "review_type") val reviewType: String,
+    @ColumnInfo(name = "sense_id") val senseId: Long,
+    @ColumnInfo(name = "studied_at") val studiedAt: Long
+)

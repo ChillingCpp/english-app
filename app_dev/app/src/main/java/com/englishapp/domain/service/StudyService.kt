@@ -1,7 +1,8 @@
 package com.englishapp.domain.service
 
 import com.englishapp.domain.model.Lesson
-import com.englishapp.domain.model.ReviewItem
+import com.englishapp.domain.model.LessonKey
+import com.englishapp.domain.model.LessonSession
 import com.englishapp.domain.model.ReviewType
 
 /**
@@ -20,13 +21,18 @@ interface StudyService {
     suspend fun levelCounts(contextId: Long): Map<String, Int>
 
     /**
-     * Cards for one lesson, shuffled. Returns an empty list when the lesson is
-     * empty or (for CONTEXT_EN) no sense has a usable cloze sentence.
+     * The resumable session for one lesson: the cards still to study (already studied
+     * words are skipped), the lesson size and how many words are already done.
      */
-    suspend fun startLesson(
+    suspend fun startLesson(key: LessonKey): LessonSession
+
+    /** Studied sense ids per lesson index for one (context, level, mode). */
+    suspend fun lessonProgress(
         contextId: Long,
         cefr: String,
-        lessonIndex: Int,
         reviewType: ReviewType
-    ): List<ReviewItem>
+    ): Map<Int, Set<Long>>
+
+    /** Forgets the progress of one lesson so it can be studied from the start again. */
+    suspend fun resetLesson(key: LessonKey)
 }

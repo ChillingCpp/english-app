@@ -8,9 +8,10 @@ enum class ReviewType {
     FLASHCARD,
     EN_VI,
     VI_EN,
-    CONTEXT_EN;
+    CONTEXT_EN,
+    GRAMMAR;
 
-    /** Wire form stored in `learning.db`: `flashcard | en_vi | vi_en | context_en`. */
+    /** Wire form stored in `learning.db`: `flashcard | en_vi | vi_en | context_en | grammar`. */
     val wire: String get() = name.lowercase()
 
     companion object {

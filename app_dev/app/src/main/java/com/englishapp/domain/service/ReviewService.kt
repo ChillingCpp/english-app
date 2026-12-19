@@ -1,5 +1,6 @@
 package com.englishapp.domain.service
 
+import com.englishapp.domain.model.AnswerOutcome
 import com.englishapp.domain.model.QueueConfig
 import com.englishapp.domain.model.ReviewItem
 import com.englishapp.domain.model.ReviewOutcome
@@ -30,4 +31,20 @@ interface ReviewService {
         isNew: Boolean = true,
         ref: SenseRef? = null
     ): ReviewItem?
+
+    /**
+     * Materialises many cards with a single set of dictionary queries — the batched
+     * counterpart of [itemFor], used when a whole lesson is loaded at once.
+     */
+    suspend fun itemsFor(
+        senses: List<SenseRef>,
+        reviewType: ReviewType,
+        isNew: Boolean = true
+    ): List<ReviewItem>
+
+    /**
+     * Grades a typed answer without recording anything. Used to tell the learner
+     * right away whether their answer was correct.
+     */
+    suspend fun evaluate(item: ReviewItem, userAnswer: String): AnswerOutcome
 }

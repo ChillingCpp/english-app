@@ -24,27 +24,27 @@
     "semantic_hash": "d06627831bee0f422ec58cf73e09fe52"
   },
   "app_dev/app/src/main/java/com/englishapp/data/db/learning/LearningDaos.kt": {
-    "mtime": 1797484482.386939,
-    "seen": 1797485103.6527004,
-    "ast_hash": "393b05f85b7166641df93a8916646756",
+    "mtime": 1797605037.9391603,
+    "seen": 1797606605.142106,
+    "ast_hash": "fa3a639b7b1f4089e8d769074d6377e2",
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/data/db/learning/LearningDatabase.kt": {
-    "mtime": 1797244842.1098652,
-    "seen": 1797468312.902547,
-    "ast_hash": "e1634edc646506dcbaaeef07dceae85c",
-    "semantic_hash": "e1634edc646506dcbaaeef07dceae85c"
+    "mtime": 1797605099.9515939,
+    "seen": 1797606605.14211,
+    "ast_hash": "ae8edb1622274482eccf846e4d84aa32",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/data/db/learning/LearningEntities.kt": {
-    "mtime": 1797244749.4385574,
-    "seen": 1797468312.9025488,
-    "ast_hash": "7babfef39355d71b1db3222f8a275727",
-    "semantic_hash": "7babfef39355d71b1db3222f8a275727"
+    "mtime": 1797605037.9186263,
+    "seen": 1797606605.1421132,
+    "ast_hash": "b2d85480a9a7c434078963171d1eda2c",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/data/dictionary/SqliteDictionaryRepository.kt": {
-    "mtime": 1797484645.3114245,
-    "seen": 1797485103.652981,
-    "ast_hash": "2161a2faa65946af222dd4bfc9ae46db",
+    "mtime": 1797605261.6043499,
+    "seen": 1797606605.1421163,
+    "ast_hash": "289a9e8d27101d5872ac88a954b99960",
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/data/evaluation/DefaultAnswerEvaluator.kt": {
@@ -54,28 +54,28 @@
     "semantic_hash": "7f3273d359dd3939f0b36de20bf36654"
   },
   "app_dev/app/src/main/java/com/englishapp/data/learning/RoomLearningRepository.kt": {
-    "mtime": 1797247656.016911,
-    "seen": 1797468312.9025528,
-    "ast_hash": "8e3e71d74cd1d6819c1da5f820610bb9",
-    "semantic_hash": "8e3e71d74cd1d6819c1da5f820610bb9"
+    "mtime": 1797605146.7020228,
+    "seen": 1797606605.142391,
+    "ast_hash": "bc980e2192aee4e757c44e59289ca73b",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/data/review/DefaultReviewService.kt": {
-    "mtime": 1797484313.3016095,
-    "seen": 1797485103.6532328,
-    "ast_hash": "b49a65890767d3a652adefcc85a53086",
+    "mtime": 1797605384.473366,
+    "seen": 1797606605.1423945,
+    "ast_hash": "c6e9bb4b5d769dac78d0f0977b1f42f8",
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/data/study/DefaultStudyService.kt": {
-    "mtime": 1797391579.73062,
-    "seen": 1797468312.9025557,
-    "ast_hash": "199e1b6e6916774d7a3a0e7f7c6d204f",
-    "semantic_hash": "199e1b6e6916774d7a3a0e7f7c6d204f"
+    "mtime": 1797605402.5098176,
+    "seen": 1797606605.1423972,
+    "ast_hash": "e11229814281f1d6d281317ca5abdfba",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/di/AppContainer.kt": {
-    "mtime": 1797392195.3580792,
-    "seen": 1797468312.902557,
-    "ast_hash": "e5b5f6b488425cf5da733fa74e768908",
-    "semantic_hash": "e5b5f6b488425cf5da733fa74e768908"
+    "mtime": 1797652434.6199815,
+    "seen": 1797652611.0816445,
+    "ast_hash": "9e08ba41d603d95fd025822c2bc4e2c5",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/domain/model/Dictionary.kt": {
     "mtime": 1797484280.8732746,
@@ -96,22 +96,22 @@
     "semantic_hash": "392e249d4de1882fb2d83144e5f5d0d1"
   },
   "app_dev/app/src/main/java/com/englishapp/domain/model/Review.kt": {
-    "mtime": 1797484280.8622432,
-    "seen": 1797485103.6537519,
-    "ast_hash": "233b27279a5dbeee2db2889b0d6b85b7",
+    "mtime": 1797604949.3957667,
+    "seen": 1797606605.1430576,
+    "ast_hash": "6cffebce427b5039a15d04d1f0c3fcde",
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/domain/repository/DictionaryRepository.kt": {
-    "mtime": 1797389495.6215148,
-    "seen": 1797468312.9025633,
-    "ast_hash": "fe3aab19a1a149091857638df9e895dd",
-    "semantic_hash": "fe3aab19a1a149091857638df9e895dd"
+    "mtime": 1797605004.4395576,
+    "seen": 1797606605.143065,
+    "ast_hash": "0d6b537e05ab02cc65178c4a4cb96dd4",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/domain/repository/LearningRepository.kt": {
-    "mtime": 1797261895.4377608,
-    "seen": 1797468312.9025645,
-    "ast_hash": "467b54b5af7ab8bee69d76e9b66e0af4",
-    "semantic_hash": "467b54b5af7ab8bee69d76e9b66e0af4"
+    "mtime": 1797605004.4395576,
+    "seen": 1797606605.1430678,
+    "ast_hash": "d73e9918c512cac9861d92303bf96109",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/domain/service/AnswerEvaluatorService.kt": {
     "mtime": 1797261895.4377608,
@@ -120,10 +120,10 @@
     "semantic_hash": "a9c5119bfcdf95c8132c30137e8bcd47"
   },
   "app_dev/app/src/main/java/com/englishapp/domain/service/ReviewService.kt": {
-    "mtime": 1797391238.9491694,
-    "seen": 1797468312.902567,
-    "ast_hash": "b9452cb739217be66f32b7bb5e7063d2",
-    "semantic_hash": "b9452cb739217be66f32b7bb5e7063d2"
+    "mtime": 1797604985.5815313,
+    "seen": 1797606605.143314,
+    "ast_hash": "8206c2f2f2366eacc5d66b0409244162",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/domain/service/SrsScheduler.kt": {
     "mtime": 1797484280.8645813,
@@ -132,10 +132,10 @@
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/domain/service/StudyService.kt": {
-    "mtime": 1797390347.0122855,
-    "seen": 1797468312.9025705,
-    "ast_hash": "6bfd4d416a63762775a8c9833935727b",
-    "semantic_hash": "6bfd4d416a63762775a8c9833935727b"
+    "mtime": 1797604985.5815313,
+    "seen": 1797606605.1435342,
+    "ast_hash": "775a1dc78b38f12d29bf7d5887f287a8",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/domain/srs/Sm2Scheduler.kt": {
     "mtime": 1797261895.4377608,
@@ -156,9 +156,9 @@
     "semantic_hash": "1bf9427fc5e424bd7a02f4e91d932e7b"
   },
   "app_dev/app/src/main/java/com/englishapp/presentation/review/ReviewViewModel.kt": {
-    "mtime": 1797484349.865836,
-    "seen": 1797485103.6547306,
-    "ast_hash": "056833a2b9e8ad98d47ba179d8cded61",
+    "mtime": 1797650050.4839969,
+    "seen": 1797652611.0832891,
+    "ast_hash": "d36437f0111eb5d949e30936a6dd50b3",
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/presentation/search/SearchViewModel.kt": {
@@ -168,10 +168,10 @@
     "semantic_hash": "58d4c3cf9ffdf47ad28428a148a40c46"
   },
   "app_dev/app/src/main/java/com/englishapp/presentation/study/StudyBrowseViewModel.kt": {
-    "mtime": 1797392035.1475785,
-    "seen": 1797468312.902578,
-    "ast_hash": "9d89df8743cefb578582ac4e2fe5a5d1",
-    "semantic_hash": "9d89df8743cefb578582ac4e2fe5a5d1"
+    "mtime": 1797605504.6636643,
+    "seen": 1797606605.1443355,
+    "ast_hash": "15220886b1b13200a7b8906fd32dec52",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/presentation/word/WordDetailViewModel.kt": {
     "mtime": 1797484418.0148916,
@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/ui/AppNav.kt": {
-    "mtime": 1797484349.865836,
-    "seen": 1797485103.6549766,
-    "ast_hash": "10d65846a1787bcc0c57cd5a29983eae",
+    "mtime": 1797605745.3720555,
+    "seen": 1797606605.1445353,
+    "ast_hash": "51ee5bd7b44d415ef834ba0602889587",
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/ui/HomeScreen.kt": {
@@ -192,28 +192,28 @@
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/ui/ReviewScreen.kt": {
-    "mtime": 1797484349.8648226,
-    "seen": 1797485103.6549795,
-    "ast_hash": "28302382c91bb412f0e03450e448ac2b",
+    "mtime": 1797647920.7537467,
+    "seen": 1797652611.0839996,
+    "ast_hash": "e8e3e698fbfff3dd78b08e31b94dd9cf",
     "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/ui/SearchScreen.kt": {
-    "mtime": 1797392100.2098887,
-    "seen": 1797468312.9025846,
-    "ast_hash": "0550426b98ce17f0faa7ecb9c8ef22f3",
-    "semantic_hash": "0550426b98ce17f0faa7ecb9c8ef22f3"
+    "mtime": 1797605825.7810032,
+    "seen": 1797606605.1447425,
+    "ast_hash": "7ea0d7b7cb4bd655cba122e22579727b",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/ui/StudyScreens.kt": {
-    "mtime": 1797392051.3585672,
-    "seen": 1797468312.9025857,
-    "ast_hash": "1b74fc63f89644ed9119ed0e1fa908e1",
-    "semantic_hash": "1b74fc63f89644ed9119ed0e1fa908e1"
+    "mtime": 1797605726.8202827,
+    "seen": 1797606605.1447449,
+    "ast_hash": "3e6b1bbab10897de10baa7266c362894",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/ui/WordDetailScreen.kt": {
-    "mtime": 1797484417.9818003,
-    "seen": 1797485103.6555998,
-    "ast_hash": "3078d0087e186d6fd4e133e3ae704bc8",
-    "semantic_hash": "3078d0087e186d6fd4e133e3ae704bc8"
+    "mtime": 1797605822.894957,
+    "seen": 1797606605.1447473,
+    "ast_hash": "b9416a0ad2f90817f6f4a6bf505eefda",
+    "semantic_hash": ""
   },
   "app_dev/app/src/main/java/com/englishapp/ui/theme/Theme.kt": {
     "mtime": 1797247737.9859674,
@@ -222,10 +222,10 @@
     "semantic_hash": "cd87111f2dd4ca53d2b61589d9a6fc9b"
   },
   "app_dev/app/src/test/java/com/englishapp/data/dictionary/SqliteDictionaryRepositoryTest.kt": {
-    "mtime": 1797347146.4024184,
-    "seen": 1797468312.9025893,
-    "ast_hash": "125c07cef7cffed9423434812b5552fa",
-    "semantic_hash": "125c07cef7cffed9423434812b5552fa"
+    "mtime": 1797651738.070392,
+    "seen": 1797652611.08446,
+    "ast_hash": "18dc9cd2cb41fd030c51f1541fd5eb26",
+    "semantic_hash": ""
   },
   "app_dev/app/src/test/java/com/englishapp/data/evaluation/DefaultAnswerEvaluatorTest.kt": {
     "mtime": 1797261895.4403079,
@@ -234,16 +234,16 @@
     "semantic_hash": "02dea25b5d4942be3b7de004e8319e15"
   },
   "app_dev/app/src/test/java/com/englishapp/data/learning/RoomLearningRepositoryTest.kt": {
-    "mtime": 1797246640.4114697,
-    "seen": 1797468312.902592,
-    "ast_hash": "cac5367a62b8aa372aa18b24b8ed1ba5",
-    "semantic_hash": "cac5367a62b8aa372aa18b24b8ed1ba5"
+    "mtime": 1797606630.5737464,
+    "seen": 1797606705.5506077,
+    "ast_hash": "35bd9de0c840b3c1b969feb88bb0e2f9",
+    "semantic_hash": ""
   },
   "app_dev/app/src/test/java/com/englishapp/data/review/DefaultReviewServiceTest.kt": {
-    "mtime": 1797393044.47078,
-    "seen": 1797468312.9025934,
-    "ast_hash": "f4b94ef6e169ca14fc0026a2240d1e49",
-    "semantic_hash": "f4b94ef6e169ca14fc0026a2240d1e49"
+    "mtime": 1797606267.8744946,
+    "seen": 1797606605.145406,
+    "ast_hash": "5efbd1a53c448a68e98080de7eb961df",
+    "semantic_hash": ""
   },
   "app_dev/app/src/test/java/com/englishapp/domain/srs/Sm2SchedulerTest.kt": {
     "mtime": 1797484665.737352,
@@ -252,16 +252,16 @@
     "semantic_hash": ""
   },
   "app_dev/app/src/test/java/com/englishapp/presentation/review/ReviewViewModelTest.kt": {
-    "mtime": 1797393093.9369295,
-    "seen": 1797468312.902596,
-    "ast_hash": "134bf4ced5966c52665d9705840165ae",
-    "semantic_hash": "134bf4ced5966c52665d9705840165ae"
+    "mtime": 1797650293.2816758,
+    "seen": 1797652611.0850592,
+    "ast_hash": "0aaa370cdf71bf582492c93f29d87dd8",
+    "semantic_hash": ""
   },
   "app_dev/app/src/test/java/com/englishapp/presentation/search/SearchViewModelTest.kt": {
-    "mtime": 1797393044.47078,
-    "seen": 1797468312.902598,
-    "ast_hash": "219244d27bc39dabeaa9fcfb1a6dafd4",
-    "semantic_hash": "219244d27bc39dabeaa9fcfb1a6dafd4"
+    "mtime": 1797606108.0626583,
+    "seen": 1797606605.1456301,
+    "ast_hash": "f6abeebb0ffad246e835edf4643058fd",
+    "semantic_hash": ""
   },
   "app_dev/build.gradle.kts": {
     "mtime": 1797261895.444853,
@@ -1146,10 +1146,10 @@
     "semantic_hash": "830e2689b061baadb06fbb2c2d7cbc1c"
   },
   "db_building/cefr_map.json": {
-    "mtime": 1795533251.1701653,
-    "seen": 1797468312.9027963,
-    "ast_hash": "9a6fa545f01b76ab66f3950fb57a78fe",
-    "semantic_hash": "9a6fa545f01b76ab66f3950fb57a78fe"
+    "mtime": 1797517428.9135106,
+    "seen": 1797606605.1639218,
+    "ast_hash": "2da51412c99fff4d9d98542d0db953cc",
+    "semantic_hash": ""
   },
   "db_building/checking.sql": {
     "mtime": 1797338598.646973,
@@ -1236,10 +1236,10 @@
     "semantic_hash": "400a40c1978964699cdab51741fc5657"
   },
   "db_building/review_flags.json": {
-    "mtime": 1797169634.6897466,
-    "seen": 1797468312.9028156,
-    "ast_hash": "96bde51819000daaf1241b84676fd7b9",
-    "semantic_hash": "96bde51819000daaf1241b84676fd7b9"
+    "mtime": 1797651067.3914404,
+    "seen": 1797652611.1028564,
+    "ast_hash": "62af5a865efe97f8cb2da81b55a1f5f6",
+    "semantic_hash": ""
   },
   "db_building/validate_batches.py": {
     "mtime": 1796733978.6606503,
@@ -1254,10 +1254,10 @@
     "semantic_hash": "093267adf4544b806b7f4e8af91d3c63"
   },
   "AGENTS.md": {
-    "mtime": 1797466826.089842,
-    "seen": 1797468312.9028194,
-    "ast_hash": "4ea1dfe55a6aaad651881eed74ecb263",
-    "semantic_hash": "4ea1dfe55a6aaad651881eed74ecb263"
+    "mtime": 1797608158.9911876,
+    "seen": 1797652611.103116,
+    "ast_hash": "b064279d3fcb527b641e5f0817c912c6",
+    "semantic_hash": ""
   },
   "SuperTask.md": {
     "mtime": 1797468912.12278,
@@ -1404,21 +1404,75 @@
     "semantic_hash": "04d7ed94731846d7e8182d8b43de1b35"
   },
   "chip_groups.md": {
-    "mtime": 1797484778.8566306,
-    "seen": 1797485103.6752024,
-    "ast_hash": "997218c31281a65dad4903717cf71675",
+    "mtime": 1797504364.9850936,
+    "seen": 1797606605.1657846,
+    "ast_hash": "c075a6f412f797cadcfcad60ae8b7b4e",
     "semantic_hash": ""
   },
   "combines_task.md": {
-    "mtime": 1797484735.3546546,
-    "seen": 1797485103.6752045,
-    "ast_hash": "fe6d3baad953a282edd3f0e5a8fcbe10",
+    "mtime": 1797645783.2264926,
+    "seen": 1797652611.1034577,
+    "ast_hash": "8ff32c15dcbc86c8a51a80150498164e",
     "semantic_hash": ""
   },
   "reports.md": {
-    "mtime": 1797484761.6031013,
-    "seen": 1797485103.6773233,
-    "ast_hash": "be282020c3dcd916e84b6ad3bff803bd",
+    "mtime": 1797645504.2419896,
+    "seen": 1797652611.1058044,
+    "ast_hash": "9cb9f9ab06e5a52d0b80410492b19649",
+    "semantic_hash": ""
+  },
+  "app_dev/app/schemas/com.englishapp.data.db.learning.LearningDatabase/2.json": {
+    "mtime": 1797606220.928581,
+    "seen": 1797606605.1415594,
+    "ast_hash": "4c745ac36859d95f60f4115fbe11f231",
+    "semantic_hash": ""
+  },
+  "app_dev/app/src/main/java/com/englishapp/domain/model/Study.kt": {
+    "mtime": 1797604949.3597772,
+    "seen": 1797606605.1430619,
+    "ast_hash": "fabdf7567ac35dacd5e200622a664d48",
+    "semantic_hash": ""
+  },
+  "app_dev/app/src/main/java/com/englishapp/ui/PartOfSpeech.kt": {
+    "mtime": 1797605524.4481215,
+    "seen": 1797606605.1447368,
+    "ast_hash": "3e2c5c12a1a0c7fdd512a259b3059698",
+    "semantic_hash": ""
+  },
+  "app_dev/app/src/test/java/com/englishapp/data/study/DefaultStudyServiceTest.kt": {
+    "mtime": 1797606312.1604702,
+    "seen": 1797606605.1454089,
+    "ast_hash": "47c660bac7b815ef420529746a8482eb",
+    "semantic_hash": ""
+  },
+  "CEFR_prediction.md": {
+    "mtime": 1797608090.1108787,
+    "seen": 1797652611.1031182,
+    "ast_hash": "a624d97942cccdabb0d8cbf7f84a271a",
+    "semantic_hash": ""
+  },
+  "reports2.md": {
+    "mtime": 1797608384.5273912,
+    "seen": 1797652611.105807,
+    "ast_hash": "484144a0ee18e597258410fd111a8e41",
+    "semantic_hash": ""
+  },
+  "app_dev/app/src/main/java/com/englishapp/domain/srs/FsrsScheduler.kt": {
+    "mtime": 1797652547.5277143,
+    "seen": 1797652611.0829387,
+    "ast_hash": "fca57282dd70d122e63a15ffa05fb7f2",
+    "semantic_hash": ""
+  },
+  "app_dev/app/src/test/java/com/englishapp/domain/srs/FsrsSchedulerTest.kt": {
+    "mtime": 1797652499.0423672,
+    "seen": 1797652611.0849373,
+    "ast_hash": "efea40dfe49494696d99c260b85e2aec",
+    "semantic_hash": ""
+  },
+  "reports3.md": {
+    "mtime": 1797643987.5980392,
+    "seen": 1797652611.1058097,
+    "ast_hash": "599ba614716fab9a5d7ca95a9b130764",
     "semantic_hash": ""
   }
 }

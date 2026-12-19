@@ -1,5 +1,6 @@
 package com.englishapp.data.db.learning
 
+import androidx.room.ColumnInfo
 import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
@@ -40,3 +41,29 @@ interface ReviewHistoryDao {
     @Query("SELECT * FROM review_history WHERE sense_id = :senseId ORDER BY answered_at DESC, id DESC LIMIT :limit")
     suspend fun recentFor(senseId: Long, limit: Int): List<ReviewHistoryEntity>
 }
+
+/** Words already studied inside the lessons of one (context, level, mode). */
+@Dao
+interface LessonProgressDao {
+
+    @Query(
+        "SELECT lesson_index, sense_id FROM lesson_progress " +
+            "WHERE context_id = :contextId AND cefr = :cefr AND review_type = :reviewType"
+    )
+    suspend fun studiedRows(contextId: Long, cefr: String, reviewType: String): List<LessonProgressRow>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun mark(entity: LessonProgressEntity)
+
+    @Query(
+        "DELETE FROM lesson_progress WHERE context_id = :contextId AND cefr = :cefr " +
+            "AND lesson_index = :lessonIndex AND review_type = :reviewType"
+    )
+    suspend fun clear(contextId: Long, cefr: String, lessonIndex: Int, reviewType: String)
+}
+
+/** Projection used by [LessonProgressDao.studiedRows]. */
+data class LessonProgressRow(
+    @ColumnInfo(name = "lesson_index") val lessonIndex: Int,
+    @ColumnInfo(name = "sense_id") val senseId: Long
+)

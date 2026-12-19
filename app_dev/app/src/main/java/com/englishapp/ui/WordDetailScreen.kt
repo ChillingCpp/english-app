@@ -54,7 +54,7 @@ fun WordDetailScreen(
                     Text(it, style = MaterialTheme.typography.titleMedium)
                 }
                 Text(
-                    listOfNotNull(entry.partOfSpeech, entry.cefr).joinToString(" · "),
+                    listOfNotNull(PartOfSpeech.label(entry.partOfSpeech), entry.cefr).joinToString(" · "),
                     style = MaterialTheme.typography.bodyMedium
                 )
                 entry.senses.forEach { sense ->
@@ -82,7 +82,7 @@ private fun SenseCard(sense: Sense, relations: List<SenseRelation>) {
                     fontWeight = FontWeight.Medium
                 )
                 Text(
-                    listOfNotNull(sense.pos, sense.cefr).joinToString(" · "),
+                    listOfNotNull(PartOfSpeech.label(sense.pos), sense.cefr).joinToString(" · "),
                     style = MaterialTheme.typography.bodySmall
                 )
             }

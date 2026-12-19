@@ -97,6 +97,9 @@ class SearchViewModelTest {
 
         override suspend fun getWord(word: String): Word? = null
         override suspend fun getExamples(senseId: Long): List<Example> = emptyList()
+        override suspend fun examplesFor(senseIds: List<Long>): Map<Long, List<Example>> = emptyMap()
+        override suspend fun aliasesFor(senseIds: List<Long>): Map<Long, List<SenseAlias>> = emptyMap()
+        override suspend fun sensesByIds(ids: List<Long>): List<SenseRef> = emptyList()
         override suspend fun contextById(id: Long): Context? = null
         override suspend fun allContexts(): List<Context> = emptyList()
         override suspend fun counts() = QueueSeedCounts(0, 0, 0)

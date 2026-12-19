@@ -13,7 +13,11 @@ data class ReviewItem(
     val isNew: Boolean,
     val promptText: String,
     val answer: AnswerSet,
-    val exampleId: Long? = null
+    val exampleId: Long? = null,
+    /** Part of speech of the studied sense, as stored in the dictionary (may be absent). */
+    val partOfSpeech: String? = null,
+    /** A full example sentence for the sense, shown on the answer panel. */
+    val exampleSentence: String? = null
 )
 
 /** Session caps (Spec §18). There is no global fixed daily cap — the caller decides. */
@@ -31,7 +35,9 @@ data class ReviewSubmission(
     val attemptCount: Int = 1,
     val firstAttemptTimeMs: Long? = null,
     /** Flashcard self-report; null for typed modes, which derive the rating from speed. */
-    val selfRating: Rating? = null
+    val selfRating: Rating? = null,
+    /** Set when the card belongs to a lesson; the submission then updates lesson progress. */
+    val lessonKey: LessonKey? = null
 )
 
 data class ReviewOutcome(

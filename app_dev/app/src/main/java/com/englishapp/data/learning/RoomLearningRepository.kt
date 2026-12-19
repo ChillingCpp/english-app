@@ -3,9 +3,11 @@ package com.englishapp.data.learning
 import androidx.room.withTransaction
 import com.englishapp.data.db.learning.LearningDatabase
 import com.englishapp.data.db.learning.LearningStateEntity
+import com.englishapp.data.db.learning.LessonProgressEntity
 import com.englishapp.data.db.learning.ReviewHistoryEntity
 import com.englishapp.domain.model.LearningState
 import com.englishapp.domain.model.LearningStatus
+import com.englishapp.domain.model.LessonKey
 import com.englishapp.domain.model.ReviewRecord
 import com.englishapp.domain.model.ReviewType
 import com.englishapp.domain.repository.LearningRepository
@@ -21,6 +23,7 @@ class RoomLearningRepository(
 
     private val states = database.learningStateDao()
     private val history = database.reviewHistoryDao()
+    private val progress = database.lessonProgressDao()
 
     override suspend fun state(senseId: Long, reviewType: ReviewType): LearningState? =
         states.get(senseId, reviewType.wire)?.toModel()
@@ -46,6 +49,32 @@ class RoomLearningRepository(
 
     override suspend fun history(senseId: Long, limit: Int): List<ReviewRecord> =
         history.recentFor(senseId, limit).map { it.toModel() }
+
+    override suspend fun lessonProgress(
+        contextId: Long,
+        cefr: String,
+        reviewType: ReviewType
+    ): Map<Int, Set<Long>> =
+        progress.studiedRows(contextId, cefr, reviewType.wire)
+            .groupBy { it.lessonIndex }
+            .mapValues { (_, rows) -> rows.map { it.senseId }.toSet() }
+
+    override suspend fun markLessonStudied(key: LessonKey, senseId: Long, studiedAt: Long) {
+        progress.mark(
+            LessonProgressEntity(
+                contextId = key.contextId,
+                cefr = key.cefr,
+                lessonIndex = key.lessonIndex,
+                reviewType = key.reviewType.wire,
+                senseId = senseId,
+                studiedAt = studiedAt
+            )
+        )
+    }
+
+    override suspend fun clearLessonProgress(key: LessonKey) {
+        progress.clear(key.contextId, key.cefr, key.lessonIndex, key.reviewType.wire)
+    }
 
     override suspend fun <T> transaction(block: suspend () -> T): T =
         database.withTransaction { block() }

@@ -1,12 +1,14 @@
 package com.englishapp.data.review
 
 import com.englishapp.data.evaluation.DefaultAnswerEvaluator
+import com.englishapp.domain.model.AnswerSet
 import com.englishapp.domain.model.Context
 import com.englishapp.domain.model.ContextCount
 import com.englishapp.domain.model.SenseRelation
 import com.englishapp.domain.model.Example
 import com.englishapp.domain.model.LearningState
 import com.englishapp.domain.model.LearningStatus
+import com.englishapp.domain.model.LessonKey
 import com.englishapp.domain.model.QueueConfig
 import com.englishapp.domain.model.QueueSeedCounts
 import com.englishapp.domain.model.Rating
@@ -205,6 +207,26 @@ class DefaultReviewServiceTest {
         assertEquals(outcome.historyId, learning.records.size.toLong())
     }
 
+    @Test
+    fun `grammar queue is never built from the dictionary`() {
+        learning.due[ReviewType.GRAMMAR] = listOf(1L)
+        assertTrue(queue(QueueConfig(ReviewType.GRAMMAR, 10, 5)).isEmpty())
+    }
+
+    @Test
+    fun `grammar submit grades the self report under its own review type`() {
+        val item = ReviewItem(
+            senseId = 1L, wordId = 0L, word = "", meaningVi = "",
+            reviewType = ReviewType.GRAMMAR, isNew = true, promptText = "",
+            answer = AnswerSet(primary = "")
+        )
+
+        val outcome = submit(item, answer = null, rating = Rating.GOOD)
+
+        assertTrue(outcome.isCorrect)
+        assertEquals(ReviewType.GRAMMAR, learning.states[1L to ReviewType.GRAMMAR]?.reviewType)
+    }
+
     // ----------------------------------------------------------------- fakes
 
     private class FakeDictionary(
@@ -218,6 +240,15 @@ class DefaultReviewServiceTest {
         override suspend fun getWord(word: String): Word? = null
 
         override suspend fun getExamples(senseId: Long) = examples[senseId].orEmpty()
+
+        override suspend fun examplesFor(senseIds: List<Long>): Map<Long, List<Example>> =
+            senseIds.mapNotNull { id -> examples[id]?.let { rows -> id to rows } }.toMap()
+
+        override suspend fun aliasesFor(senseIds: List<Long>): Map<Long, List<SenseAlias>> =
+            senseIds.mapNotNull { id -> aliasRows[id]?.let { rows -> id to rows } }.toMap()
+
+        override suspend fun sensesByIds(ids: List<Long>): List<SenseRef> =
+            senses.filter { it.senseId in ids }
 
         override suspend fun contextById(id: Long): Context? = null
 
@@ -255,6 +286,7 @@ class DefaultReviewServiceTest {
         val states = mutableMapOf<Pair<Long, ReviewType>, LearningState>()
         val records = mutableListOf<ReviewRecord>()
         val due = mutableMapOf<ReviewType, List<Long>>()
+        val lessonStudied = mutableMapOf<LessonKey, MutableSet<Long>>()
 
         override suspend fun state(senseId: Long, reviewType: ReviewType) =
             states[senseId to reviewType]
@@ -283,6 +315,26 @@ class DefaultReviewServiceTest {
             states.keys.filter { it.second == reviewType }.map { it.first }.toSet()
 
         override suspend fun history(senseId: Long, limit: Int) = records.takeLast(limit)
+
+        override suspend fun lessonProgress(
+            contextId: Long,
+            cefr: String,
+            reviewType: ReviewType
+        ): Map<Int, Set<Long>> = lessonStudied
+            .filterKeys {
+                it.contextId == contextId && it.cefr == cefr && it.reviewType == reviewType
+            }
+            .entries
+            .groupBy({ it.key.lessonIndex }, { it.value.toSet() })
+            .mapValues { (_, sets) -> sets.flatten().toSet() }
+
+        override suspend fun markLessonStudied(key: LessonKey, senseId: Long, studiedAt: Long) {
+            lessonStudied.getOrPut(key) { mutableSetOf() } += senseId
+        }
+
+        override suspend fun clearLessonProgress(key: LessonKey) {
+            lessonStudied.remove(key)
+        }
 
         override suspend fun <T> transaction(block: suspend () -> T): T = block()
     }

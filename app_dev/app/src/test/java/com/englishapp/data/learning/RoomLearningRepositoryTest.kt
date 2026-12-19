@@ -1,8 +1,10 @@
 package com.englishapp.data.learning
 
 import android.content.Context
+import android.database.sqlite.SQLiteDatabase
 import com.englishapp.data.db.learning.LearningDatabase
 import com.englishapp.domain.model.LearningState
+import com.englishapp.domain.model.LessonKey
 import com.englishapp.domain.model.LearningStatus
 import com.englishapp.domain.model.ReviewRecord
 import com.englishapp.domain.model.ReviewType
@@ -220,6 +222,81 @@ class RoomLearningRepositoryTest {
             )
         )
         assertTrue(repo.history(6L).isEmpty())
+    }
+
+    @Test
+    fun `lesson progress is grouped by lesson and can be cleared`() = runTest {
+        val key = LessonKey(contextId = 3L, cefr = "A2", lessonIndex = 1, reviewType = ReviewType.VI_EN)
+        repo.markLessonStudied(key, 11L, studiedAt = 100L)
+        repo.markLessonStudied(key, 12L, studiedAt = 200L)
+
+        val progress = repo.lessonProgress(3L, "A2", ReviewType.VI_EN)
+        assertEquals(setOf(11L, 12L), progress[1])
+        assertTrue(progress.getOrDefault(0, emptySet()).isEmpty())
+
+        repo.clearLessonProgress(key)
+        assertTrue(repo.lessonProgress(3L, "A2", ReviewType.VI_EN).isEmpty())
+    }
+
+    @Test
+    fun `lesson progress survives closing and reopening the database`() = runTest {
+        val key = LessonKey(contextId = 3L, cefr = "A2", lessonIndex = 1, reviewType = ReviewType.VI_EN)
+        repo.markLessonStudied(key, 11L, studiedAt = 100L)
+        database.close()
+
+        open()
+
+        assertEquals(setOf(11L), repo.lessonProgress(3L, "A2", ReviewType.VI_EN)[1])
+    }
+
+    /** A version 1 database, written by hand, so the 1 -> 2 migration runs for real. */
+    private fun writeLegacyDatabase() {
+        val file = context.getDatabasePath(dbName)
+        file.parentFile?.mkdirs()
+        val legacy = SQLiteDatabase.openOrCreateDatabase(file, null)
+        legacy.execSQL(
+            "CREATE TABLE IF NOT EXISTS learning_state (" +
+                "id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, sense_id INTEGER NOT NULL, " +
+                "review_type TEXT NOT NULL, status TEXT NOT NULL, due_at INTEGER NOT NULL, " +
+                "interval_days REAL NOT NULL, ease_factor REAL NOT NULL, " +
+                "repetitions INTEGER NOT NULL, lapses INTEGER NOT NULL, " +
+                "last_review_at INTEGER, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL)"
+        )
+        legacy.execSQL(
+            "CREATE UNIQUE INDEX IF NOT EXISTS learning_state_sense_type_idx " +
+                "ON learning_state (sense_id, review_type)"
+        )
+        legacy.execSQL(
+            "CREATE INDEX IF NOT EXISTS learning_state_due_idx ON learning_state (due_at)"
+        )
+        legacy.execSQL(
+            "CREATE TABLE IF NOT EXISTS review_history (" +
+                "id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, sense_id INTEGER NOT NULL, " +
+                "example_id INTEGER, review_type TEXT NOT NULL, presented_at INTEGER NOT NULL, " +
+                "answered_at INTEGER NOT NULL, retrieval_time_ms INTEGER, " +
+                "first_attempt_time_ms INTEGER, user_answer TEXT, normalized_answer TEXT, " +
+                "is_correct INTEGER NOT NULL, matched_answer TEXT, attempt_count INTEGER NOT NULL, " +
+                "valid_retrieval_count INTEGER)"
+        )
+        legacy.execSQL(
+            "CREATE INDEX IF NOT EXISTS review_history_sense_idx " +
+                "ON review_history (sense_id, answered_at)"
+        )
+        legacy.version = 1
+        legacy.close()
+    }
+
+    @Test
+    fun `an old database is migrated and gains the lesson progress table`() = runTest {
+        database.close()
+        context.deleteDatabase(dbName)
+        writeLegacyDatabase()
+
+        open()
+
+        val key = LessonKey(contextId = 3L, cefr = "A2", lessonIndex = 1, reviewType = ReviewType.VI_EN)
+        repo.markLessonStudied(key, 11L, studiedAt = 100L)
+        assertEquals(setOf(11L), repo.lessonProgress(3L, "A2", ReviewType.VI_EN)[1])
     }
 
     @Test

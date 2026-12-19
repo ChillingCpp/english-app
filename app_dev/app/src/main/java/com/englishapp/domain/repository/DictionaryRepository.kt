@@ -28,6 +28,9 @@ interface DictionaryRepository {
     /** Examples plus accepted alternative answers, ordered as stored. */
     suspend fun getExamples(senseId: Long): List<Example>
 
+    /** Examples of many senses in one query, grouped by sense id. */
+    suspend fun examplesFor(senseIds: List<Long>): Map<Long, List<Example>>
+
     /** A single topic label, null when absent. */
     suspend fun contextById(id: Long): Context?
 
@@ -53,8 +56,14 @@ interface DictionaryRepository {
     /** Synonyms for one sense, strongest tier first. Empty when the sense has none. */
     suspend fun aliases(senseId: Long): List<SenseAlias>
 
+    /** Synonyms of many senses in one query, grouped by sense id. */
+    suspend fun aliasesFor(senseIds: List<Long>): Map<Long, List<SenseAlias>>
+
     /** One sense by id, null when absent (when materialising a due card). */
     suspend fun senseById(senseId: Long): SenseRef?
+
+    /** Many senses by id, in the order the ids were given. */
+    suspend fun sensesByIds(ids: List<Long>): List<SenseRef>
 
     /** Display-only relations (synonyms/antonyms/derived/related) for one sense. */
     suspend fun relations(senseId: Long): List<SenseRelation>

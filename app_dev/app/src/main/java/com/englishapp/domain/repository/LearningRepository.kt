@@ -1,6 +1,7 @@
 package com.englishapp.domain.repository
 
 import com.englishapp.domain.model.LearningState
+import com.englishapp.domain.model.LessonKey
 import com.englishapp.domain.model.ReviewRecord
 import com.englishapp.domain.model.ReviewType
 
@@ -32,6 +33,19 @@ interface LearningRepository {
     suspend fun trackedSenseIds(reviewType: ReviewType): Set<Long>
 
     suspend fun history(senseId: Long, limit: Int = 50): List<ReviewRecord>
+
+    /** Studied sense ids per lesson index for one (context, level, mode). */
+    suspend fun lessonProgress(
+        contextId: Long,
+        cefr: String,
+        reviewType: ReviewType
+    ): Map<Int, Set<Long>>
+
+    /** Marks one word of a lesson as studied (idempotent). */
+    suspend fun markLessonStudied(key: LessonKey, senseId: Long, studiedAt: Long)
+
+    /** Forgets the progress of one lesson. */
+    suspend fun clearLessonProgress(key: LessonKey)
 
     /** Runs [block] in one database transaction — grading must not half-commit (Spec §38). */
     suspend fun <T> transaction(block: suspend () -> T): T

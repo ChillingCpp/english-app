@@ -94,15 +94,19 @@ class SqliteDictionaryRepository(
             "SELECT id, sense_id, sentence, blank_sentence, answer FROM examples " +
                 "WHERE sense_id = ? ORDER BY id",
             arrayOf(senseId.toString())
-        ).collect {
-            ExampleRow(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3), it.getString(4))
-        }
-        if (rows.isEmpty()) return@withContext emptyList()
+        ).collect(toExampleRow)
+        examplesById(rows).values.toList()
+    }
 
-        val accepted = acceptedAnswersFor(rows.map { it.id })
-        rows.map {
-            Example(it.id, it.senseId, it.sentence, it.blankSentence, it.answer, accepted[it.id].orEmpty())
-        }
+    override suspend fun examplesFor(senseIds: List<Long>): Map<Long, List<Example>> = withContext(io) {
+        if (senseIds.isEmpty()) return@withContext emptyMap()
+        val rows = db.rawQuery(
+            "SELECT id, sense_id, sentence, blank_sentence, answer FROM examples " +
+                "WHERE sense_id IN (${placeholders(senseIds)}) ORDER BY id",
+            senseIds.map(Long::toString).toTypedArray()
+        ).collect(toExampleRow)
+        val byId = examplesById(rows)
+        rows.groupBy { it.senseId }.mapValues { (_, group) -> group.mapNotNull { byId[it.id] } }
     }
 
     override suspend fun contextById(id: Long): Context? = withContext(io) {
@@ -153,11 +157,33 @@ class SqliteDictionaryRepository(
         ).collect { SenseAlias(it.getString(0), it.getString(1), it.getInt(2) == 1) }
     }
 
+    override suspend fun aliasesFor(senseIds: List<Long>): Map<Long, List<SenseAlias>> = withContext(io) {
+        if (senseIds.isEmpty()) return@withContext emptyMap()
+        val grouped = HashMap<Long, MutableList<SenseAlias>>()
+        db.rawQuery(
+            "SELECT sense_id, alias, kind, verified FROM sense_aliases " +
+                "WHERE sense_id IN (${placeholders(senseIds)}) ORDER BY verified DESC, alias",
+            senseIds.map(Long::toString).toTypedArray()
+        ).collect {
+            grouped.getOrPut(it.getLong(0)) { mutableListOf() }
+                .add(SenseAlias(it.getString(1), it.getString(2), it.getInt(3) == 1))
+        }
+        grouped
+    }
+
     override suspend fun senseById(senseId: Long): SenseRef? = withContext(io) {
         db.rawQuery(
             "$SENSE_SELECT WHERE s.id = ?",
             arrayOf(senseId.toString())
         ).firstOrNull(toSenseRef)
+    }
+
+    override suspend fun sensesByIds(ids: List<Long>): List<SenseRef> = withContext(io) {
+        if (ids.isEmpty()) return@withContext emptyList()
+        db.rawQuery(
+            "$SENSE_SELECT WHERE s.id IN (${placeholders(ids)})",
+            ids.map(Long::toString).toTypedArray()
+        ).collect(toSenseRef)
     }
 
     override suspend fun relations(senseId: Long): List<SenseRelation> = withContext(io) {
@@ -211,6 +237,18 @@ class SqliteDictionaryRepository(
             grouped.getOrPut(it.getLong(0)) { mutableListOf() }.add(it.getString(1))
         }
         return grouped
+    }
+
+    /** Examples plus their accepted answers, keyed by example id (one extra query for all). */
+    private fun examplesById(rows: List<ExampleRow>): Map<Long, Example> {
+        if (rows.isEmpty()) return emptyMap()
+        val accepted = acceptedAnswersFor(rows.map { it.id })
+        return rows.associate { row ->
+            row.id to Example(
+                row.id, row.senseId, row.sentence, row.blankSentence, row.answer,
+                accepted[row.id].orEmpty()
+            )
+        }
     }
 
     private fun placeholders(ids: List<Long>): String = ids.joinToString(",") { "?" }
@@ -269,6 +307,10 @@ class SqliteDictionaryRepository(
                 it.getLong(0), it.getLong(1), it.getString(2), it.getString(3),
                 it.getString(4), it.getInt(5), it.getString(6)
             )
+        }
+
+        val toExampleRow: (Cursor) -> ExampleRow = {
+            ExampleRow(it.getLong(0), it.getLong(1), it.getString(2), it.getString(3), it.getString(4))
         }
     }
 }

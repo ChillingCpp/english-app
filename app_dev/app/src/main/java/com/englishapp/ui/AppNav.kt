@@ -15,6 +15,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.englishapp.di.AppContainer
+import com.englishapp.domain.model.LessonKey
 import com.englishapp.domain.model.ReviewType
 import com.englishapp.presentation.AppViewModelFactory
 import com.englishapp.presentation.home.HomeViewModel
@@ -150,6 +151,7 @@ fun AppNav(container: AppContainer, modifier: Modifier = Modifier) {
                 viewModel = viewModel,
                 contextId = contextId,
                 cefr = cefr,
+                reviewType = mode.reviewType,
                 modeLabel = mode.label,
                 onLesson = { index ->
                     navController.navigate(Routes.lesson(contextId, cefr, index, mode))
@@ -171,10 +173,12 @@ fun AppNav(container: AppContainer, modifier: Modifier = Modifier) {
             val mode = modeOf(entry.arguments?.getString("mode"))
             LessonScreen(
                 viewModel = viewModel,
-                contextId = entry.arguments?.getLong("contextId") ?: 0L,
-                cefr = entry.arguments?.getString("cefr").orEmpty(),
-                lessonIndex = entry.arguments?.getInt("index") ?: 0,
-                reviewType = mode.reviewType,
+                key = LessonKey(
+                    contextId = entry.arguments?.getLong("contextId") ?: 0L,
+                    cefr = entry.arguments?.getString("cefr").orEmpty(),
+                    lessonIndex = entry.arguments?.getInt("index") ?: 0,
+                    reviewType = mode.reviewType
+                ),
                 onBack = { navController.popBackStack() }
             )
         }

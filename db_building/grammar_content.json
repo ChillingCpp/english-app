@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "points": [
+    {
+      "slug": "subject-pronouns",
+      "title_en": "Subject pronouns: I, you, he, she, it, we, they",
+      "title_vi": "Đại từ nhân xưng làm chủ ngữ",
+      "cefr": "A1",
+      "intro": "Dùng I, you, he, she, it, we, they đứng trước động từ để chỉ người hoặc vật thực hiện hành động.",
+      "example_sentence": "She reads books every evening.",
+      "example_vi": "Cô ấy đọc sách mỗi tối.",
+      "items": [
+        {
+          "kind": "explanation",
+          "text_en": "A subject pronoun replaces the name of the person or thing doing the action and comes before the verb.",
+          "text_vi": "Đại từ chủ ngữ thay cho tên người/vật thực hiện hành động và đứng trước động từ."
+        },
+        {
+          "kind": "explanation",
+          "text_en": "I and you do not change for singular or plural; he/she/it are for one person or thing, we/they for more than one.",
+          "text_vi": "I và you không đổi theo số ít/số nhiều; he/she/it dùng cho một người hoặc vật, we/they dùng cho nhiều người hoặc vật."
+        },
+        {
+          "kind": "structure",
+          "text_en": "I / you / he / she / it / we / they + verb",
+          "text_vi": "Chủ ngữ + động từ"
+        },
+        {
+          "kind": "structure",
+          "text_en": "He / She / It + verb + -s/-es",
+          "text_vi": "Chủ ngữ ngôi thứ ba số ít + động từ thêm -s/-es"
+        },
+        {
+          "kind": "note",
+          "text_en": "Every English sentence needs a subject pronoun; unlike Vietnamese, it cannot be left out.",
+          "text_vi": "Câu tiếng Anh luôn cần chủ ngữ; khác tiếng Việt, không thể bỏ trống chủ ngữ."
+        },
+        {
+          "kind": "mistake",
+          "text_en": "✗ Is my brother. → ✓ He is my brother.",
+          "text_vi": "Thiếu chủ ngữ: phải thêm đại từ chủ ngữ trước động từ."
+        },
+        {
+          "kind": "vi_mistake",
+          "text_en": "Vietnamese learners often repeat the subject: ✗ My brother he is tall. → ✓ My brother is tall.",
+          "text_vi": "Người Việt hay lặp chủ ngữ: dùng cả danh từ lẫn đại từ cho cùng một chủ thể."
+        },
+        {
+          "kind": "related",
+          "related_slug": "verb-to-be"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "prompt": "___ am a student at this school.",
+          "prompt_vi": "Chọn đại từ đúng để điền vào chỗ trống.",
+          "options": [
+            { "label": "I", "correct": true },
+            { "label": "Me", "correct": false },
+            { "label": "My", "correct": false }
+          ],
+          "answer": "I"
+        },
+        {
+          "type": "mcq",
+          "prompt": "___ are my neighbours.",
+          "prompt_vi": "Chọn đại từ đúng để điền vào chỗ trống.",
+          "options": [
+            { "label": "They", "correct": true },
+            { "label": "Them", "correct": false },
+            { "label": "Their", "correct": false }
+          ],
+          "answer": "They"
+        },
+        {
+          "type": "fill_blank",
+          "prompt": "___ is my sister. Her name is Lan.",
+          "prompt_vi": "Điền đại từ chủ ngữ phù hợp.",
+          "answer": "She"
+        },
+        {
+          "type": "spot_error",
+          "prompt": "Choose the correct sentence.",
+          "prompt_vi": "Chọn câu đúng.",
+          "options": [
+            { "label": "My brother he is tall.", "correct": false },
+            { "label": "My brother is tall.", "correct": true },
+            { "label": "My brother tall is.", "correct": false }
+          ],
+          "answer": "My brother is tall."
+        },
+        {
+          "type": "type_answer",
+          "prompt": "Replace 'Tom and Kate' with a pronoun: ___ are my neighbours.",
+          "prompt_vi": "Thay 'Tom and Kate' bằng đại từ chủ ngữ.",
+          "answer": "They"
+        }
+      ]
+    },
+    {
+      "slug": "verb-to-be",
+      "title_en": "The verb 'to be': am, is, are",
+      "title_vi": "Động từ to be: am, is, are",
+      "cefr": "A1",
+      "intro": "Chia to be theo chủ ngữ: I am, you/we/they are, he/she/it is.",
+      "example_sentence": "We are in the same class.",
+      "example_vi": "Chúng tôi ở cùng lớp.",
+      "items": [
+        {
+          "kind": "explanation",
+          "text_en": "Use am with I, is with he/she/it and singular nouns, and are with you/we/they and plural nouns.",
+          "text_vi": "Dùng am với I, is với he/she/it và danh từ số ít, are với you/we/they và danh từ số nhiều."
+        },
+        {
+          "kind": "structure",
+          "text_en": "I + am / He, She, It + is / You, We, They + are",
+          "text_vi": "I + am / He, She, It + is / You, We, They + are"
+        },
+        {
+          "kind": "structure",
+          "text_en": "Subject + to be + adjective / noun / place",
+          "text_vi": "Chủ ngữ + to be + tính từ / danh từ / nơi chốn"
+        },
+        {
+          "kind": "note",
+          "text_en": "Short forms: I'm, he's, she's, it's, we're, they're. Negative short forms: isn't, aren't.",
+          "text_vi": "Dạng rút gọn: I'm, he's, she's, it's, we're, they're. Phủ định rút gọn: isn't, aren't."
+        },
+        {
+          "kind": "mistake",
+          "text_en": "✗ He are my friend. → ✓ He is my friend.",
+          "text_vi": "Chia sai to be với chủ ngữ số ít ngôi thứ ba."
+        },
+        {
+          "kind": "vi_mistake",
+          "text_en": "Vietnamese often drops 'to be' before an adjective: ✗ She very kind. → ✓ She is very kind.",
+          "text_vi": "Người Việt hay bỏ to be trước tính từ vì tiếng Việt không cần từ này."
+        },
+        {
+          "kind": "related",
+          "related_slug": "subject-pronouns"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "prompt": "My father ___ a doctor.",
+          "prompt_vi": "Chọn dạng đúng của to be.",
+          "options": [
+            { "label": "is", "correct": true },
+            { "label": "am", "correct": false },
+            { "label": "are", "correct": false }
+          ],
+          "answer": "is"
+        },
+        {
+          "type": "fill_blank",
+          "prompt": "They ___ my cousins.",
+          "prompt_vi": "Điền dạng đúng của to be.",
+          "answer": "are"
+        },
+        {
+          "type": "gap_select",
+          "prompt": "I ___ hungry.",
+          "prompt_vi": "Chọn dạng đúng của to be.",
+          "options": ["am", "is", "are"],
+          "answer": "am"
+        },
+        {
+          "type": "order",
+          "prompt": "Arrange the words into a correct sentence: is / teacher / She / a",
+          "prompt_vi": "Sắp xếp các từ thành câu đúng.",
+          "options": ["is", "teacher", "She", "a"],
+          "answer": "She is a teacher"
+        },
+        {
+          "type": "spot_error",
+          "prompt": "Which sentence is correct?",
+          "prompt_vi": "Chọn câu đúng.",
+          "options": [
+            { "label": "He are fifteen.", "correct": false },
+            { "label": "He is fifteen.", "correct": true },
+            { "label": "He fifteen is.", "correct": false }
+          ],
+          "answer": "He is fifteen."
+        },
+        {
+          "type": "type_answer",
+          "prompt": "Complete with the correct form of to be: My parents ___ at home.",
+          "prompt_vi": "Điền dạng đúng của to be.",
+          "answer": "are"
+        }
+      ]
+    },
+    {
+      "slug": "articles-a-an",
+      "title_en": "Indefinite articles: a and an",
+      "title_vi": "Mạo từ không xác định: a và an",
+      "cefr": "A1",
+      "intro": "Dùng a/an trước danh từ đếm được số ít khi người nghe chưa biết chính xác là vật nào.",
+      "example_sentence": "I have an orange and a banana.",
+      "example_vi": "Tôi có một quả cam và một quả chuối.",
+      "items": [
+        {
+          "kind": "explanation",
+          "text_en": "Use 'a' before a consonant sound (a book, a university) and 'an' before a vowel sound (an apple, an hour).",
+          "text_vi": "Dùng 'a' trước âm phụ âm (a book, a university) và 'an' trước âm nguyên âm (an apple, an hour)."
+        },
+        {
+          "kind": "structure",
+          "text_en": "a + consonant sound noun / an + vowel sound noun",
+          "text_vi": "a + danh từ bắt đầu bằng âm phụ âm / an + danh từ bắt đầu bằng âm nguyên âm"
+        },
+        {
+          "kind": "note",
+          "text_en": "Choose by sound, not by letter: an hour, a university, a European city.",
+          "text_vi": "Chọn theo âm, không theo chữ cái: an hour, a university, a European city."
+        },
+        {
+          "kind": "mistake",
+          "text_en": "✗ a apple → ✓ an apple",
+          "text_vi": "Dùng 'a' trước danh từ bắt đầu bằng nguyên âm."
+        },
+        {
+          "kind": "vi_mistake",
+          "text_en": "Vietnamese has no article before nouns, so learners often leave it out: ✗ I have book. → ✓ I have a book.",
+          "text_vi": "Tiếng Việt không có mạo từ trước danh từ nên người học hay bỏ quên: thêm a/an trước danh từ đếm được số ít."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "mcq",
+          "prompt": "I need ___ umbrella.",
+          "prompt_vi": "Chọn mạo từ đúng.",
+          "options": [
+            { "label": "a", "correct": false },
+            { "label": "an", "correct": true }
+          ],
+          "answer": "an"
+        },
+        {
+          "type": "gap_select",
+          "prompt": "She is ___ student.",
+          "prompt_vi": "Chọn mạo từ đúng.",
+          "options": ["a", "an"],
+          "answer": "a"
+        },
+        {
+          "type": "fill_blank",
+          "prompt": "We live in ___ old house.",
+          "prompt_vi": "Điền a hoặc an.",
+          "answer": "an"
+        },
+        {
+          "type": "type_answer",
+          "prompt": "Choose a or an: He eats ___ apple every day.",
+          "prompt_vi": "Điền a hoặc an.",
+          "answer": "an"
+        }
+      ]
+    }
+  ]
+}

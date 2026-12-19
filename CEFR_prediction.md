@@ -1,121 +1,118 @@
 # CEFR_PREDICTION — Dự đoán CEFR theo từng **nghĩa** (sense)
 
-Cùng cấp với `SuperTask.md` / `combines_task.md`. Đây là **instruction** (kế hoạch + thuật toán), chưa thực thi. CEFR cho sense đang nằm ở cột `senses.cefr`; tài liệu này định nghĩa cách **dự đoán đúng mức cho mỗi nghĩa** và cách **flag** nghĩa không phân loại được.
+Instruction đi kèm `combines_task.md` (chưa thực thi). `words.cefr` giữ nguyên; tài liệu này quản lý `senses.cefr`.
 
 ## 0. Trạng thái
 
 | Hạng mục | Giá trị |
 |---|---|
-| Script hiện có | `db_building/extract_cefr.py` (word-level) → `db_building/build_sense_cefr.py` (sense-level) |
-| Nguồn từ vựng | `cefr_map.json` (word → A1..C1, lấy mức **dễ nhất**) |
-| Nguồn tham chiếu | **OALD** (Oxford) per-sense, **Cambridge Dictionary** per-sense, Oxford Dictionary, LDOCE sense list, `entry_ref` (sense canonical) |
-| Cột đích | `senses.cefr` (`A1..C2`, hoặc `NULL` = chưa phân loại) |
-| Danh sách flag | `db_building/review_flags.json` (key dạng `word|sense_order-1`) |
-| DB | `db_building/dataset/vocabulary.sqlite` |
+| Nguồn map | `db_building/cefr_map.json` — **map theo sense** `"word\|sense_order"` (1-based), 28 key, 0 C2, sinh bởi `TMP/make_cefr_sense.py` |
+| Nguồn tham chiếu | OALD per-sense · Cambridge Dictionary per-sense · **EVP** per-sense (guideword) · Oxford Dictionary · LDOCE · `entry_ref` (có điều kiện) |
+| Cột đích | `senses.cefr` (`A1..C2` hoặc `NULL`) |
+| Flag | `db_building/review_flags.json`, key `word\|sense_order-1` (0-based) |
+| Script cũ | `build_sense_cefr.py` còn R2/R3 lỗi (kế thừa word-level, suy C2 từ gloss) — **không dùng** cho tới khi sửa |
 
 ## 1. Vấn đề
 
-CEFR trong bảng `words` (và `cefr_map.json`) là **word-level** và lấy **mức dễ nhất** của cả từ. Điều đó **sai cho nghĩa** vì một từ nhiều nghĩa có nhiều mức khác nhau.
+CEFR của `words` là **word-level, mức dễ nhất** — sai cho từ nhiều nghĩa. `deal` = A2 (thoả thuận) nhưng `deal` = gỗ tùng/thông là nghĩa chuyên ngành, OALD không gán CEFR ⇒ phải **flag**, không bịa. `dress` "đẽo gọt gỗ/đá" từng bị gán A2 vô cớ do kế thừa từ `dress`. ⇒ CEFR phải theo **từng nghĩa**.
 
-Ví dụ đúng tinh thần của user:
+## 2. Nguồn dữ liệu — **ưu tiên CEFR per-sense: Cambridge → OALD → EVP** (2026-12-19)
 
-- Tra `oxfordlearnersdictionaries.com` cho **`deal`** → từ mang **A2** (nghĩa "thoả thuận", phổ thông nhất).
-- Nhưng **`deal` = gỗ tùng/gỗ thông** (chuyên ngành gỗ, xây dựng) là sense **C2** hoặc **không phân loại** — OALD không gán `cefr` cho sense "wood".
-- Nếu không phân loại được ⇒ **flag**, **không bịa** mức.
+Thứ tự áp cho từng sense: nguồn **đầu tiên gán nhãn cho chính sense đó** thắng; nguồn không gán nhãn cho sense thì bỏ qua, không chặn nguồn sau:
 
-⇒ CEFR phải gán **theo nghĩa**, không theo từ. `words` giữ nguyên, chỉ `senses.cefr` được quản lý ở đây.
+1. **Cambridge Dictionary** (`dictionary.cambridge.org/dictionary/english/{word}`) — nhãn A1–C2 theo từng nghĩa. **Ưu tiên 1**.
+2. **OALD** (`oxfordlearnersdictionaries.com/definition/english/{word}_{n}`) — thuộc tính `cefr` per-sense + `ox3000`. **Ưu tiên 2**.
+3. **English Vocabulary Profile (EVP)** (`englishprofile.org/?menu=evp-online`) — khung A1–C2 của Cambridge University Press & Assessment, gán mức **theo từng nghĩa** qua cột **Guideword** (`abandon | LEAVE` = B2, `abandon | STOP DOING` = C1). Bản British/American, ~15,700 entry (kể cả phrase/idiom). Cách tra + giới hạn: §7.3. **Ưu tiên 3** — chỉ tra tay khi Cambridge + OALD đều không nhãn cho sense đó.
+4. **`entry_ref.sense_id`** — legacy R0 (chỉ dùng khi chốt 3 reports trước 2026-12-19, sense không có chứng cứ per-sense). **DB mới không còn `entry_ref`** ⇒ không dùng R0 cho phần còn lại.
+5. **Oxford Dictionary** (`oxforddictionaries.com`), **LDOCE** (sense list, tần suất S1/S2/W1) — chỉ tham khảo, không gán CEFR.
 
-## 2. Nguồn dữ liệu (thứ tự ưu tiên)
+> **WordNet đã bị loại** (2026-12-18): không dùng cho CEFR, cho gloss, hay cho **sự tồn tại** của sense — hợp với xử lý AI, không phù hợp người học. Chỉ còn là dependency kỹ thuật của `build_sense_aliases.py`.
 
-Ba từ điển chuẩn, được công nhận rộng rãi, dùng theo thứ tự ưu tiên (đối chiếu chéo khi lệch nhau):
+> **Lệch nguồn (2026-12-19)**: bỏ "lấy mức cao hơn"/"mức cao nhất". Ưu tiên tuyệt đối **Cambridge → OALD → EVP**: Cambridge có nhãn cho sense ⇒ lấy Cambridge (kể cả thấp hơn OALD); Cambridge không nhãn ⇒ xét OALD; cả hai không nhãn ⇒ xét EVP. Hết nhãn cho chính sense đó ⇒ **`NULL` + flag**, không kế thừa mức của từ. Ví dụ: `fan 5151` Cambridge B1, OALD C1 ⇒ **B1**; `mark 8942` Cambridge A2, OALD B1 ⇒ **A2**; `step 14808` Cambridge B1, OALD B2 ⇒ **B1**.
 
-1. **`entry_ref.sense_id`** — sense được Oxford chọn làm entry chính thức của từ; mang CEFR cấp entry. Độ tin cao nhất.
-2. **Oxford (OALD)** per-sense (`oxfordlearnersdictionaries.com/definition/english/{word}_{n}`) — thuộc tính `cefr` **cho từng sense**. Đây là **nguồn chính** để dự đoán sense-level. Kèm `ox3000` (dấu *Oxford 3000*).
-3. **Cambridge Dictionary** per-sense (`dictionary.cambridge.org/dictionary/english/{word}`) — nhãn CEFR (A1–C2) gắn theo từng nghĩa. **Đối chiếu chéo** với OALD.
-4. **Oxford Dictionary** (`oxforddictionaries.com`) — tra nghĩa + mức độ phổ thông để xác nhận.
-5. **LDOCE** sense list (phụ trợ) + marker tần suất S1/S2/W1… khi cần.
-6. **`cefr_map.json`** — word-level, chỉ dùng làm fallback khi sense phụ không có chứng cứ riêng.
-7. **WordNet** (`db_building/dataset/wordnet_dictionary/`) — chỉ để phân biệt hai sense có cùng gloss (≠ synset ⇒ không gộp), **không** dùng để gán CEFR.
+## 3. Thuật toán (áp cho từng sense, xét lần lượt, dừng ở điều kiện đầu tiên khớp)
 
-> **Khi các nguồn lệch nhau:** lấy mức **cao hơn** (an toàn cho người học) và ghi lý do để user duyệt — **không** tự hạ mức.
+- **R0 — canonical (entry_ref), legacy:** chỉ áp cho 3 reports chốt trước 2026-12-19; DB mới không còn `entry_ref` ⇒ **không áp dụng** cho phần còn lại.
+- **R1 — ưu tiên per-sense Cambridge → OALD → EVP:** nguồn **đầu tiên** trong thứ tự này gán `cefr` cho **chính sense đó** ⇒ lấy đúng mức đó, dừng. Cambridge có nhãn ⇒ thắng OALD/EVP dù thấp hơn. Ví dụ: `fan` quạt điện `5151` Cambridge B1, OALD C1 ⇒ **B1**; `mark 8942` Cambridge A2, OALD B1 ⇒ **A2**; `step 14808` Cambridge B1, OALD B2 ⇒ **B1**; `point_1 #12 sharp end` Cambridge `SHARP END` = B2 ⇒ **B2**.
+- **R2 — fallback word-level:** **ĐÃ BỎ** (không lấy `words.cefr`/map word-level +1, cap C1 gán cho sense).
+- **R3 — C2:** **ĐÃ BỎ việc xoá sense C2** (2026-12-19). **C2 chỉ khi một nguồn gán C2 cho chính sense đó** (theo ưu tiên R1) ⇒ **giữ sense**, `senses.cefr='C2'`, ghi flag trong `review_flags.json` (lý do "C2 — ẩn khỏi học tập"); checker app ẩn C2 và NULL khỏi phần học, vẫn hiện khi tra từ điển. Không suy C2 từ gloss, không lấy C2 của từ.
+- **R4 — không phân loại:** không nguồn nào gán nhãn cho chính sense đó ⇒ `cefr = NULL` + flag (§4).
 
-## 3. Thuật toán dự đoán CEFR theo sense
+## 4. Flag & ẩn khỏi phần học
 
-Áp cho **từng sense** (không theo `words.cefr`). Xét lần lượt, dừng ở điều kiện đầu tiên khớp:
+- Key `word|sense_order-1` (0-based, không đổi bởi việc đánh lại `sense_order`).
+- Ghi `review_flags.json` → `flags[]`: `{batch, key, word, meaning_vi, reason}`; `reason` ghi rõ nguồn đã tra (vd "OALD/Cambridge không nhãn cho nghĩa này") hoặc "C2 — ẩn khỏi học tập".
+- **NULL** (`cefr IS NULL`) và **C2** (`cefr='C2'`) vẫn giữ trong DB, hiện đầy đủ trong tra từ điển, nhưng **không vào phần học của app** bằng **1 checker đơn giản trong app**: lọc mức học được `s.cefr IN ('A1','A2','B1','B2','C1')` ở `sensesByContextAndLevel`, `levelCountsForContext`, `firstSenses` (seed hàng đợi review), `contextsWithCounts`/`counts`. Không thêm cột DB.
+- Chỉ sense Tầng D (không có nghĩa trong cả 3 nguồn, đã fetch OK cả 3) mới bị xoá khỏi DB.
 
-- **R0 — Canonical (entry_ref):** nếu `entry_ref.sense_id = sense.id` và `status='ready'` và có `cefr` hợp lệ ⇒ lấy đúng mức đó.
-- **R1 — OALD + Cambridge per-sense:** nếu tìm được sense tương ứng trên OALD **hoặc** Cambridge và nguồn đó có gán `cefr` ⇒ lấy mức **cao nhất** quan sát được cho sense đó (không hạ xuống cho "đẹp"; nếu hai nguồn lệch nhau thì lấy mức cao hơn). Đây là chỗ bắt được `count_2 #4 crime = C2`, `iron_1 #5 golf = C2`, `point_1 #18 railway = C2`, `double_6 #5 doubles = C1`.
-- **R2 — Word-level fallback:** sense phụ (`sense_order > 1`) không có chứng cứ riêng ⇒ lấy `cefr_map.json` của từ **+1 bậc** (leo thang), nhưng **không vượt C1** (C2 dành cho nghĩa cổ/hiếm — xem R3).
-- **R3 — Marker cổ/ít dùng trong gloss:** nếu gloss chứa dấu hiệu cổ/xưa/ít dùng/lóng/văn học ⇒ **C2**. Regex hiện dùng trong `build_sense_cefr.py`:
-  `cổ|xưa|ít dùng|hiếm dùng|không dùng nữa|lỗi thời|từ cũ|nghĩa cũ|từ lóng|thông tục|lóng|văn học|thơ ca|thi ca`
-- **R4 — Không phân loại:** nếu **không** có `entry_ref`, **không** có OALD sense, và **không** có mức word-level ⇒ **KHÔNG đoán bừa**. Gán `NULL` và **flag** (mục 4).
-
-## 4. Quy tắc flag (nghĩa không phân loại được)
-
-Khi một sense rơi vào R4 — hoặc khi OALD/LDOCE **không gán `cefr`** cho nó và cũng không có dấu hiệu cổ rõ ràng (ví dụ sense "wood" của `deal`, nghĩa rất chuyên ngành) — **ghi vào danh sách riêng** để người duyệt quyết:
-
-- Key: `word|sense_order-1` (0-based index trong sense list gốc của batch — **không** đổi bởi việc đánh lại `sense_order`).
-- Nơi ghi: `db_building/review_flags.json` mục `"flags"`, mỗi phần tử `{batch, key, word, meaning_vi, reason}`.
-- `reason` nêu rõ: "OALD/LDOCE không gán CEFR cho nghĩa này" kèm ví dụ.
-- Sense bị flag vẫn giữ trong DB với `senses.cefr = NULL` (chưa phân loại), **trừ khi** user quyết xoá hẳn (xem `combines_task.md` §3 Tầng D).
-
-> Câu user đã ghi trong `combines_task.md`: *"nếu nghĩa của từ ( sense ) không thể phân loại theo `cefr` thì flag lại, danh sách riêng"* — mục 4 này chuẩn hoá đúng câu đó.
-
-## 5. Ví dụ chuẩn: `deal`
+## 5. Ca chuẩn
 
 | | Word-level | OALD per-sense | Kết quả |
 |---|---|---|---|
-| deal = thoả thuận | A2 | `deal_2 #1 business agreement` **B1** (ox3000) | giữ (B1) |
-| deal = đối xử | A2 | `deal_2 #2 treatment` **B2** (ox3000) | **B2** |
-| deal = chia bài | A2 | `deal_1 #1 cards` (không cefr) | theo R2/R4 |
-| deal = gỗ tùng/thông | A2 | `deal_2 #4 wood` (**không cefr**) | **C2 / không phân loại ⇒ flag** |
+| deal = thoả thuận | A2 | `deal_2 #1` **B1** | B1 |
+| deal = đối xử | A2 | `deal_2 #2` **B2** | **B2** |
+| deal = chia bài | A2 | `deal_1 #1` không cefr | **NULL + flag** |
+| deal = gỗ tùng/thông | A2 | `deal_2 #4` không cefr | **NULL + flag** |
+| dress = đẽo gọt gỗ/đá, hồ vải, thuộc da | A2 | `dress_2 #8` không cefr | **NULL + flag** |
+| dress = băng bó, đắp thuốc | A2 | `dress_2 #5` **C1** | **C1** |
 
-⇒ `deal` word-level = A2 nhưng sense "wood" **không** được hưởng A2: hoặc **C2** (chuyên ngành gỗ), hoặc **flag**. Đây là ca kiểm thử bắt buộc.
+## 6. Pipeline rebuild
 
-## 6. Pipeline chạy
+1. `py extract_cefr.py` → map CEFR **word-level** từ PDF Oxford (cho `words.cefr`). `cefr_map.json` đã là map sense ⇒ xuất word-level ra file riêng (vd `cefr_word_map.json`) trước khi chạy `import_to_db.py` (nếu không `cefr_map.get(word)` trả `None` và xoá `words.cefr`).
+2. `py import_to_db.py` → sense. 3. `py build_entry_ref.py` → entry_ref.
+4. Áp bảng CEFR per-sense (`combines_task.md` §5 B4) — `build_sense_cefr.py` cũ **không dùng** cho tới khi sửa theo §3.
+5. `py build_sense_aliases.py` sau bước 4.
 
-Đúng thứ tự trong rebuild (`create_vocabulary_db.py` → …):
+Chạy trong `db_building/`; env `VOCAB_DB`.
 
-1. `py extract_cefr.py` → cập nhật `cefr_map.json` (word-level) từ 2 PDF Oxford trong `dictionary/`.
-2. `py import_to_db.py` → tạo sense.
-3. `py build_entry_ref.py` → tạo `entry_ref` (sense canonical + POS/CEFR cấp entry).
-4. `py build_sense_cefr.py [--dry-run]` → gán `senses.cefr` theo thuật toán mục 3. **Idempotent**, chỉ `UPDATE`.
-5. `py build_sense_aliases.py` **sau** bước 4.
+## 7. Thu thập chứng cứ (method)
 
-Biến môi trường: `VOCAB_DB` (mặc định `dataset/vocabulary.sqlite`). Chạy trong `db_building/`.
+**OALD** — `oald_dump.py` (TMP), `GET .../definition/english/{word}_{n}`, `n = 1..8`. Parse `span.pos`; `h2.shcut` (signpost); `li.sense`: `sensenum` (`?` = idiom ⇒ loại), `span.def`, `span.grammar`, `cefr` attr (nguồn ưu tiên 2), `ox3000='y'`.
+**Cambridge** — `dictionary.cambridge.org/dictionary/english/{word}`; nhãn CEFR trong `.epp-xref` theo từng block nghĩa (`.entry-body__el` / `div.pr.dsense`); trang chặn bot (Cloudflare, trả 403) ⇒ phải bypass.
 
-## 7. Thu thập chứng cứ OALD + Cambridge (method)
+**Bypass Cambridge (2026-12-19) — chuỗi fallback từ dễ → khó, giữ tất cả, thử lần lượt:**
+1. `r.jina.ai` reader mặc định (`https://r.jina.ai/https://dictionary.cambridge.org/dictionary/english/{word}`).
+2. `r.jina.ai` có API key + `x-no-cache: true` / `x-engine: browser` (tránh cache lỗi, tránh engine curl bị challenge).
+3. `r.jina.ai` + `x-proxy: auto` hoặc `x-proxy-url` (proxy xoay vòng của Jina / proxy riêng).
+4. Self-host Jina Reader OSS (Docker `ghcr.io/jina-ai/reader:oss`) + proxy riêng.
+5. Dịch vụ unblocker/scraping API có credit free: Firecrawl, ScraperAPI, ScrapingBee, ZenRows, Bright Data Unlocker, Oxylabs, Crawlbase.
+6. Trình duyệt thật headless (`Playwright`/`Patchright`/`curl_cffi` giả TLS Chrome) + residential/ISP proxy.
+7. Nguồn thay thế/archive: snapshot Wayback Machine (`web.archive.org`), Common Crawl, dataset có sẵn trên GitHub/HuggingFace, proxy translate.goog.
 
-**OALD** — script tham chiếu: `oald_dump.py` (TMP). Với mỗi từ, duyệt `n = 1..8`:
+Thứ tự trên chỉ là **thứ tự thử trước sau**; không loại bỏ giải pháp nào — cái trước fail thì tự động fallback xuống cái sau. Chỉ khi **cả chuỗi** fail cho một từ mới coi là "nguồn không lấy được" ⇒ ghi vào file manual-check (§7.4), **không** kết luận sense vắng mặt, **không** xoá Tầng D vì vắng mặt.
 
-```
-GET https://www.oxfordlearnersdictionaries.com/definition/english/{word}_{n}
-```
+### 7.3 English Vocabulary Profile (EVP)
 
-Parse `h1.headword`, `span.pos`; duyệt `h2.shcut` (signpost) và `li.sense` (một nghĩa mỗi `li`):
+- **URL**: `https://englishprofile.org/?menu=evp-online&dict=uk` (British) / `&dict=us` (American).
+- **Cột**: `Base Word | Guideword | Level | Part of Speech | Topic | Details`; **15,696** entry UK / **15,389** US.
+- **Guideword = định danh nghĩa** ⇒ khớp guideword với gloss mới tính; chỉ khớp từ/POS là không đủ. Ví dụ: `a | NOT PARTICULAR | A1`, `a | AMOUNTS | A2`, `abandon | LEAVE | B2`, `abandon | STOP DOING | C1`, `a balanced diet/meal | B2 | phrase`.
+- **Cách lấy**: gõ Base Word vào ô Search (trong trình duyệt) → ghi lại đúng `Base Word + Guideword + Level + POS`.
+- **Giới hạn (kiểm 2026-12-18)**: SPA Bubble.io, tìm client-side. Fetch thẳng = shell JS ~15 KB; `r.jina.ai` chỉ render 20 hàng đầu không lọc (`&search=`, `&word=`, `&page=` bị bỏ qua); `/evp/{word}`, `/wordlists`, `/wordlists/evp`, `sitemap.xml`, `/api/1.1/obj/*` = 404; `evp.englishprofile.org` chết; browse MCP offline. ⇒ **tra tay trong trình duyệt**; không mở được trang thì không coi là đã tra EVP.
+- **Vai trò**: nguồn ưu tiên 3 (sau Cambridge và OALD). Chỉ xét khi Cambridge + OALD đều không gán nhãn cho chính sense đó; có entry đúng guideword ⇒ lấy mức EVP (kể cả thấp hơn nguồn khác). Không có entry cho nghĩa đó ⇒ không phải chứng cứ. EVP C2 cho chính nghĩa ⇒ giữ sense C2 + flag ẩn khỏi phần học (không xoá).
 
-- `el.get('sensenum')` — số thứ tự nghĩa (`?` = idiom/cụm từ ⇒ **loại**, không map vào sense).
-- `el.find('span','def')` — định nghĩa; `span.grammar` — hộp ngữ pháp.
-- `el.get('cefr')` — **CEFR theo nghĩa** (`a1..c2`) ← nguồn chính của R1.
-- `el.get('ox3000') == 'y'` — dấu Oxford 3000.
-- URL `{word}_{n}`: `n` đếm theo thứ tự POS page (noun/verb/adj…). Mức hiển thị ở cấp từ là **dễ nhất**; `cefr` theo sense có thể cao hơn nhiều.
+### 7.4 Khi cả 3 nguồn HTTP request fail — file manual-check
 
-Giới hạn: trang có thể chặn/đổi DOM ⇒ nếu fetch lỗi thì **flag**, không suy diễn.
-
-**Cambridge Dictionary** — đối chiếu chéo. URL `https://dictionary.cambridge.org/dictionary/english/{word}`:
-mỗi nghĩa (block `.entry-body__el` / `div.pr.dsense`) mang nhãn CEFR trong `.epp-xref` (chuỗi `A1..C2`) khi từ thuộc khung người học. Lấy nhãn **theo nghĩa** để so với OALD; lệch ⇒ lấy mức cao hơn (mục 2). Trang có thể chặn bot (Cloudflare) ⇒ fetch lỗi thì **flag**.
+Fetch fail (403/429/timeout/5xx/proxy lỗi) **không phải** "nguồn không có nghĩa". Nếu Cambridge, OALD và EVP đều fail cho một từ:
+- **Không** xoá sense nào của từ đó theo Tầng D (không chứng minh được vắng mặt);
+- Sense chưa có nhãn CEFR ⇒ `cefr = NULL` + flag ẩn khỏi học;
+- Ghi từ đó vào **2 file** để user tự kiểm tra thủ công:
+  - `db_building/evidence_cache/MANUAL_CHECK.md` — bảng dễ đọc (word, batch, nguồn/URL/status, sense id, order, pos, gloss, cefr_user, note);
+  - `db_building/evidence_cache/MANUAL_CHECK.json` — cùng dữ liệu dạng máy đọc: `{generated_at, items:[{word, batch, sources:{cambridge:{url,status,error}, oald:{...}, evp:{...}}, senses:[{id, sense_order, pos, gloss, cefr_auto, cefr_user, note}]}]}`.
+- Từ trong MANUAL_CHECK được tra lại khi bypass chạy được, hoặc user tự tra và ghi `cefr_user`; khi áp lại theo R1/R4.
 
 ## 8. Nghiệm thu
 
-- Mỗi sense có `senses.cefr` ∈ `{A1,A2,B1,B2,C1,C2}` **hoặc** `NULL` kèm đúng 1 key flag.
-- Ca `deal` (wood) và các ca OALD C2 (`count` crime, `iron` golf, `point` railway) **không** bị gán A2/B1.
-- Không sense nào nhận mức **thấp hơn** mức OALD/Cambridge per-sense đã có chứng cứ.
-- Khi OALD và Cambridge lệch mức: kết quả = mức **cao hơn**, kèm `reason` ghi rõ hai mức.
-- `words.cefr` không đổi; không file nào ghi vào `batch_output/`/`batch_input/`.
-- Chạy `build_sense_cefr.py --dry-run` in ra danh sách sẽ đổi trước khi ghi thật.
+- Mỗi sense: `cefr` ∈ `{A1..C2}` hoặc `NULL` + đúng 1 flag (mỗi sense NULL hoặc C2 đều có flag ẩn khỏi học tập).
+- `deal` (wood), `dress` (đẽo gọt) không được gán A2/B1 kế thừa.
+- CEFR lấy theo ưu tiên **Cambridge → OALD → EVP** (nguồn đầu tiên gán nhãn cho chính sense đó thắng; không lấy MIN/MAX giữa các nguồn); `reason` ghi rõ nguồn + mức.
+- **C2 theo nguồn được GIỮ LẠI** + flag hidden-from-learning (không xoá Tầng D; `stamp` 14635 giậm chân vẫn sống, `stamp` 14641 gộp vào 14635).
+- **Cả 3 nguồn HTTP request fail** (không fetch được) ⇒ không xoá theo Tầng D nhánh vắng mặt; sense để `NULL` + flag + ghi vào `evidence_cache/MANUAL_CHECK.md` & `MANUAL_CHECK.json` cho user tự tra.
+- Evidence EVP ghi đủ `Base Word + Guideword + Level + POS`; không bịa guideword.
+- Mỗi sense giữ lại có đúng 1 example (`MIN(id)`); riêng newsense `chip` giữ 3 example như `reports.md`. `words.cefr` không đổi; không ghi `batch_input/`/`batch_output/`.
+- `cefr_map.json`: 28 key `word|order`, 0 key C2, không key word-level trần (legacy; không sửa trong đợt áp DB).
 
 ## 9. Ngoài phạm vi
 
-- Không sửa `words.cefr`, không sửa `cefr_map.json` bằng tay (sinh từ PDF).
-- Không gộp/xoá sense ở đây — việc đó thuộc `combines_task.md`.
-- Không bịa mức cho nghĩa chuyên ngành hiếm: **flag**, không đoán.
+- Không sửa `words.cefr`; không sửa `cefr_map.json` bằng tay (sinh bởi `TMP/make_cefr_sense.py`). Không gộp/xoá sense ở đây (`combines_task.md`).
+- Không bịa mức cho nghĩa hiếm; không suy C2 từ gloss: thiếu chứng cứ ⇒ `NULL` + flag. Nghĩa quá cổ/kì lạ/không có trong bất kỳ từ điển đối chứng nào (OALD, Cambridge, EVP — **đã fetch được** và xác nhận vắng mặt ở cả 3) thì xoá hẳn (Tầng D, `combines_task.md` §3), không giữ `NULL`. Sense C2 **không** bị xoá.
+- Ẩn C2/NULL khỏi phần học chỉ dùng **1 checker đơn giản trong app** (`s.cefr IN ('A1','A2','B1','B2','C1')`); không thêm cột `learnable` vào DB; tra từ điển vẫn hiện đủ sense.
